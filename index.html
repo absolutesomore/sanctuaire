@@ -15,7 +15,7 @@ a.b.on:hover{transform:translateY(-4px);box-shadow:0 14px 40px -12px var(--a)}a.
 <div id="st"><div class="sp"></div>Le site redémarre, nouvelle adresse dans un instant…</div></main>
 <script>
 const $=i=>document.getElementById(i);
-async function alive(u){try{const r=await fetch(u+"/api/ping",{cache:"no-store",signal:AbortSignal.timeout(8000)});return r.ok}catch{return false}}
+async function alive(u){u=u.replace(/\/genuis\/?$/,"");try{const r=await fetch(u+"/api/ping",{cache:"no-store",signal:AbortSignal.timeout(8000)});return r.ok}catch{return false}}
 async function tick(){
   let j;try{j=await (await fetch("links.json?t="+Date.now(),{cache:"no-store"})).json()}catch{return}
   const [okC,okG]=await Promise.all([j.clan&&j.status==="online"?alive(j.clan):false,j.genuis&&j.status==="online"?alive(j.genuis):false]);
