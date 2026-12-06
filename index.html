@@ -1,27 +1,629 @@
-<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Le Sanctuaire — accès</title><meta name="theme-color" content="#07050a">
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Le Sanctuaire — Absolute So More</title>
+<meta name="description" content="Le Sanctuaire : site officiel d’Absolute So More. Relais vers ORDER TRINITY (Lucifer) et GENUIS, et vitrine du multibot de 8 entités.">
+<meta name="theme-color" content="#07050a">
+<meta property="og:title" content="Le Sanctuaire — Absolute So More">
+<meta property="og:description" content="Multibot of 8 · Synchronized. Accès à ORDER TRINITY et GENUIS.">
+<meta property="og:image" content="assets/absolute-so-more.jpg">
+<link rel="icon" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/favicon.png">
+<link rel="preload" href="assets/fonts/cinzel-700.woff2" as="font" type="font/woff2" crossorigin>
+<script>
+/* l’intro ne joue qu’une fois par session, et jamais en « animations réduites » */
+document.documentElement.classList.add("js");
+try{if(!sessionStorage.getItem("abs-intro")&&!matchMedia("(prefers-reduced-motion: reduce)").matches)document.documentElement.classList.add("intro")}catch(e){}
+</script>
 <style>
-:root{--a:#e11d48;--b:#f5b942}*{box-sizing:border-box;margin:0}body{min-height:100svh;display:grid;place-items:center;background:#07050a;color:#f4eefb;font:16px/1.6 system-ui,sans-serif;text-align:center;padding:24px;overflow:hidden}
-.aur{position:fixed;inset:0;z-index:-1}.aur i{position:absolute;width:55vmax;height:55vmax;border-radius:50%;filter:blur(90px);opacity:.35;animation:f 16s ease-in-out infinite alternate}.aur i:first-child{background:var(--a);top:-20%;left:-15%}.aur i:last-child{background:#6366f1;bottom:-25%;right:-15%;animation-delay:-7s}
-@keyframes f{to{transform:translate(8vw,6vh) scale(1.2)}}
-h1{font-size:clamp(2rem,8vw,4rem);letter-spacing:.12em;background:linear-gradient(100deg,#fff,var(--b),var(--a));-webkit-background-clip:text;color:transparent}
-p{color:#a99bb8;margin:10px 0 28px}.row{display:flex;gap:16px;flex-wrap:wrap;justify-content:center}
-a.b{padding:18px 34px;border-radius:18px;font-weight:800;letter-spacing:.08em;text-decoration:none;color:#fff;border:1px solid #fff3;background:#ffffff12;backdrop-filter:blur(10px);transition:.3s}
-a.b.on:hover{transform:translateY(-4px);box-shadow:0 14px 40px -12px var(--a)}a.b.off{opacity:.35;pointer-events:none}
-.sp{width:34px;height:34px;border:3px solid #fff3;border-top-color:var(--b);border-radius:50%;animation:s 1s linear infinite;margin:0 auto 14px}@keyframes s{to{transform:rotate(360deg)}}
-#st{margin-top:26px;color:#a99bb8;font-size:.9rem;min-height:3em}
-</style></head><body><div class="aur"><i></i><i></i></div>
-<main><h1>LE SANCTUAIRE</h1><p>Choisis ton espace</p>
-<div class="row"><a id="c" class="b off" href="#">ORDER TRINITY</a><a id="g" class="b off" href="#">GENUIS</a></div>
-<div id="st"><div class="sp"></div>Le site redémarre, nouvelle adresse dans un instant…</div></main>
+@font-face{font-family:"Cinzel";src:url(assets/fonts/cinzel-400.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Cinzel";src:url(assets/fonts/cinzel-700.woff2) format("woff2");font-weight:700 900;font-display:swap}
+@font-face{font-family:"Mont";src:url(assets/fonts/montserrat-400.woff2) format("woff2");font-weight:400 500;font-display:swap}
+@font-face{font-family:"Mont";src:url(assets/fonts/montserrat-700.woff2) format("woff2");font-weight:600 900;font-display:swap}
+
+:root{
+  --night:#07050a;--night2:#0d0a11;--panel:#120d15;
+  --gold:#e8c468;--gold2:#c79a3a;--gold3:#fff3c4;
+  --red:#e11d48;--crimson:#e0262f;--crimson2:#8e0f17;--ember:#ff8a1f;
+  --text:#f4eefb;--muted:#a99bb8;--dim:#6f6478;
+  --line:rgba(232,196,104,.18);--line2:rgba(255,255,255,.09);
+  --ok:#59c98a;
+  --serif:"Cinzel",Georgia,serif;--sans:"Mont",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --ease:cubic-bezier(.2,.9,.25,1.1);
+}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--night);color:var(--text);font:400 16px/1.65 var(--sans);overflow-x:hidden;-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0;z-index:-3;background:
+  radial-gradient(120% 60% at 50% -10%,rgba(142,15,23,.32),transparent 60%),
+  radial-gradient(70% 50% at 100% 100%,rgba(232,196,104,.07),transparent 60%),var(--night)}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:6px}
+section{scroll-margin-top:72px}
+.wrap{width:min(1120px,100% - 40px);margin-inline:auto}
+.eyebrow{font:700 11px/1 var(--sans);letter-spacing:.34em;text-transform:uppercase;color:var(--gold)}
+.gt{background:linear-gradient(100deg,var(--gold3),var(--gold) 45%,var(--gold2));-webkit-background-clip:text;background-clip:text;color:transparent}
+
+/* ───────── fond vivant ───────── */
+#stars{position:fixed;inset:0;z-index:-1;width:100%;height:100%;pointer-events:none}
+.aur{position:fixed;inset:0;z-index:-2;pointer-events:none;overflow:hidden}
+.aur i{position:absolute;width:55vmax;height:55vmax;border-radius:50%;filter:blur(90px);opacity:.33;animation:drift 18s ease-in-out infinite alternate}
+.aur i:nth-child(1){background:var(--crimson);top:-22%;left:-16%}
+.aur i:nth-child(2){background:#6d3fe0;bottom:-28%;right:-16%;animation-delay:-7s;opacity:.26}
+.aur i:nth-child(3){background:var(--gold2);top:38%;left:42%;width:34vmax;height:34vmax;opacity:.1;animation-delay:-12s;animation-duration:24s}
+@keyframes drift{to{transform:translate(8vw,6vh) scale(1.2)}}
+
+/* ───────── intro ───────── */
+#intro{display:none}
+.intro #intro{display:grid;place-items:center;align-content:center;gap:18px;position:fixed;inset:0;z-index:100;background:radial-gradient(circle at 50% 45%,#1a0b10,#050307 70%);animation:introOut .9s ease 2.7s forwards;cursor:pointer}
+.intro body{overflow:hidden}
+#intro .emb{width:min(300px,70vw);color:var(--gold)}
+#intro .emb [pathLength]{stroke-dasharray:1;stroke-dashoffset:1;animation:draw 1.7s ease .15s forwards}
+#intro .emb .fillme{opacity:0;animation:fadeIn .6s ease 1.5s forwards}
+#intro .it{font:700 clamp(18px,5vw,30px)/1 var(--serif);letter-spacing:.42em;padding-left:.42em;display:flex}
+#intro .it span{opacity:0;transform:translateY(12px);animation:letter .5s var(--ease) forwards;animation-delay:calc(1.2s + var(--n)*.05s)}
+#intro .is{font:600 10px/1 var(--sans);letter-spacing:.5em;color:var(--muted);opacity:0;animation:fadeIn .6s ease 2s forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+@keyframes fadeIn{to{opacity:1}}
+@keyframes letter{to{opacity:1;transform:none}}
+@keyframes introOut{to{opacity:0;visibility:hidden;transform:scale(1.06)}}
+
+/* ───────── emblème ───────── */
+.emb{display:block;width:100%;height:auto;overflow:visible;filter:drop-shadow(0 0 14px rgba(232,196,104,.45))}
+.emb .fillme{fill:currentColor;stroke:none}
+
+/* ───────── header ───────── */
+.top{position:sticky;top:0;z-index:50;background:linear-gradient(to bottom,rgba(7,5,10,.94),rgba(7,5,10,.72));backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:60px;padding-top:env(safe-area-inset-top)}
+.brand{display:flex;align-items:center;gap:10px;font:700 14px/1 var(--serif);letter-spacing:.2em;white-space:nowrap}
+.brand .emb{width:46px;color:var(--gold);filter:drop-shadow(0 0 6px rgba(232,196,104,.5))}
+.nav{display:flex;gap:4px}
+.nav a{font:600 11px/1 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--muted);padding:10px 12px;border-radius:10px;transition:.25s}
+.nav a:hover{color:var(--gold);background:rgba(232,196,104,.08)}
+.pill{display:flex;align-items:center;gap:8px;font:700 10px/1 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--muted);padding:8px 12px;border:1px solid var(--line2);border-radius:99px;background:rgba(255,255,255,.04)}
+.pill i{width:8px;height:8px;border-radius:50%;background:var(--dim)}
+.pill.on{color:var(--ok);border-color:rgba(89,201,138,.35)}
+.pill.on i{background:var(--ok);box-shadow:0 0 0 0 rgba(89,201,138,.6);animation:ping 1.8s ease-out infinite}
+.pill.wait i{background:var(--ember);animation:blink 1s steps(2) infinite}
+@keyframes ping{0%{box-shadow:0 0 0 0 rgba(89,201,138,.55)}100%{box-shadow:0 0 0 9px rgba(89,201,138,0)}}
+@keyframes blink{50%{opacity:.25}}
+@media(max-width:820px){.nav{display:none}}
+
+/* ───────── héros ───────── */
+.hero{position:relative;text-align:center;padding:clamp(36px,7vh,80px) 0 40px}
+.sigil{position:relative;width:min(250px,60vw);aspect-ratio:1;margin:0 auto 4px;display:grid;place-items:center}
+.sigil>span{width:92%!important}
+.sigil::before{content:"";position:absolute;inset:-22%;border-radius:50%;background:conic-gradient(from 0deg,transparent,rgba(232,196,104,.38),transparent 28%,rgba(225,29,72,.42),transparent 60%,rgba(232,196,104,.25),transparent);filter:blur(22px);animation:spin 14s linear infinite}
+.sigil::after{content:"";position:absolute;inset:-8%;border-radius:50%;border:1px dashed rgba(232,196,104,.35);animation:spin 40s linear infinite reverse}
+.sigil .emb{position:relative;color:var(--gold);animation:breathe 5s ease-in-out infinite;z-index:1}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes breathe{50%{transform:scale(1.045)}}
+.hero h1{font:900 clamp(2.1rem,8.5vw,4.6rem)/1.05 var(--serif);letter-spacing:.14em;padding-left:.14em;margin-top:14px;
+  background:linear-gradient(100deg,#fff 0%,var(--gold) 40%,var(--red) 70%,var(--gold) 100%);background-size:220% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 7s linear infinite;filter:drop-shadow(0 0 22px rgba(225,29,72,.25))}
+@keyframes shine{to{background-position:-220% 0}}
+.hero .by{margin-top:10px;font:600 12px/1 var(--sans);letter-spacing:.5em;padding-left:.5em;color:var(--gold);text-transform:uppercase}
+.hero .lead{max-width:560px;margin:18px auto 0;color:var(--muted)}
+.choose{margin:34px 0 14px;font:700 11px/1 var(--sans);letter-spacing:.4em;text-transform:uppercase;color:var(--dim)}
+
+/* boutons d’accès */
+.gates{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;max-width:820px;margin:0 auto}
+.go{position:relative;display:flex;align-items:center;gap:16px;text-align:left;padding:16px 20px 16px 16px;border-radius:22px;overflow:hidden;isolation:isolate;
+  border:1px solid var(--c-line);background:linear-gradient(135deg,var(--c-bg1),var(--c-bg2));
+  transition:transform .35s var(--ease),box-shadow .35s,border-color .35s,opacity .3s;transform-style:preserve-3d;will-change:transform}
+.go.red{--c:var(--crimson);--c-line:rgba(224,38,47,.45);--c-bg1:#2a0a10;--c-bg2:#12060a;--c-glow:rgba(225,29,72,.55)}
+.go.gold{--c:var(--gold);--c-line:rgba(232,196,104,.45);--c-bg1:#2a2108;--c-bg2:#120d05;--c-glow:rgba(232,196,104,.5)}
+.go::before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(120% 140% at var(--mx,20%) var(--my,0%),var(--c-glow),transparent 55%);opacity:.35;transition:opacity .35s}
+.go::after{content:"";position:absolute;top:0;bottom:0;width:60%;left:-80%;z-index:-1;background:linear-gradient(100deg,transparent,rgba(255,255,255,.22),transparent);transform:skewX(-20deg)}
+.go .med{width:74px;height:74px;flex:none;border-radius:50%;position:relative}
+.go .med::before{content:"";position:absolute;inset:-5px;border-radius:50%;background:conic-gradient(from 0deg,var(--c),transparent 40%,var(--c) 70%,transparent);animation:spin 6s linear infinite;-webkit-mask:radial-gradient(circle,transparent 62%,#000 64%);mask:radial-gradient(circle,transparent 62%,#000 64%)}
+.go .med img{width:100%;height:100%;border-radius:50%;object-fit:cover;box-shadow:0 0 22px -4px var(--c-glow)}
+.go .tx{min-width:0;flex:1}
+.go .tx b{display:block;font:700 clamp(15px,3.6vw,19px)/1.15 var(--serif);letter-spacing:.14em;color:#fff}
+.go .tx small{display:block;margin-top:5px;font:600 10px/1.4 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
+.go .st{display:inline-flex;align-items:center;gap:6px;margin-top:9px;font:700 9px/1 var(--sans);letter-spacing:.22em;text-transform:uppercase;color:var(--dim)}
+.go .st i{width:6px;height:6px;border-radius:50%;background:currentColor}
+.go .arr{flex:none;width:22px;height:22px;color:var(--c);transition:transform .3s var(--ease)}
+.go.on{cursor:pointer}
+.go.on .st{color:var(--ok)}
+.go.on .st i{animation:ping 1.8s ease-out infinite;box-shadow:0 0 0 0 rgba(89,201,138,.6)}
+.go.on:hover,.go.on:focus-visible{transform:translateY(-5px);box-shadow:0 18px 50px -14px var(--c-glow);border-color:var(--c)}
+.go.on:hover::before{opacity:.9}
+.go.on:hover::after{animation:sweep .9s ease}
+.go.on:hover .arr{transform:translateX(5px)}
+.go.on:active{transform:translateY(-1px) scale(.99)}
+.go.off{opacity:.42;pointer-events:none;filter:saturate(.5)}
+.go.off .med::before{animation:none;opacity:.3}
+@keyframes sweep{to{left:130%}}
+@media(max-width:640px){.gates{grid-template-columns:1fr}}
+#st{margin-top:26px;color:var(--muted);font-size:.9rem;min-height:3em;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px}
+.sp{width:30px;height:30px;border:3px solid #fff3;border-top-color:var(--gold);border-radius:50%;animation:spin 1s linear infinite}
+.scroll-hint{margin-top:26px;display:inline-flex;flex-direction:column;align-items:center;gap:8px;font:600 9px/1 var(--sans);letter-spacing:.4em;text-transform:uppercase;color:var(--dim)}
+.scroll-hint::after{content:"";width:1px;height:34px;background:linear-gradient(var(--gold),transparent);animation:drip 2s ease-in-out infinite}
+@keyframes drip{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+
+/* ───────── bandeau défilant ───────── */
+.ribbon{overflow:hidden;border-block:1px solid var(--line);background:linear-gradient(90deg,transparent,rgba(232,196,104,.06),transparent);padding:14px 0;-webkit-mask:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent);mask:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent)}
+.ribbon div{display:flex;gap:44px;width:max-content;animation:marq 40s linear infinite;font:700 12px/1 var(--serif);letter-spacing:.38em;color:var(--gold);white-space:nowrap}
+.ribbon span::before{content:"◆";margin-right:44px;color:var(--crimson);font-size:8px;vertical-align:middle}
+@keyframes marq{to{transform:translateX(-50%)}}
+
+/* ───────── sections ───────── */
+.sec{padding:clamp(60px,10vh,110px) 0}
+.sh{text-align:center;margin-bottom:clamp(28px,5vh,52px)}
+.sh h2{font:900 clamp(1.7rem,5.5vw,3rem)/1.1 var(--serif);letter-spacing:.12em;margin-top:14px}
+.sh p{max-width:560px;margin:14px auto 0;color:var(--muted)}
+.orn{display:flex;align-items:center;justify-content:center;gap:14px;margin-top:16px;color:var(--gold2);font-size:9px}
+.orn::before,.orn::after{content:"";width:min(90px,18vw);height:1px;background:linear-gradient(90deg,transparent,var(--gold2))}
+.orn::after{transform:scaleX(-1)}
+
+/* ───────── LE CERCLE DES 8 ───────── */
+.orbit{--S:min(94vw,680px);--R:calc(var(--S)*.385);--m:calc(var(--S)*.205);position:relative;width:var(--S);height:var(--S);margin:0 auto}
+.orbit .halo{position:absolute;inset:3%;border-radius:50%;background:radial-gradient(circle,rgba(232,196,104,.1),transparent 62%)}
+.orbit .rg{position:absolute;border-radius:50%;border:1px solid var(--line)}
+.orbit .rg.a{inset:2%}
+.orbit .rg.b{inset:9%;border-style:dashed;border-color:rgba(232,196,104,.26);animation:spin 120s linear infinite}
+.orbit .rg.c{inset:19%;border-color:rgba(232,196,104,.12)}
+.orbit .rg.b::after,.orbit .rg.a::after{content:"";position:absolute;top:-4px;left:50%;width:7px;height:7px;margin-left:-3.5px;background:var(--gold);transform:rotate(45deg);box-shadow:0 0 12px var(--gold)}
+.ring{position:absolute;inset:0;animation:spin 150s linear infinite}
+.orbit.pause .ring,.orbit.pause .bot .in{animation-play-state:paused}
+.links{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.links line,.links polygon{stroke:rgba(232,196,104,.2);stroke-width:.25;fill:none}
+.links line.pulse{stroke:var(--gold);stroke-width:.5;stroke-dasharray:2 38;stroke-linecap:round;animation:flow 3.2s linear infinite;animation-delay:calc(var(--k)*-.4s);filter:drop-shadow(0 0 1.5px var(--gold))}
+@keyframes flow{from{stroke-dashoffset:40}to{stroke-dashoffset:0}}
+.bot{position:absolute;left:50%;top:50%;width:var(--m);height:var(--m);margin:calc(var(--m)/-2) 0 0 calc(var(--m)/-2);transform:rotate(calc(var(--i)*45deg)) translateY(calc(var(--R)*-1))}
+.bot .in{position:absolute;inset:0;display:grid;place-items:center;transform:rotate(calc(var(--i)*-45deg));animation:cnt 150s linear infinite;background:none;border:0;padding:0;cursor:pointer;color:inherit;font:inherit}
+@keyframes cnt{from{transform:rotate(calc(var(--i)*-45deg))}to{transform:rotate(calc(var(--i)*-45deg - 360deg))}}
+.bot img{width:100%;height:100%;border-radius:50%;object-fit:cover;box-shadow:0 0 0 1px rgba(232,196,104,.3),0 10px 30px -10px #000;transition:transform .45s var(--ease),box-shadow .35s,filter .35s;filter:brightness(.78) saturate(.9)}
+.bot .nm{position:absolute;top:calc(100% + 4px);left:50%;transform:translateX(-50%);white-space:nowrap;font:700 clamp(8px,1.9vw,12px)/1 var(--serif);letter-spacing:.14em;color:var(--gold);opacity:.75;transition:.3s;text-shadow:0 2px 8px #000}
+.bot.act img,.bot .in:hover img{transform:scale(1.2);filter:none;box-shadow:0 0 0 2px var(--gold),0 0 36px 4px rgba(232,196,104,.55)}
+.bot.lu.act img,.bot.lu .in:hover img{box-shadow:0 0 0 2px var(--crimson),0 0 40px 6px rgba(225,29,72,.7)}
+.bot.act .nm,.bot .in:hover .nm{opacity:1;color:#fff;transform:translateX(-50%) translateY(3px) scale(1.12)}
+.bot.act::after{content:"";position:absolute;inset:-14%;border-radius:50%;border:1px solid var(--gold);animation:ringOut 1.8s ease-out infinite;pointer-events:none;transform:rotate(calc(var(--i)*-45deg))}
+.bot.lu.act::after{border-color:var(--crimson)}
+@keyframes ringOut{from{opacity:.9;scale:1}to{opacity:0;scale:1.5}}
+.core{position:absolute;left:50%;top:50%;width:calc(var(--S)*.44);height:calc(var(--S)*.44);transform:translate(-50%,-50%);border-radius:50%;display:grid;place-items:center;text-align:center;padding:9%;
+  background:radial-gradient(circle,rgba(20,14,22,.92),rgba(7,5,10,.88));border:1px solid var(--line);box-shadow:inset 0 0 40px rgba(232,196,104,.08),0 0 60px -10px rgba(232,196,104,.2)}
+.core .wm{position:absolute;inset:14%;color:var(--gold);opacity:.07;pointer-events:none}
+.core .wm .emb{filter:none}
+.core .ci{position:relative;display:grid;gap:6px;justify-items:center;animation:coreIn .5s var(--ease)}
+@keyframes coreIn{from{opacity:0;transform:translateY(8px) scale(.96)}}
+.core .v{font:700 clamp(8px,1.8vw,11px)/1 var(--sans);letter-spacing:.3em;color:var(--dim);text-transform:uppercase}
+.core h3{font:900 clamp(1.05rem,4.4vw,2rem)/1 var(--serif);letter-spacing:.12em;padding-left:.12em}
+.core p{font:600 clamp(7.5px,1.7vw,11px)/1.5 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
+.core .mini{margin-top:4px;padding:9px 16px;border-radius:99px;font:700 clamp(8px,1.7vw,10px)/1 var(--sans);letter-spacing:.22em;text-transform:uppercase;border:1px solid var(--gold);color:var(--gold);transition:.3s}
+.core .mini.on:hover{background:var(--gold);color:#1a1207}
+.core .mini.off{opacity:.35;pointer-events:none}
+.core .mini.rd{border-color:var(--crimson);color:#ff7b7b}
+.core .mini.rd.on:hover{background:var(--crimson);color:#fff}
+.sync{margin:clamp(34px,6vh,60px) auto 0;width:max-content;max-width:100%;padding:14px 26px;border:1px solid var(--gold2);border-radius:14px;font:700 clamp(9px,2.3vw,14px)/1.3 var(--serif);letter-spacing:.2em;text-align:center;color:var(--gold);position:relative;background:rgba(232,196,104,.04)}
+.sync::before,.sync::after{content:"";position:absolute;top:50%;width:10px;height:10px;margin-top:-5px;background:var(--gold);transform:rotate(45deg)}
+.sync::before{left:-5px}.sync::after{right:-5px}
+.sync span{color:var(--crimson);margin:0 .5em}
+
+/* grille des 8 (cartes) */
+.roster{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:clamp(34px,6vh,60px)}
+.card{position:relative;padding:22px 14px 18px;text-align:center;border-radius:20px;border:1px solid var(--line);background:linear-gradient(180deg,var(--panel),var(--night2));transition:transform .35s var(--ease),border-color .3s,box-shadow .3s;overflow:hidden}
+.card:hover{transform:translateY(-6px);border-color:var(--gold);box-shadow:0 18px 40px -18px rgba(232,196,104,.5)}
+.card.lu:hover{border-color:var(--crimson);box-shadow:0 18px 40px -18px rgba(225,29,72,.6)}
+.card img{width:96px;height:96px;margin:0 auto 12px;border-radius:50%;transition:transform .5s var(--ease)}
+.card:hover img{transform:scale(1.08) rotate(4deg)}
+.card .v{font:700 9px/1 var(--sans);letter-spacing:.3em;color:var(--dim);text-transform:uppercase}
+.card h3{margin:6px 0;font:700 17px/1.1 var(--serif);letter-spacing:.14em;color:var(--gold)}
+.card.lu h3{color:#ff6b6b}
+.card p{font:600 9px/1.6 var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+@media(max-width:820px){.roster{grid-template-columns:repeat(2,1fr)}}
+
+/* ───────── LUCIFER ───────── */
+.lucifer{position:relative;background:radial-gradient(80% 70% at 30% 50%,rgba(142,15,23,.28),transparent 70%)}
+.feat{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:center}
+.poster{position:relative;border-radius:26px;overflow:hidden;border:1px solid rgba(224,38,47,.45);box-shadow:0 0 0 1px #000,0 30px 80px -20px rgba(225,29,72,.55);transform-style:preserve-3d;will-change:transform;transition:transform .25s ease-out}
+.poster img{width:100%;height:auto}
+.poster::after{content:"";position:absolute;inset:0;background:radial-gradient(60% 40% at 50% 100%,rgba(255,120,30,.35),transparent 70%);mix-blend-mode:screen;animation:flick 3s ease-in-out infinite;pointer-events:none}
+.poster .glare{position:absolute;inset:0;background:radial-gradient(circle at var(--gx,50%) var(--gy,0%),rgba(255,255,255,.22),transparent 45%);opacity:0;transition:opacity .3s;pointer-events:none;mix-blend-mode:overlay}
+.poster:hover .glare{opacity:1}
+@keyframes flick{0%,100%{opacity:.55}30%{opacity:1}55%{opacity:.7}80%{opacity:.95}}
+.embers{position:absolute;inset:0;pointer-events:none;overflow:hidden;border-radius:inherit}
+.embers i{position:absolute;bottom:-8px;left:calc(var(--x)*1%);width:var(--s);height:var(--s);border-radius:50%;background:radial-gradient(#fff3b0,var(--ember) 60%,transparent 72%);box-shadow:0 0 10px var(--ember);opacity:0;animation:rise var(--d) linear infinite;animation-delay:var(--l)}
+@keyframes rise{0%{opacity:0;transform:translate(0,0)}12%{opacity:1}100%{opacity:0;transform:translate(var(--dx),-70vh)}}
+.txt .big{font:900 clamp(2.6rem,9vw,5.2rem)/.95 var(--serif);letter-spacing:.06em;margin:14px 0 6px;background:linear-gradient(180deg,#ff6a5c,var(--crimson) 50%,var(--crimson2));-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 0 22px rgba(225,29,72,.5));animation:glowT 3.4s ease-in-out infinite}
+@keyframes glowT{50%{filter:drop-shadow(0 0 38px rgba(255,90,60,.75))}}
+.txt .sub{font:600 12px/1 var(--sans);letter-spacing:.55em;text-transform:uppercase;color:var(--gold)}
+.txt .tri{margin:22px 0;font:700 13px/1.4 var(--serif);letter-spacing:.26em;color:#ffb0a8}
+.txt .tri span{color:var(--crimson);margin:0 .6em}
+.txt p{color:var(--muted);max-width:480px}
+.ul{list-style:none;padding:0;margin:20px 0 28px;display:grid;gap:10px}
+.ul li{display:flex;gap:12px;align-items:center;font:600 12px/1.4 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--text)}
+.ul li::before{content:"";flex:none;width:8px;height:8px;background:var(--c,var(--crimson));transform:rotate(45deg);box-shadow:0 0 10px var(--c,var(--crimson))}
+.cta{display:inline-flex;align-items:center;gap:12px;padding:16px 28px;border-radius:16px;font:700 12px/1 var(--sans);letter-spacing:.22em;text-transform:uppercase;color:#fff;border:1px solid transparent;position:relative;overflow:hidden;transition:transform .3s var(--ease),box-shadow .3s,opacity .3s}
+.cta.rd{background:linear-gradient(180deg,#ef3a42,var(--crimson2));border-color:rgba(255,120,120,.4);box-shadow:0 10px 34px -10px rgba(225,29,72,.7)}
+.cta.gd{background:linear-gradient(180deg,#f3d98f,var(--gold2));color:#1a1207;box-shadow:0 10px 34px -10px rgba(232,196,104,.6)}
+.cta.on:hover{transform:translateY(-3px)}
+.cta::after{content:"";position:absolute;top:0;bottom:0;width:50%;left:-70%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.35),transparent);transform:skewX(-20deg)}
+.cta.on:hover::after{animation:sweep .8s ease}
+.cta.off{opacity:.38;pointer-events:none;filter:saturate(.4)}
+.cta small{font:600 9px/1 var(--sans);letter-spacing:.2em;opacity:.8}
+@media(max-width:860px){.feat{grid-template-columns:1fr}.feat .poster{max-width:520px;margin:0 auto}.txt{text-align:center}.txt p{margin-inline:auto}.ul{justify-items:center}}
+
+/* ───────── GENUIS ───────── */
+.genuis{background:radial-gradient(80% 70% at 70% 50%,rgba(232,196,104,.1),transparent 70%)}
+.feat.rev .vis{order:2}
+.vis.gm{position:relative;display:grid;place-items:center;aspect-ratio:1}
+.gm .rays{position:absolute;inset:0;border-radius:50%;background:repeating-conic-gradient(from 0deg,rgba(232,196,104,.2) 0 4deg,transparent 4deg 15deg);-webkit-mask:radial-gradient(circle,transparent 30%,#000 32%,transparent 70%);mask:radial-gradient(circle,transparent 30%,#000 32%,transparent 70%);animation:spin 50s linear infinite}
+.gm .big-med{position:relative;width:62%;height:auto;aspect-ratio:1/1;align-self:center;justify-self:center;border-radius:50%;box-shadow:0 0 70px -6px rgba(232,196,104,.55);animation:floaty 6s ease-in-out infinite}
+.gm::before,.gm::after{content:"";position:absolute;border-radius:50%;border:1px solid var(--line)}
+.gm::before{inset:6%}.gm::after{inset:-2%;border-style:dashed;animation:spin 90s linear infinite reverse}
+@keyframes floaty{50%{transform:translateY(-12px)}}
+.genuis .txt .big{background:linear-gradient(180deg,var(--gold3),var(--gold) 55%,var(--gold2));-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 0 20px rgba(232,196,104,.4));animation:none}
+.genuis .txt .tri{color:var(--gold3)}
+.genuis .txt .tri span{color:var(--gold2)}
+@media(max-width:860px){.feat.rev .vis{order:0}}
+
+/* ───────── LE SYSTÈME ───────── */
+.system .poster{max-width:640px;margin:0 auto;border-color:rgba(232,196,104,.4);box-shadow:0 0 0 1px #000,0 30px 90px -24px rgba(232,196,104,.45)}
+.system .poster::after{background:radial-gradient(50% 40% at 50% 45%,rgba(232,196,104,.2),transparent 70%);animation:flick 5s ease-in-out infinite}
+.sys-cap{margin-top:26px;text-align:center;font:600 11px/1.8 var(--sans);letter-spacing:.3em;text-transform:uppercase;color:var(--muted)}
+.sys-cap b{color:var(--gold);font-weight:700}
+
+/* ───────── pied de page ───────── */
+footer{margin-top:40px;border-top:1px solid var(--line);background:linear-gradient(to bottom,transparent,rgba(0,0,0,.55));padding:clamp(40px,7vh,70px) 0 calc(26px + env(safe-area-inset-bottom))}
+.fg{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:36px}
+.fb .emb{width:120px;color:var(--gold);margin-bottom:14px}
+.fb h4{font:900 18px/1 var(--serif);letter-spacing:.2em}
+.fb p{margin-top:12px;color:var(--muted);font-size:14px;max-width:340px}
+footer h5{font:700 10px/1 var(--sans);letter-spacing:.34em;text-transform:uppercase;color:var(--gold);margin-bottom:16px}
+footer ul{list-style:none;padding:0;display:grid;gap:10px}
+footer li a{font:600 12px/1.3 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--muted);transition:.25s;display:inline-flex;align-items:center;gap:8px}
+footer li a:hover{color:var(--gold);transform:translateX(4px)}
+footer li a.off{opacity:.4;pointer-events:none}
+footer li a i{width:6px;height:6px;border-radius:50%;background:var(--dim)}
+footer li a.on i{background:var(--ok);box-shadow:0 0 8px var(--ok)}
+.fmini{display:flex;gap:8px;margin-top:20px;flex-wrap:wrap}
+.fmini img{width:30px;height:30px;border-radius:50%;opacity:.7;transition:.3s}
+.fmini img:hover{opacity:1;transform:translateY(-3px) scale(1.12)}
+.fbot{margin-top:40px;padding-top:22px;border-top:1px solid var(--line2);display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;font:600 10px/1.6 var(--sans);letter-spacing:.22em;text-transform:uppercase;color:var(--dim)}
+.fbot b{color:var(--gold);font-weight:700}
+@media(max-width:760px){.fg{grid-template-columns:1fr;text-align:center}.fb p{margin-inline:auto}.fb .emb{margin-inline:auto}footer li a{justify-content:center}.fmini{justify-content:center}.fbot{justify-content:center;text-align:center}}
+
+/* ───────── révélations au scroll ───────── */
+.js .rv{opacity:0;transform:translateY(26px);transition:opacity .9s ease,transform .9s var(--ease);transition-delay:var(--dl,0s)}
+.js .rv.in{opacity:1;transform:none}
+.to-top{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:40;width:46px;height:46px;border-radius:50%;display:grid;place-items:center;background:rgba(18,13,21,.85);border:1px solid var(--line);color:var(--gold);backdrop-filter:blur(8px);opacity:0;pointer-events:none;transform:translateY(10px);transition:.3s;cursor:pointer}
+.to-top.show{opacity:1;pointer-events:auto;transform:none}
+.to-top:hover{background:var(--gold);color:#1a1207}
+
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  .js .rv{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+
+<div class="aur"><i></i><i></i><i></i></div>
+<canvas id="stars" aria-hidden="true"></canvas>
+
+<!-- intro (une fois par session, cliquable pour passer) -->
+<div id="intro" aria-hidden="true">
+  <div data-emblem="intro"></div>
+  <div class="it" id="it"></div>
+  <div class="is">THE MULTIBOT OF 8</div>
+</div>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Absolute So More — haut de page"><span data-emblem></span>ABS</a>
+    <nav class="nav" aria-label="Navigation">
+      <a href="#acces">Accès</a><a href="#les-8">Les 8</a><a href="#lucifer">Lucifer</a><a href="#sec-genuis">Genuis</a><a href="#systeme">Le système</a>
+    </nav>
+    <div class="pill wait" id="pill"><i></i><span id="pt">Connexion…</span></div>
+  </div>
+</header>
+
+<main id="top">
+<!-- ═════════ ACCÈS (comportement d’origine conservé) ═════════ -->
+<section class="hero" id="acces">
+  <div class="wrap">
+    <div class="sigil"><span data-emblem style="display:block;width:100%"></span></div>
+    <h1>LE SANCTUAIRE</h1>
+    <div class="by">Absolute So More</div>
+    <p class="lead">Site officiel d’Absolute So More. Les applications changent régulièrement d’adresse : le Sanctuaire retrouve toujours le bon lien pour toi.</p>
+
+    <div class="choose">Choisis ton espace</div>
+    <div class="gates">
+      <a id="c" class="go red off" data-t="c" data-tilt href="#" aria-disabled="true">
+        <span class="med"><img src="assets/bots/lucifer.webp" alt="" width="74" height="74"></span>
+        <span class="tx"><b>ORDER TRINITY</b><small>Lucifer · The Tempter</small><span class="st"><i></i><em>Hors ligne</em></span></span>
+        <svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </a>
+      <a id="g" class="go gold off" data-t="g" data-tilt href="#" aria-disabled="true">
+        <span class="med"><img src="assets/bots/genuis.webp" alt="" width="74" height="74"></span>
+        <span class="tx"><b>GENUIS</b><small>Play · Rise · Conquer</small><span class="st"><i></i><em>Hors ligne</em></span></span>
+        <svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </a>
+    </div>
+    <div id="st"><div class="sp"></div>Le site redémarre, nouvelle adresse dans un instant…</div>
+    <a class="scroll-hint" href="#les-8">Découvrir</a>
+  </div>
+</section>
+
+<div class="ribbon" aria-hidden="true"><div id="rib"></div></div>
+
+<!-- ═════════ LE CERCLE DES 8 ═════════ -->
+<section class="sec" id="les-8">
+  <div class="wrap">
+    <div class="sh rv">
+      <div class="eyebrow">Multibot of 8</div>
+      <h2 class="gt">LES HUIT ENTITÉS</h2>
+      <div class="orn">◆</div>
+      <p>Huit bots, une seule identité : Absolute So More. Survole ou touche une entité pour la découvrir.</p>
+    </div>
+
+    <div class="orbit rv" id="orbit">
+      <div class="halo"></div>
+      <div class="rg a"></div><div class="rg b"></div><div class="rg c"></div>
+      <div class="ring" id="ring"></div>
+      <div class="core" id="core" aria-live="polite"></div>
+    </div>
+
+    <div class="sync rv">ABS<span>◆</span>8 ENTITIES<span>◆</span>SYNCHRONIZED</div>
+
+    <div class="roster" id="roster"></div>
+  </div>
+</section>
+
+<!-- ═════════ LUCIFER ═════════ -->
+<section class="sec lucifer" id="lucifer">
+  <div class="wrap feat">
+    <div class="vis rv">
+      <div class="poster" data-tilt2>
+        <img src="assets/lucifer.jpg" alt="Lucifer — The Tempter" width="900" height="900" loading="lazy">
+        <div class="embers" id="embers"></div>
+        <div class="glare"></div>
+      </div>
+    </div>
+    <div class="txt rv" style="--dl:.15s">
+      <div class="eyebrow">So More V8 · Absolute So More Network</div>
+      <div class="big">LUCIFER</div>
+      <div class="sub">The Tempter</div>
+      <div class="tri">TEMPT<span>◆</span>INFLUENCE<span>◆</span>DOMINATE</div>
+      <p>L’identité qui gouverne le clan. Lucifer tente, séduit et manipule : gestion du clan, grades, ordres et cérémonies, jusque dans les moindres détails.</p>
+      <ul class="ul"><li>Tempt · Seduce · Manipulate</li><li>The Tempter of Clans</li><li>Clan Management</li></ul>
+      <a class="cta rd go2 off" data-t="c" href="#" aria-disabled="true">Entrer dans ORDER TRINITY <small>→</small></a>
+    </div>
+  </div>
+</section>
+
+<!-- ═════════ GENUIS ═════════ -->
+<section class="sec genuis" id="sec-genuis">
+  <div class="wrap feat rev">
+    <div class="vis gm rv">
+      <div class="rays"></div>
+      <img class="big-med" src="assets/bots/genuis.webp" alt="Genuis — le scarabée ailé" width="256" height="256" loading="lazy">
+    </div>
+    <div class="txt rv" style="--dl:.15s">
+      <div class="eyebrow">So More V2</div>
+      <div class="big">GENUIS</div>
+      <div class="sub">Le jeu du réseau</div>
+      <div class="tri">PLAY<span>◆</span>RISE<span>◆</span>CONQUER</div>
+      <p>Le jeu RPG du réseau So More : monte en niveau, ouvre des coffres, gagne des pièces et défie les autres joueurs dans un univers vif et rapide.</p>
+      <ul class="ul" style="--c:var(--gold)"><li>Progression &amp; récompenses</li><li>Réseau social intégré</li><li>Jouable sur mobile</li></ul>
+      <a class="cta gd go2 off" data-t="g" href="#" aria-disabled="true">Jouer à GENUIS <small>→</small></a>
+    </div>
+  </div>
+</section>
+
+<!-- ═════════ LE SYSTÈME ═════════ -->
+<section class="sec system" id="systeme">
+  <div class="wrap">
+    <div class="sh rv">
+      <div class="eyebrow">Fallback Identity</div>
+      <h2 class="gt">LE SYSTÈME</h2>
+      <div class="orn">◆</div>
+    </div>
+    <div class="poster rv" data-tilt2>
+      <img src="assets/absolute-so-more.jpg" alt="Absolute So More — Multibot of 8 : Horus, Genuis, Nemesis, Hypnos, Thanatos, Akhenaton, Lucifer, Anubis" width="900" height="900" loading="lazy">
+      <div class="glare"></div>
+    </div>
+    <p class="sys-cap rv"><b>ABS</b> · 8 entities · Synchronized<br>Always online · Eternal connection</p>
+  </div>
+</section>
+</main>
+
+<!-- ═════════ PIED DE PAGE ═════════ -->
+<footer>
+  <div class="wrap">
+    <div class="fg">
+      <div class="fb">
+        <span data-emblem style="display:block"></span>
+        <h4>ABSOLUTE SO MORE</h4>
+        <p>Le Sanctuaire est le site officiel d’Absolute So More, créateur de So More : un relais vers les applications du réseau et une vitrine du multibot de 8 entités.</p>
+        <div class="fmini" id="fmini"></div>
+      </div>
+      <div>
+        <h5>Naviguer</h5>
+        <ul>
+          <li><a href="#acces">Accès</a></li>
+          <li><a href="#les-8">Les 8 entités</a></li>
+          <li><a href="#lucifer">Lucifer</a></li>
+          <li><a href="#sec-genuis">Genuis</a></li>
+          <li><a href="#systeme">Le système</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Espaces</h5>
+        <ul>
+          <li><a class="go2 off" data-t="c" href="#"><i></i>ORDER TRINITY</a></li>
+          <li><a class="go2 off" data-t="g" href="#"><i></i>GENUIS</a></li>
+        </ul>
+        <div class="pill wait" id="pill2" style="margin-top:20px;width:max-content"><i></i><span id="pt2">Connexion…</span></div>
+      </div>
+    </div>
+    <div class="fbot">
+      <span><b>ABS</b> · 8 entities · Synchronized</span>
+      <span>© <span id="yr">2026</span> Absolute So More — So More</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="up" aria-label="Retour en haut"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
+
 <script>
 const $=i=>document.getElementById(i);
+const REDUCE=matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+/* ═════════ 1. RELAIS — logique d’origine (liens, ping, redirection) ═════════ */
 async function alive(u){u=u.replace(/\/genuis\/?$/,"");try{const r=await fetch(u+"/api/ping",{cache:"no-store",signal:AbortSignal.timeout(8000)});return r.ok}catch{return false}}
+let LIVE={c:false,g:false,cu:"#",gu:"#"};
+function paint(){
+  document.querySelectorAll("[data-t]").forEach(a=>{
+    const ok=a.dataset.t==="c"?LIVE.c:LIVE.g, href=a.dataset.t==="c"?LIVE.cu:LIVE.gu;
+    a.href=ok?href:"#";
+    a.classList.toggle("on",ok);a.classList.toggle("off",!ok);
+    a.setAttribute("aria-disabled",ok?"false":"true");
+    a.tabIndex=ok?0:-1;
+    const em=a.querySelector(".st em");if(em)em.textContent=ok?"En ligne":"Hors ligne";
+  });
+  const any=LIVE.c||LIVE.g;
+  for(const [p,t] of [["pill","pt"],["pill2","pt2"]]){
+    $(p).className="pill "+(any?"on":"wait");
+    $(t).textContent=any?"En ligne":"Redémarrage…";
+  }
+  if(typeof refreshCore==="function")refreshCore();
+}
 async function tick(){
   let j;try{j=await (await fetch("links.json?t="+Date.now(),{cache:"no-store"})).json()}catch{return}
   const [okC,okG]=await Promise.all([j.clan&&j.status==="online"?alive(j.clan):false,j.genuis&&j.status==="online"?alive(j.genuis):false]);
-  for(const [id,u,ok,p] of [["c",j.clan,okC,"/bienvenue"],["g",j.genuis,okG,"/bienvenue"]]){const a=$(id);a.href=ok?u+p:"#";a.className="b "+(ok?"on":"off")}
+  LIVE={c:okC,g:okG,cu:okC?j.clan+"/bienvenue":"#",gu:okG?j.genuis+"/bienvenue":"#"};
+  paint();
   $("st").innerHTML=(okC||okG)?"":'<div class="sp"></div>Le site redémarre, nouvelle adresse dans un instant…';
   const to=(location.hash||"").slice(1);if(to&&((to==="app"&&okC)||(to==="genuis"&&okG)))location.replace(to==="app"?j.clan+"/bienvenue":j.genuis+"/bienvenue");
 }
+document.addEventListener("click",e=>{const a=e.target.closest("[data-t]");if(a&&a.classList.contains("off"))e.preventDefault()});
 tick();setInterval(tick,30000);
-</script></body></html>
+
+/* ═════════ 2. EMBLÈME ABS (œil ailé couronné) ═════════ */
+function emblem(){
+  const p=d=>`<path pathLength="1" d="${d}"/>`;
+  const wing=`${p("M92 70C74 52 40 46 4 56")}${p("M90 74C70 62 40 58 8 66")}${p("M92 80C70 74 42 76 16 88")}${p("M96 86C76 86 54 92 34 104")}${p("M102 91C88 96 74 104 60 116")}${p("M108 95C98 102 90 110 82 122")}${p("M4 56C12 62 10 66 8 66")}${p("M8 66C14 72 12 80 16 88")}${p("M16 88C22 94 28 98 34 104")}`;
+  return `<svg class="emb" viewBox="0 0 240 130" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+  ${p("M102 40L106 24L114 33L120 17L126 33L134 24L138 40Z")}${p("M104 45H136")}
+  <g>${wing}</g><g transform="translate(240 0) scale(-1 1)">${wing}</g>
+  ${p("M86 78Q120 50 154 78Q120 106 86 78Z")}
+  <circle pathLength="1" cx="120" cy="78" r="13"/><circle class="fillme" cx="120" cy="78" r="5"/>
+  ${p("M120 106V122")}<path class="fillme" d="M120 124l3 4-3 4-3-4z"/>
+</svg>`}
+document.querySelectorAll("[data-emblem]").forEach(el=>{el.innerHTML=emblem()});
+
+/* ═════════ 3. INTRO ═════════ */
+{
+  const root=document.documentElement;
+  if(root.classList.contains("intro")){
+    const t=$("it");"ABSOLUTE SO MORE".split("").forEach((ch,n)=>{const s=document.createElement("span");s.style.setProperty("--n",n);s.textContent=ch===" "?"\u00a0":ch;t.append(s)});
+    let done=false;const end=()=>{if(done)return;done=true;try{sessionStorage.setItem("abs-intro","1")}catch{}root.classList.remove("intro")};
+    $("intro").addEventListener("click",end);addEventListener("keydown",end,{once:true});
+    setTimeout(end,3700);
+  }
+}
+
+/* ═════════ 4. LES 8 ENTITÉS ═════════ */
+const BOTS=[
+  {k:"horus",n:"HORUS",v:1,w:["Observe","Protect","Govern"]},
+  {k:"genuis",n:"GENUIS",v:2,w:["Play","Rise","Conquer"],app:"g",d:"Le jeu RPG du réseau So More"},
+  {k:"nemesis",n:"NEMESIS",v:3,w:["Rule","Judge","Dominate"]},
+  {k:"hypnos",n:"HYPNOS",v:4,w:["Think","Dream","Predict"]},
+  {k:"thanatos",n:"THANATOS",v:5,w:["End","Decide","Silence"]},
+  {k:"akhenaton",n:"AKHENATON",v:6,w:["Create","Illuminate","Transcend"]},
+  {k:"anubis",n:"ANUBIS",v:7,w:["Watch","Weigh","Preserve"]},
+  {k:"lucifer",n:"LUCIFER",v:8,w:["Tempt","Influence","Dominate"],app:"c",red:true,d:"The Tempter of Clans"}
+];
+const ring=$("ring"),core=$("core"),orbit=$("orbit");
+{ /* liens de synchronisation (octogone + rayons qui pulsent) */
+  const pts=BOTS.map((_,i)=>{const a=(i*45-90)*Math.PI/180;return [50+38.5*Math.cos(a),50+38.5*Math.sin(a)]});
+  let s=`<svg class="links" viewBox="0 0 100 100" aria-hidden="true"><polygon points="${pts.map(p=>p.join(",")).join(" ")}"/>`;
+  pts.forEach((p,i)=>{s+=`<line x1="50" y1="50" x2="${p[0]}" y2="${p[1]}"/><line class="pulse" style="--k:${i}" x1="50" y1="50" x2="${p[0]}" y2="${p[1]}" pathLength="40"/>`});
+  ring.innerHTML=s+"</svg>";
+}
+BOTS.forEach((b,i)=>{
+  const d=document.createElement("div");d.className="bot"+(b.red?" lu":"");d.style.setProperty("--i",i);
+  d.innerHTML=`<button class="in" type="button" aria-label="${b.n}"><img src="assets/bots/${b.k}.webp" alt="" width="128" height="128"><span class="nm">${b.n}</span></button>`;
+  d.querySelector("button").addEventListener("click",()=>{pin=true;select(i)});
+  d.querySelector("button").addEventListener("pointerenter",e=>{if(e.pointerType==="mouse")select(i)});
+  b.el=d;ring.append(d);
+});
+let cur=-1,pin=false;
+function select(i){cur=i;BOTS.forEach((b,k)=>b.el.classList.toggle("act",k===i));refreshCore(true)}
+function refreshCore(anim){
+  const b=BOTS[cur<0?0:cur];if(!b)return;
+  const live=b.app?(b.app==="c"?LIVE.c:LIVE.g):false;
+  const href=b.app?(b.app==="c"?LIVE.cu:LIVE.gu):"#";
+  const col=b.red?"#ff5a4f":"var(--gold)";
+  const btn=b.app?`<a class="mini ${b.red?"rd":""} ${live?"on":"off"}" href="${live?href:"#"}">${live?"Entrer":"Hors ligne"}</a>`:"";
+  core.innerHTML=`<div class="wm">${emblem()}</div><div class="ci" ${anim?"":'style="animation:none"'}><span class="v">So More · V${b.v}</span><h3 style="color:${col}">${b.n}</h3><p>${b.w.join(" · ")}</p>${btn}</div>`;
+}
+select(0);
+/* rotation automatique de la mise en avant tant que l’utilisateur n’a rien choisi */
+let auto=null;
+function startAuto(){if(REDUCE||auto)return;auto=setInterval(()=>{if(!pin&&!document.hidden)select((cur+1)%8)},3600)}
+startAuto();
+orbit.addEventListener("pointerenter",()=>orbit.classList.add("pause"));
+orbit.addEventListener("pointerleave",()=>{orbit.classList.remove("pause");pin=false});
+orbit.addEventListener("focusin",()=>{pin=true;orbit.classList.add("pause")});
+orbit.addEventListener("focusout",()=>{pin=false;orbit.classList.remove("pause")});
+core.addEventListener("pointerenter",()=>{pin=true});
+
+/* cartes de la liste */
+$("roster").innerHTML=BOTS.map((b,i)=>`<div class="card rv ${b.red?"lu":""}" style="--dl:${(i%4)*.08}s"><img src="assets/bots/${b.k}.webp" alt="" width="96" height="96" loading="lazy"><div class="v">So More V${b.v}</div><h3>${b.n}</h3><p>${b.w.join(" · ")}</p></div>`).join("");
+$("fmini").innerHTML=BOTS.map(b=>`<img src="assets/bots/${b.k}.webp" alt="${b.n}" title="${b.n}" width="30" height="30" loading="lazy">`).join("");
+
+/* bandeau */
+{const items=BOTS.flatMap(b=>b.w).concat(["Absolute So More","Eternal Connection","Always Online"]);
+ const h=items.map(t=>`<span>${t.toUpperCase()}</span>`).join("");$("rib").innerHTML=h+h}
+
+/* ═════════ 5. BRAISES DE LUCIFER ═════════ */
+$("embers").innerHTML=Array.from({length:16},(_,i)=>`<i style="--x:${(Math.random()*90+5).toFixed(0)};--s:${(Math.random()*4+3).toFixed(1)}px;--d:${(Math.random()*4+4).toFixed(1)}s;--l:${(-Math.random()*8).toFixed(1)}s;--dx:${(Math.random()*80-40).toFixed(0)}px"></i>`).join("");
+
+/* ═════════ 6. INTERACTIONS (tilt, reveal, retour haut) ═════════ */
+const fine=matchMedia("(hover:hover) and (pointer:fine)").matches;
+if(fine&&!REDUCE){
+  document.querySelectorAll("[data-tilt]").forEach(el=>{
+    el.addEventListener("pointermove",e=>{const r=el.getBoundingClientRect(),x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height;
+      el.style.setProperty("--mx",(x*100)+"%");el.style.setProperty("--my",(y*100)+"%");
+      if(el.classList.contains("on"))el.style.transform=`translateY(-5px) perspective(700px) rotateX(${(.5-y)*7}deg) rotateY(${(x-.5)*9}deg)`});
+    el.addEventListener("pointerleave",()=>{el.style.transform=""});
+  });
+  document.querySelectorAll("[data-tilt2]").forEach(el=>{
+    el.addEventListener("pointermove",e=>{const r=el.getBoundingClientRect(),x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height;
+      el.style.setProperty("--gx",(x*100)+"%");el.style.setProperty("--gy",(y*100)+"%");
+      el.style.transform=`perspective(900px) rotateX(${(.5-y)*6}deg) rotateY(${(x-.5)*8}deg)`});
+    el.addEventListener("pointerleave",()=>{el.style.transform=""});
+  });
+}
+{const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}}),{threshold:.14,rootMargin:"0px 0px -6% 0px"});
+ const watch=()=>document.querySelectorAll(".rv:not(.in)").forEach(el=>io.observe(el));watch();}
+const up=$("up");addEventListener("scroll",()=>up.classList.toggle("show",scrollY>700),{passive:true});
+up.addEventListener("click",()=>scrollTo({top:0,behavior:REDUCE?"auto":"smooth"}));
+$("yr").textContent=new Date().getFullYear();
+
+/* ═════════ 7. POUSSIÈRE D’OR (canvas) ═════════ */
+if(!REDUCE){
+  const cv=$("stars"),g=cv.getContext("2d");let W,H,P=[],px=0,py=0,run=true,dpr=Math.min(devicePixelRatio||1,2);
+  const mk=(init)=>({x:Math.random()*W,y:init?Math.random()*H:H+10,r:Math.random()*1.6*dpr+.4*dpr,v:(Math.random()*.25+.06)*dpr,dx:(Math.random()-.5)*.12*dpr,ph:Math.random()*6.28,z:Math.random()*.9+.1,red:Math.random()<.16});
+  const size=()=>{W=cv.width=innerWidth*dpr;H=cv.height=innerHeight*dpr;const n=Math.min(110,Math.round(innerWidth*innerHeight/14000));P=Array.from({length:n},()=>mk(true))};
+  size();addEventListener("resize",size);
+  addEventListener("pointermove",e=>{px=(e.clientX/innerWidth-.5);py=(e.clientY/innerHeight-.5)},{passive:true});
+  document.addEventListener("visibilitychange",()=>{run=!document.hidden;if(run)loop()});
+  function loop(){if(!run)return;g.clearRect(0,0,W,H);g.globalCompositeOperation="lighter";
+    for(const p of P){p.y-=p.v;p.x+=p.dx;p.ph+=.02;if(p.y<-10||p.x<-10||p.x>W+10)Object.assign(p,mk(false));
+      const a=(.25+.55*Math.abs(Math.sin(p.ph)))*p.z,x=p.x+px*40*p.z*dpr,y=p.y+py*30*p.z*dpr;
+      const c=p.red?"255,70,70":"232,196,104";
+      g.fillStyle=`rgba(${c},${a*.18})`;g.beginPath();g.arc(x,y,p.r*4,0,6.283);g.fill();
+      g.fillStyle=`rgba(${c},${a})`;g.beginPath();g.arc(x,y,p.r,0,6.283);g.fill()}
+    requestAnimationFrame(loop)}
+  loop();
+}
+</script>
+</body>
+</html>
