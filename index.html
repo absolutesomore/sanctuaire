@@ -427,6 +427,155 @@ body.bp::before{background:radial-gradient(120% 60% at 50% -10%,rgba(var(--bcr),
 .toast.show{opacity:1;transform:translate(-50%,0)}
 .toast b{color:var(--gold)}
 
+/* ═════════ LANGUE · HEADER · PAGES (tarifs, créer, à propos, légal) ═════════ */
+.tools{display:flex;align-items:center;gap:10px}
+.lg{display:inline-flex;align-items:center;gap:8px;padding:8px 12px;border-radius:99px;border:1px solid var(--line2);background:rgba(255,255,255,.04);color:var(--muted);font:700 10px/1 var(--sans);letter-spacing:.2em;cursor:pointer;transition:.25s}
+.lg svg{width:15px;height:15px}
+.lg:hover{color:var(--gold);border-color:var(--line)}
+.burger{display:none;width:40px;height:36px;border-radius:10px;border:1px solid var(--line2);background:rgba(255,255,255,.04);color:var(--gold);cursor:pointer;place-items:center}
+.burger svg{width:18px;height:18px}
+@media(max-width:820px){
+  .burger{display:grid}
+  .nav{display:none;position:absolute;left:0;right:0;top:100%;flex-direction:column;gap:2px;padding:10px 20px 16px;background:rgba(7,5,10,.97);border-bottom:1px solid var(--line);backdrop-filter:blur(12px)}
+  .nav.open{display:flex}
+  .nav a{padding:14px 12px;font-size:12px}
+  .pill{padding:8px 10px}
+  .pill span{max-width:84px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+}
+dialog{border:0;padding:0;margin:auto;background:none;color:inherit;max-width:100vw;max-height:100dvh;overflow:visible}
+dialog::backdrop{background:rgba(3,2,6,.78);backdrop-filter:blur(6px)}
+.dlg{width:min(560px,calc(100vw - 24px));max-height:calc(100dvh - 24px);overflow:auto;margin:auto;border-radius:24px;padding:clamp(20px,4vw,30px);border:1px solid rgba(var(--bcr,232,196,104),.5);background:linear-gradient(180deg,#171019,#0c080f);box-shadow:0 40px 100px -20px #000,0 0 60px -20px rgba(var(--bcr,232,196,104),.5)}
+.dlg h3{font:900 clamp(1.15rem,4vw,1.4rem)/1.2 var(--serif);letter-spacing:.08em;padding-inline-end:40px}
+.dlg .x{position:absolute;top:14px;inset-inline-end:14px;width:38px;height:38px;border-radius:50%;border:1px solid var(--line2);background:rgba(255,255,255,.05);color:var(--muted);cursor:pointer;display:grid;place-items:center;font-size:18px}
+.dlg .x:hover{color:#fff;border-color:var(--gold)}
+.dlg-w{position:relative}
+.lgl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:30px}
+.lgl button{display:flex;align-items:center;gap:10px;padding:12px 14px;border-radius:12px;border:1px solid var(--line2);background:rgba(255,255,255,.03);color:var(--text);font:600 14px/1.2 var(--sans);cursor:pointer;text-align:start;transition:.2s}
+.lgl button b{flex:none;width:30px;font:700 10px/1 var(--sans);letter-spacing:.14em;color:var(--gold)}
+.lgl button:hover{border-color:var(--gold);background:rgba(232,196,104,.08)}
+.lgl button.cur{border-color:var(--gold);background:rgba(232,196,104,.14)}
+.lgn{margin-top:16px;font-size:12px;color:var(--dim);line-height:1.6}
+.lgn a{color:var(--gold);text-decoration:underline;text-underline-offset:3px}
+html.nl *{letter-spacing:.02em!important}
+html.nl .eyebrow,html.nl .fl,html.nl footer h5{letter-spacing:.08em!important}
+html[dir=rtl] .back svg,html[dir=rtl] .go .arr,html[dir=rtl] .gl span{transform:scaleX(-1)}
+html[dir=rtl] .ul li,html[dir=rtl] .steps li{text-align:right}
+
+/* teaser accueil */
+.duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.tz{position:relative;display:flex;flex-direction:column;align-items:flex-start;gap:12px;padding:clamp(22px,4vw,34px);border-radius:24px;border:1px solid rgba(var(--bcr),.4);background:linear-gradient(160deg,rgba(var(--bcr),.14),rgba(10,7,13,.9) 60%);overflow:hidden;isolation:isolate}
+.tz::before{content:"";position:absolute;width:260px;height:260px;border-radius:50%;inset-inline-end:-80px;top:-90px;background:radial-gradient(circle,rgba(var(--bcr),.35),transparent 70%);z-index:-1;animation:breathe 6s ease-in-out infinite}
+.tz .eyebrow{color:rgb(var(--bcr))}
+.tz h3{font:900 clamp(1.3rem,4.4vw,1.8rem)/1.15 var(--serif);letter-spacing:.08em}
+.tz p{color:var(--muted);font-size:14.5px;max-width:420px}
+@media(max-width:760px){.duo{grid-template-columns:1fr}}
+
+/* pages */
+#pgview{display:none}
+body.pg #pgview{display:block}
+body.pg #top,body.pg #botview{display:none}
+body.pg{--bcr:232,196,104}
+.pgw{padding:clamp(22px,5vh,50px) 0 clamp(40px,8vh,90px)}
+.pgh{text-align:center;margin:clamp(22px,4vh,40px) 0 clamp(26px,5vh,46px)}
+.pgh h1{font:900 clamp(2rem,7vw,3.6rem)/1.08 var(--serif);letter-spacing:.1em;margin-top:14px}
+.pgh p{max-width:620px;margin:16px auto 0;color:var(--muted)}
+.tabs{display:inline-flex;gap:6px;padding:5px;border-radius:99px;border:1px solid var(--line);background:rgba(255,255,255,.03);margin:0 auto 28px}
+.tabs button{padding:12px 20px;border-radius:99px;border:0;background:none;color:var(--muted);font:700 11px/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;cursor:pointer;transition:.25s}
+.tabs button.on{background:linear-gradient(180deg,#f3d98f,var(--gold2));color:#1a1207}
+.tc{text-align:center}
+.pgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.pr{position:relative;display:flex;flex-direction:column;align-items:center;text-align:center;gap:8px;padding:24px 16px 20px;border-radius:22px;border:1px solid rgba(var(--bcr),.28);background:linear-gradient(180deg,rgba(var(--bcr),.1),rgba(10,7,13,.92) 70%);transition:transform .35s var(--ease),border-color .3s,box-shadow .3s;isolation:isolate}
+.pr:hover{transform:translateY(-6px);border-color:rgb(var(--bcr));box-shadow:0 18px 44px -16px rgba(var(--bcr),.7)}
+.pr img{width:86px;height:86px;border-radius:50%;box-shadow:0 0 36px -8px rgba(var(--bcr),.7);margin-bottom:6px}
+.pr h3{font:700 17px/1.1 var(--serif);letter-spacing:.14em;color:rgb(var(--bcr))}
+.pr .amt{margin-top:6px;font:900 clamp(1.5rem,4vw,2rem)/1 var(--serif);color:#fff}
+.pr .amt small{font:600 12px/1 var(--sans);color:var(--muted);letter-spacing:.06em;margin-inline-start:4px}
+.pr .nt{font:600 10px/1.5 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
+.pr .ins{font-size:12px;color:var(--dim);line-height:1.5;min-height:3em}
+.pr .cta{margin-top:auto;width:100%;justify-content:center;padding:14px 12px;font-size:11px}
+.pr .badge{position:absolute;top:12px;inset-inline-end:12px;font:700 8px/1 var(--sans);letter-spacing:.2em;text-transform:uppercase;padding:6px 8px;border-radius:99px;background:rgb(var(--bcr));color:#10080a}
+@media(max-width:980px){.pgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:420px){.pgrid{gap:10px}.pr{padding:20px 10px 16px}.pr .cta{font-size:10px;letter-spacing:.12em}}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:clamp(36px,6vh,60px)}
+.box{padding:24px;border-radius:20px;border:1px solid var(--line);background:linear-gradient(180deg,var(--panel),var(--night2))}
+.box h3{font:700 14px/1.2 var(--serif);letter-spacing:.16em;color:var(--gold);margin-bottom:12px}
+.box .ul{margin:0}
+@media(max-width:760px){.two{grid-template-columns:1fr}}
+details.q{border:1px solid var(--line2);border-radius:14px;background:rgba(255,255,255,.025);margin-top:10px;padding:0 18px}
+details.q summary{cursor:pointer;list-style:none;padding:16px 0;font:700 13px/1.4 var(--sans);letter-spacing:.06em;display:flex;justify-content:space-between;gap:12px}
+details.q summary::-webkit-details-marker{display:none}
+details.q summary::after{content:"+";color:var(--gold);font-size:18px;line-height:1}
+details.q[open] summary::after{content:"–"}
+details.q p{padding:0 0 16px;color:var(--muted);font-size:14px}
+.faq{max-width:760px;margin:clamp(36px,6vh,60px) auto 0}
+.faq h2,.sec-t{font:900 clamp(1.3rem,4.4vw,1.9rem)/1.15 var(--serif);letter-spacing:.1em;text-align:center;margin-bottom:18px}
+.note{max-width:760px;margin:30px auto 0;padding:14px 18px;border-radius:14px;border:1px dashed rgba(255,138,31,.4);background:rgba(255,138,31,.05);color:#ffc58a;font-size:12.5px;line-height:1.6;text-align:center}
+
+/* créer son bot */
+.tl{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;counter-reset:z;position:relative}
+.tl .st4{position:relative;padding:22px 16px;border-radius:20px;border:1px solid var(--line);background:linear-gradient(180deg,var(--panel),var(--night2));counter-increment:z}
+.tl .st4::before{content:counter(z);display:grid;place-items:center;width:40px;height:40px;border-radius:50%;margin-bottom:14px;font:900 15px/1 var(--serif);color:#1a1207;background:linear-gradient(180deg,#f3d98f,var(--gold2));box-shadow:0 0 22px -4px rgba(232,196,104,.8)}
+.tl .st4 h3{font:700 14px/1.2 var(--serif);letter-spacing:.16em;color:var(--gold);margin-bottom:8px}
+.tl .st4 p{font-size:13.5px;color:var(--muted)}
+@media(max-width:900px){.tl{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.tl{grid-template-columns:1fr}}
+.chips{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:18px}
+.chips span{padding:9px 14px;border-radius:99px;border:1px solid var(--line);background:rgba(232,196,104,.06);font:600 12px/1 var(--sans);letter-spacing:.06em;color:var(--text)}
+.fm{max-width:720px;margin:clamp(34px,6vh,56px) auto 0;padding:clamp(20px,4vw,34px);border-radius:26px;border:1px solid rgba(232,196,104,.45);background:linear-gradient(180deg,rgba(18,13,21,.94),rgba(10,7,13,.96));box-shadow:0 30px 80px -30px rgba(232,196,104,.35)}
+.fm .row2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media(max-width:600px){.fm .row2{grid-template-columns:1fr}}
+.fi{width:100%;background:rgba(0,0,0,.35);border:1px solid var(--line2);border-radius:14px;color:var(--text);font:600 15px/1.3 var(--sans);padding:15px 14px;outline:0;transition:.25s;appearance:none;-webkit-appearance:none}
+.fi:focus{border-color:rgb(var(--bcr,232,196,104));box-shadow:0 0 0 3px rgba(var(--bcr,232,196,104),.18)}
+.fi.bad{border-color:#ff6b6b}
+textarea.fi{min-height:110px;resize:vertical}
+select.fi option{background:#120d15}
+.cks{display:flex;flex-wrap:wrap;gap:8px}
+.cks label{position:relative;cursor:pointer}
+.cks input{position:absolute;opacity:0;inset:0;cursor:pointer}
+.cks span{display:block;padding:10px 14px;border-radius:99px;border:1px solid var(--line2);background:rgba(255,255,255,.03);font:600 12px/1 var(--sans);color:var(--muted);transition:.2s}
+.cks input:checked+span{color:#fff;border-color:var(--gold);background:rgba(232,196,104,.15)}
+.cks input:focus-visible+span{outline:2px solid var(--gold);outline-offset:2px}
+.agree{display:flex;gap:10px;align-items:flex-start;margin-top:18px;font-size:12.5px;color:var(--muted);line-height:1.5}
+.agree input{margin-top:3px;accent-color:var(--gold);width:16px;height:16px;flex:none}
+.agree a{color:var(--gold);text-decoration:underline;text-underline-offset:3px}
+.opts{display:grid;gap:8px}
+.opts label{position:relative;cursor:pointer}
+.opts input{position:absolute;opacity:0;inset:0;cursor:pointer}
+.opts span{display:flex;justify-content:space-between;gap:12px;align-items:center;padding:14px 16px;border-radius:14px;border:1px solid var(--line2);background:rgba(255,255,255,.03);font:600 13px/1.3 var(--sans);transition:.2s}
+.opts span b{font:700 13px/1 var(--serif);color:var(--gold);white-space:nowrap}
+.opts input:checked+span{border-color:rgb(var(--bcr));background:rgba(var(--bcr),.12)}
+.opts input:focus-visible+span{outline:2px solid var(--gold);outline-offset:2px}
+.rc{margin-top:18px;padding:18px;border-radius:16px;border:1px solid rgba(var(--bcr,232,196,104),.55);background:rgba(var(--bcr,232,196,104),.07)}
+.rc dl{display:grid;grid-template-columns:auto 1fr;gap:8px 16px;font-size:13px}
+.rc dt{color:var(--muted)}
+.rc dd{margin:0;text-align:end;font-weight:700;word-break:break-word}
+.rc .ref{display:block;margin-bottom:12px;text-align:center;font:900 20px/1 var(--serif);letter-spacing:.2em;color:var(--gold)}
+.rc .row{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:16px}
+.rc .st{margin-top:14px;font-size:12.5px;line-height:1.6;color:#ffc58a;text-align:center}
+.rc .st.ok{color:var(--ok)}
+/* offre sur page bot */
+.offer{margin-top:22px;padding:18px;border-radius:18px;border:1px solid rgba(var(--bcr),.4);background:rgba(var(--bcr),.07);max-width:480px}
+.offer h4{font:700 11px/1 var(--sans);letter-spacing:.3em;text-transform:uppercase;color:rgb(var(--bcr));margin-bottom:12px}
+.offer .ln{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:10px 0;border-top:1px solid var(--line2);font-size:13.5px;flex-wrap:wrap}
+.offer .ln:first-of-type{border-top:0}
+.offer .ln b{font:700 14px/1 var(--serif);color:#fff}
+.offer .ln small{display:block;color:var(--dim);font-size:11.5px;margin-top:3px}
+.offer .sm{padding:9px 14px}
+/* docs légaux */
+.doc{max-width:780px;margin:0 auto}
+.doc h2{font:700 15px/1.3 var(--serif);letter-spacing:.14em;color:var(--gold);margin:34px 0 10px}
+.doc p,.doc li{color:var(--muted);font-size:14.5px;margin-top:10px}
+.doc ul{padding-inline-start:20px;margin-top:6px}
+.doc li::marker{color:var(--gold)}
+.doc .upd{text-align:center;font:600 10px/1.5 var(--sans);letter-spacing:.24em;text-transform:uppercase;color:var(--dim)}
+.abt{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:10px}
+.abt .box p{color:var(--muted);font-size:14px}
+@media(max-width:820px){.abt{grid-template-columns:1fr}}
+.ab8{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:20px}
+.ab8 a{width:64px;height:64px;border-radius:50%;transition:.3s;opacity:.85}
+.ab8 a img{width:100%;height:100%;border-radius:50%}
+.ab8 a:hover{transform:translateY(-4px) scale(1.1);opacity:1;box-shadow:0 0 22px rgba(var(--bcr),.9)}
+
 /* ───────── révélations au scroll ───────── */
 .js .rv{opacity:0;transform:translateY(26px);transition:opacity .9s ease,transform .9s var(--ease);transition-delay:var(--dl,0s)}
 .js .rv.in{opacity:1;transform:none}
@@ -455,10 +604,14 @@ body.bp::before{background:radial-gradient(120% 60% at 50% -10%,rgba(var(--bcr),
 <header class="top">
   <div class="wrap">
     <a class="brand" href="#top" aria-label="Absolute So More — haut de page"><span data-emblem></span>ABS</a>
-    <nav class="nav" aria-label="Navigation">
-      <a href="#acces">Accès</a><a href="#les-8">Les 8</a><a href="#lucifer">Lucifer</a><a href="#sec-genuis">Genuis</a><a href="#systeme">Le système</a>
+    <nav class="nav" id="nav" aria-label="Navigation">
+      <a href="#acces">Accès</a><a href="#les-8">Les 8</a><a href="#tarifs">Tarifs</a><a href="#creer">Créer</a><a href="#a-propos">À propos</a>
     </nav>
-    <div class="pill wait" id="pill"><i></i><span id="pt">Connexion…</span></div>
+    <div class="tools">
+      <button class="lg" id="lgb" type="button" aria-label="Langue" title="Langue"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19M12 2.5c2.8 2.7 4.2 5.900 4.200 9.500s-1.400 6.800-4.200 9.500c-2.800-2.700-4.200-5.900-4.200-9.500S9.200 5.200 12 2.500z"/></svg><span id="lgc">FR</span></button>
+      <div class="pill wait" id="pill"><i></i><span id="pt">Connexion…</span></div>
+      <button class="burger" id="bg" type="button" aria-label="Menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    </div>
   </div>
 </header>
 
@@ -511,6 +664,14 @@ body.bp::before{background:radial-gradient(120% 60% at 50% -10%,rgba(var(--bcr),
     <div class="sync rv">ABS<span>◆</span>8 ENTITIES<span>◆</span>SYNCHRONIZED</div>
 
     <div class="roster" id="roster"></div>
+  </div>
+</section>
+
+<!-- ═════════ PREMIUM & SUR-MESURE ═════════ -->
+<section class="sec" id="premium" style="padding-top:0">
+  <div class="wrap duo">
+    <div class="tz rv" style="--bcr:232,196,104"><div class="eyebrow">Premium</div><h3>Nemesis est gratuit</h3><p>Les autres bots s’utilisent par abonnement mensuel. Le code open source s’achète en une fois ou en 3 à 4 fois.</p><a class="cta gd on" href="#tarifs">Voir les tarifs</a></div>
+    <div class="tz rv" style="--bcr:94,224,230;--dl:.1s"><div class="eyebrow">Sur-mesure</div><h3>Crée ton propre bot</h3><p>Explique ton idée : on conçoit, on crée et on lance ton bot.</p><a class="cta bc on" href="#creer">Créer mon bot</a></div>
   </div>
 </section>
 
@@ -573,6 +734,7 @@ body.bp::before{background:radial-gradient(120% 60% at 50% -10%,rgba(var(--bcr),
 </main>
 
 <main id="botview" aria-live="polite"></main>
+<main id="pgview"></main>
 
 <!-- ═════════ PIED DE PAGE ═════════ -->
 <footer>
@@ -592,6 +754,8 @@ body.bp::before{background:radial-gradient(120% 60% at 50% -10%,rgba(var(--bcr),
           <li><a href="#lucifer">Lucifer</a></li>
           <li><a href="#sec-genuis">Genuis</a></li>
           <li><a href="#systeme">Le système</a></li>
+          <li><a href="#tarifs">Tarifs</a></li>
+          <li><a href="#creer">Créer mon bot</a></li>
         </ul>
       </div>
       <div>
@@ -600,8 +764,8 @@ body.bp::before{background:radial-gradient(120% 60% at 50% -10%,rgba(var(--bcr),
           <li><a class="go2 off" data-t="c" href="#"><i></i>ORDER TRINITY</a></li>
           <li><a class="go2 off" data-t="g" href="#"><i></i>GENUIS</a></li>
         </ul>
-        <h5 style="margin-top:22px">Parrainage</h5>
-        <ul><li><a href="#bot-horus"><i></i>Connecter un bot</a></li></ul>
+        <h5 style="margin-top:22px">Informations</h5>
+        <ul><li><a href="#a-propos">À propos</a></li><li><a href="#confidentialite">Confidentialité</a></li><li><a href="#conditions">Conditions de vente</a></li></ul>
         <div class="pill wait" id="pill2" style="margin-top:20px;width:max-content"><i></i><span id="pt2">Connexion…</span></div>
       </div>
     </div>
@@ -633,38 +797,152 @@ body.bp::before{background:radial-gradient(120% 60% at 50% -10%,rgba(var(--bcr),
   </div>
 </footer>
 
+<dialog id="lgd" aria-label="Langue"><div class="dlg"><div class="dlg-w"><button class="x" type="button" data-lx aria-label="Fermer">✕</button><h3>Langue</h3><div class="lgl" id="lgl"></div><p class="lgn" id="lgn" hidden>Les textes longs (offres, mentions légales) sont disponibles en français et en anglais. Pour les autres langues, utilise la traduction automatique : <a id="lgt" target="_blank" rel="noopener">Traduire toute la page (Google Traduction)</a></p></div></div></dialog>
+<dialog id="co"><div class="dlg"></div></dialog>
 <div class="toast" id="toast" role="status"></div>
 <button class="to-top" id="up" aria-label="Retour en haut"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
 
 <script>
 const $=i=>document.getElementById(i);
 const REDUCE=matchMedia("(prefers-reduced-motion: reduce)").matches;
+/* ═════════ 0. TRADUCTION — 20 langues ═════════
+   La clé est le texte français. Chaque ligne : fr|en|zh|hi|es|ar|bn|pt|ru|ur|id|de|ja|tr|vi|ko|it|sw|ta|te
+   Les textes longs (pages légales, tarifs…) n’ont que fr|en : les autres langues retombent sur l’anglais. */
+const LANGS=[["fr","Français"],["en","English"],["zh","中文"],["hi","हिन्दी"],["es","Español"],["ar","العربية"],["bn","বাংলা"],["pt","Português"],["ru","Русский"],["ur","اردو"],["id","Bahasa Indonesia"],["de","Deutsch"],["ja","日本語"],["tr","Türkçe"],["vi","Tiếng Việt"],["ko","한국어"],["it","Italiano"],["sw","Kiswahili"],["ta","தமிழ்"],["te","తెలుగు"]];
+const NL=["zh","hi","ar","bn","ur","ja","ko","ta","te"],RTL=["ar","ur"];
+const D={},norm=s=>s.trim().replace(/\s+/g," ").toLowerCase();
+const S=rows=>rows.forEach(r=>{const a=r.split("|");D[norm(a[0])]=a});
+S([
+"Accès|Access|入口|प्रवेश|Acceso|الدخول|প্রবেশ|Acesso|Доступ|رسائی|Akses|Zugang|アクセス|Erişim|Truy cập|접속|Accesso|Ufikiaji|அணுகல்|ప్రవేశం",
+"Les 8|The 8|八位|आठ|Los 8|الثمانية|আটটি|Os 8|Восемь|آٹھ|Delapan|Die 8|8体|8'ler|Tám|8인|Gli 8|Nane|எட்டு|ఎనిమిది",
+"Tarifs|Pricing|价格|कीमतें|Precios|الأسعار|মূল্য|Preços|Цены|قیمتیں|Harga|Preise|料金|Fiyatlar|Giá|요금|Prezzi|Bei|விலை|ధరలు",
+"Créer|Create|创建|बनाएँ|Crear|إنشاء|তৈরি|Criar|Создать|بنائیں|Buat|Erstellen|作成|Oluştur|Tạo|만들기|Crea|Unda|உருவாக்கு|సృష్టించు",
+"À propos|About|关于|परिचय|Acerca de|حول|সম্পর্কে|Sobre|О нас|ہمارے بارے میں|Tentang|Über uns|概要|Hakkında|Giới thiệu|소개|Chi siamo|Kuhusu|பற்றி|గురించి",
+"Confidentialité|Privacy|隐私|गोपनीयता|Privacidad|الخصوصية|গোপনীয়তা|Privacidade|Конфиденциальность|رازداری|Privasi|Datenschutz|プライバシー|Gizlilik|Quyền riêng tư|개인정보|Privacy|Faragha|தனியுரிமை|గోప్యత",
+"Conditions de vente|Terms of sale|销售条款|बिक्री की शर्तें|Condiciones de venta|شروط البيع|বিক্রয়ের শর্ত|Termos de venda|Условия продажи|فروخت کی شرائط|Syarat penjualan|Verkaufsbedingungen|販売条件|Satış koşulları|Điều khoản bán hàng|판매 약관|Condizioni di vendita|Masharti ya mauzo|விற்பனை நிபந்தனைகள்|అమ్మకపు నిబంధనలు",
+"Connexion…|Connecting…|连接中…|कनेक्ट हो रहा है…|Conectando…|جارٍ الاتصال…|সংযোগ হচ্ছে…|Conectando…|Подключение…|منسلک ہو رہا ہے…|Menghubungkan…|Verbinde…|接続中…|Bağlanıyor…|Đang kết nối…|연결 중…|Connessione…|Inaunganisha…|இணைக்கிறது…|కనెక్ట్ అవుతోంది…",
+"En ligne|Online|在线|ऑनलाइन|En línea|متصل|অনলাইন|Online|В сети|آن لائن|Online|Online|オンライン|Çevrimiçi|Trực tuyến|온라인|Online|Mtandaoni|ஆன்லைன்|ఆన్‌లైన్",
+"Hors ligne|Offline|离线|ऑफ़लाइन|Sin conexión|غير متصل|অফলাইন|Offline|Не в сети|آف لائن|Offline|Offline|オフライン|Çevrimdışı|Ngoại tuyến|오프라인|Offline|Nje ya mtandao|ஆஃப்லைன்|ఆఫ్‌లైన్",
+"Redémarrage…|Restarting…|重启中…|पुनः आरंभ…|Reiniciando…|إعادة التشغيل…|রিস্টার্ট…|Reiniciando…|Перезапуск…|دوبارہ شروع…|Memulai ulang…|Neustart…|再起動中…|Yeniden başlıyor…|Đang khởi động lại…|재시작 중…|Riavvio…|Inaanzisha upya…|மறுதொடக்கம்…|పునఃప్రారంభం…",
+"En cours|In progress|进行中|जारी है|En curso|قيد التنفيذ|চলমান|Em andamento|В работе|جاری ہے|Dalam proses|In Arbeit|準備中|Hazırlanıyor|Đang thực hiện|진행 중|In corso|Inaendelea|செயலில்|ప్రక్రియలో",
+"Choisis ton espace|Choose your space|选择你的空间|अपना स्थान चुनें|Elige tu espacio|اختر مساحتك|আপনার স্পেস বেছে নিন|Escolha seu espaço|Выбери свое пространство|اپنی جگہ چنیں|Pilih ruangmu|Wähle deinen Bereich|スペースを選択|Alanını seç|Chọn không gian|공간 선택|Scegli il tuo spazio|Chagua nafasi yako|உன் இடத்தைத் தேர்ந்தெடு|నీ స్థలాన్ని ఎంచుకో",
+"Découvrir|Discover|探索|खोजें|Descubrir|اكتشف|আবিষ্কার|Descobrir|Узнать больше|دریافت کریں|Jelajahi|Entdecken|見る|Keşfet|Khám phá|둘러보기|Scopri|Gundua|கண்டறி|కనుగొను",
+"Connecter|Connect|连接|कनेक्ट करें|Conectar|اتصال|সংযোগ|Conectar|Подключить|جوڑیں|Hubungkan|Verbinden|接続|Bağlan|Kết nối|연결|Collega|Unganisha|இணை|కనెక్ట్",
+"Retour|Back|返回|वापस|Volver|رجوع|ফিরে যান|Voltar|Назад|واپس|Kembali|Zurück|戻る|Geri|Quay lại|뒤로|Indietro|Rudi|பின்|వెనుకకు",
+"Fermer|Close|关闭|बंद करें|Cerrar|إغلاق|বন্ধ|Fechar|Закрыть|بند کریں|Tutup|Schließen|閉じる|Kapat|Đóng|닫기|Chiudi|Funga|மூடு|మూసివేయి",
+"Langue|Language|语言|भाषा|Idioma|اللغة|ভাষা|Idioma|Язык|زبان|Bahasa|Sprache|言語|Dil|Ngôn ngữ|언어|Lingua|Lugha|மொழி|భాష",
+"Gratuit|Free|免费|मुफ़्त|Gratis|مجاني|বিনামূল্যে|Grátis|Бесплатно|مفت|Gratis|Kostenlos|無料|Ücretsiz|Miễn phí|무료|Gratis|Bure|இலவசம்|ఉచితం",
+"/mois|/month|/月|/माह|/mes|/شهر|/মাস|/mês|/мес.|/ماہ|/bulan|/Monat|/月|/ay|/tháng|/월|/mese|/mwezi|/மாதம்|/నెల",
+"Paiement unique|One-time payment|一次性付款|एक बार भुगतान|Pago único|دفعة واحدة|এককালীন পেমেন্ট|Pagamento único|Разовый платёж|یکمشت ادائیگی|Bayar sekali|Einmalzahlung|一括払い|Tek seferlik ödeme|Thanh toán một lần|일시불|Pagamento unico|Malipo ya mara moja|ஒரே முறை கட்டணம்|ఒకేసారి చెల్లింపు",
+"ou en 3 à 4 fois|or in 3–4 installments|或分3至4期|या 3–4 किस्तों में|o en 3–4 cuotas|أو على 3–4 دفعات|অথবা ৩–৪ কিস্তিতে|ou em 3–4 parcelas|или в 3–4 платежа|یا 3–4 اقساط میں|atau 3–4 cicilan|oder in 3–4 Raten|または3〜4回払い|veya 3–4 taksit|hoặc 3–4 lần|또는 3–4회 분할|o in 3–4 rate|au kwa awamu 3–4|அல்லது 3–4 தவணைகளில்|లేదా 3–4 వాయిదాల్లో",
+"Usage du bot|Bot usage|机器人使用|बॉट उपयोग|Uso del bot|استخدام البوت|বট ব্যবহার|Uso do bot|Использование бота|بوٹ کا استعمال|Penggunaan bot|Bot-Nutzung|ボット利用|Bot kullanımı|Sử dụng bot|봇 이용|Uso del bot|Matumizi ya bot|போட் பயன்பாடு|బాట్ వినియోగం",
+"Code open source|Open-source code|开源代码|ओपन सोर्स कोड|Código abierto|الكود المفتوح المصدر|ওপেন সোর্স কোড|Código open source|Открытый код|اوپن سورس کوڈ|Kode open source|Open-Source-Code|オープンソースコード|Açık kaynak kodu|Mã nguồn mở|오픈소스 코드|Codice open source|Msimbo huria|ஓப்பன் சோர்ஸ் குறியீடு|ఓపెన్ సోర్స్ కోడ్",
+"Commander|Order|下单|ऑर्डर करें|Pedir|اطلب|অর্ডার|Pedir|Заказать|آرڈر کریں|Pesan|Bestellen|注文|Sipariş ver|Đặt mua|주문|Ordina|Agiza|ஆர்டர்|ఆర్డర్",
+"Utiliser gratuitement|Use for free|免费使用|मुफ़्त में उपयोग करें|Usar gratis|استخدم مجانًا|বিনামূল্যে ব্যবহার করুন|Usar grátis|Использовать бесплатно|مفت استعمال کریں|Pakai gratis|Kostenlos nutzen|無料で使う|Ücretsiz kullan|Dùng miễn phí|무료로 사용|Usa gratis|Tumia bure|இலவசமாகப் பயன்படுத்து|ఉచితంగా వాడండి",
+"Premium|Premium|高级版|प्रीमियम|Premium|بريميوم|প্রিমিয়াম|Premium|Премиум|پریمیم|Premium|Premium|プレミアム|Premium|Premium|프리미엄|Premium|Premium|பிரீமியம்|ప్రీమియం",
+"Choisis ton offre|Choose your plan|选择方案|अपना प्लान चुनें|Elige tu plan|اختر باقتك|আপনার প্ল্যান বেছে নিন|Escolha seu plano|Выбери тариф|اپنا پلان چنیں|Pilih paketmu|Wähle deinen Tarif|プランを選択|Planını seç|Chọn gói|요금제 선택|Scegli il piano|Chagua mpango|திட்டத்தைத் தேர்ந்தெடு|ప్లాన్ ఎంచుకో",
+"Moyen de paiement|Payment method|支付方式|भुगतान विधि|Método de pago|طريقة الدفع|পেমেন্ট পদ্ধতি|Forma de pagamento|Способ оплаты|ادائیگی کا طریقہ|Metode pembayaran|Zahlungsart|支払い方法|Ödeme yöntemi|Phương thức thanh toán|결제 수단|Metodo di pagamento|Njia ya malipo|கட்டண முறை|చెల్లింపు పద్ధతి",
+"WhatsApp ou e-mail|WhatsApp or email|WhatsApp或邮箱|WhatsApp या ईमेल|WhatsApp o correo|واتساب أو بريد إلكتروني|WhatsApp বা ইমেইল|WhatsApp ou e-mail|WhatsApp или e-mail|واٹس ایپ یا ای میل|WhatsApp atau email|WhatsApp oder E-Mail|WhatsAppまたはメール|WhatsApp veya e-posta|WhatsApp hoặc email|WhatsApp 또는 이메일|WhatsApp o email|WhatsApp au barua pepe|WhatsApp அல்லது மின்னஞ்சல்|WhatsApp లేదా ఇమెయిల్",
+"Ton nom|Your name|你的名字|आपका नाम|Tu nombre|اسمك|আপনার নাম|Seu nome|Твоё имя|آپ کا نام|Namamu|Dein Name|お名前|Adın|Tên của bạn|이름|Il tuo nome|Jina lako|உன் பெயர்|నీ పేరు",
+"Confirmer la commande|Confirm order|确认订单|ऑर्डर पक्का करें|Confirmar pedido|تأكيد الطلب|অর্ডার নিশ্চিত করুন|Confirmar pedido|Подтвердить заказ|آرڈر کی تصدیق|Konfirmasi pesanan|Bestellung bestätigen|注文を確定|Siparişi onayla|Xác nhận đơn|주문 확인|Conferma ordine|Thibitisha agizo|ஆர்டரை உறுதிசெய்|ఆర్డర్ నిర్ధారించు",
+"Copier|Copy|复制|कॉपी|Copiar|نسخ|কপি|Copiar|Копировать|کاپی|Salin|Kopieren|コピー|Kopyala|Sao chép|복사|Copia|Nakili|நகலெடு|కాపీ",
+"Générer ton code|Generate your code|生成你的代码|अपना कोड बनाएँ|Genera tu código|أنشئ رمزك|আপনার কোড তৈরি করুন|Gere seu código|Получи свой код|اپنا کوڈ بنائیں|Buat kodemu|Code erzeugen|コードを生成|Kodunu oluştur|Tạo mã của bạn|코드 생성|Genera il tuo codice|Tengeneza msimbo wako|உன் குறியீட்டை உருவாக்கு|నీ కోడ్ సృష్టించు",
+"Serveur|Server|服务器|सर्वर|Servidor|الخادم|সার্ভার|Servidor|Сервер|سرور|Server|Server|サーバー|Sunucu|Máy chủ|서버|Server|Seva|சர்வர்|సర్వర్",
+"Numéro WhatsApp|WhatsApp number|WhatsApp号码|WhatsApp नंबर|Número de WhatsApp|رقم واتساب|WhatsApp নম্বর|Número do WhatsApp|Номер WhatsApp|واٹس ایپ نمبر|Nomor WhatsApp|WhatsApp-Nummer|WhatsApp番号|WhatsApp numarası|Số WhatsApp|WhatsApp 번호|Numero WhatsApp|Namba ya WhatsApp|WhatsApp எண்|WhatsApp నంబర్",
+"Générer mon code|Generate my code|生成代码|कोड बनाएँ|Generar mi código|أنشئ الرمز|কোড তৈরি করুন|Gerar meu código|Получить код|کوڈ بنائیں|Buat kode|Code erzeugen|コードを生成|Kodu oluştur|Tạo mã|코드 생성|Genera codice|Tengeneza msimbo|குறியீடு உருவாக்கு|కోడ్ సృష్టించు",
+"Ton code d’appairage apparaîtra ici|Your pairing code will appear here|配对码将显示在这里|आपका पेयरिंग कोड यहाँ दिखेगा|Tu código aparecerá aquí|سيظهر رمز الاقتران هنا|আপনার পেয়ারিং কোড এখানে দেখাবে|Seu código aparecerá aqui|Код появится здесь|آپ کا کوڈ یہاں ظاہر ہوگا|Kode pairing muncul di sini|Dein Code erscheint hier|ペアリングコードがここに表示されます|Eşleştirme kodun burada görünecek|Mã ghép nối sẽ hiện ở đây|페어링 코드가 여기에 표시됩니다|Il codice apparirà qui|Msimbo wako utaonekana hapa|உன் குறியீடு இங்கே தோன்றும்|నీ కోడ్ ఇక్కడ కనిపిస్తుంది",
+"Comment ça marche|How it works|使用方法|यह कैसे काम करता है|Cómo funciona|كيف يعمل|কিভাবে কাজ করে|Como funciona|Как это работает|یہ کیسے کام کرتا ہے|Cara kerja|So funktioniert’s|使い方|Nasıl çalışır|Cách hoạt động|이용 방법|Come funziona|Jinsi inavyofanya kazi|எப்படி வேலை செய்கிறது|ఇది ఎలా పనిచేస్తుంది",
+"Envoyer|Send|发送|भेजें|Enviar|إرسال|পাঠান|Enviar|Отправить|بھیجیں|Kirim|Senden|送信|Gönder|Gửi|보내기|Invia|Tuma|அனுப்பு|పంపు",
+"Rejoindre la communauté|Join the community|加入社区|समुदाय से जुड़ें|Únete a la comunidad|انضم إلى المجتمع|কমিউনিটিতে যোগ দিন|Entre na comunidade|Присоединяйся к сообществу|کمیونٹی میں شامل ہوں|Gabung komunitas|Community beitreten|コミュニティに参加|Topluluğa katıl|Tham gia cộng đồng|커뮤니티 참여|Unisciti alla community|Jiunge na jamii|சமூகத்தில் சேர்|సంఘంలో చేరండి",
+"Chaîne WhatsApp|WhatsApp Channel|WhatsApp频道|WhatsApp चैनल|Canal de WhatsApp|قناة واتساب|WhatsApp চ্যানেল|Canal do WhatsApp|Канал WhatsApp|واٹس ایپ چینل|Saluran WhatsApp|WhatsApp-Kanal|WhatsAppチャンネル|WhatsApp Kanalı|Kênh WhatsApp|WhatsApp 채널|Canale WhatsApp|Kituo cha WhatsApp|WhatsApp சேனல்|WhatsApp ఛానెల్",
+"Groupe WhatsApp|WhatsApp Group|WhatsApp群组|WhatsApp ग्रुप|Grupo de WhatsApp|مجموعة واتساب|WhatsApp গ্রুপ|Grupo do WhatsApp|Группа WhatsApp|واٹس ایپ گروپ|Grup WhatsApp|WhatsApp-Gruppe|WhatsAppグループ|WhatsApp Grubu|Nhóm WhatsApp|WhatsApp 그룹|Gruppo WhatsApp|Kikundi cha WhatsApp|WhatsApp குழு|WhatsApp గ్రూప్",
+"Serveur Telegram|Telegram Server|Telegram群|Telegram सर्वर|Servidor de Telegram|خادم تيليجرام|টেলিগ্রাম সার্ভার|Servidor do Telegram|Сервер Telegram|ٹیلیگرام سرور|Server Telegram|Telegram-Server|Telegramサーバー|Telegram Sunucusu|Máy chủ Telegram|텔레그램 서버|Server Telegram|Seva ya Telegram|டெலிகிராம் சர்வர்|టెలిగ్రామ్ సర్వర్",
+"Serveur Discord|Discord Server|Discord服务器|Discord सर्वर|Servidor de Discord|خادم ديسكورد|ডিসকর্ড সার্ভার|Servidor do Discord|Сервер Discord|ڈسکارڈ سرور|Server Discord|Discord-Server|Discordサーバー|Discord Sunucusu|Máy chủ Discord|디스코드 서버|Server Discord|Seva ya Discord|டிஸ்கார்டு சர்வர்|డిస్కార్డ్ సర్వర్",
+"arrive bientôt|is coming soon|即将上线|जल्द आ रहा है|llega pronto|قريبًا|শীঘ্রই আসছে|chega em breve|скоро появится|جلد آ رہا ہے|segera hadir|kommt bald|近日公開|yakında geliyor|sắp ra mắt|곧 공개됩니다|arriva presto|inakuja hivi karibuni|விரைவில் வருகிறது|త్వరలో వస్తుంది",
+"Naviguer|Navigate|导航|नेविगेट|Navegar|التنقل|নেভিগেট|Navegar|Навигация|نیویگیشن|Navigasi|Navigation|ナビ|Gezin|Điều hướng|탐색|Naviga|Urambazaji|வழிசெலுத்தல்|నావిగేషన్",
+"Espaces|Spaces|空间|स्थान|Espacios|المساحات|স্পেস|Espaços|Пространства|جگہیں|Ruang|Bereiche|スペース|Alanlar|Không gian|공간|Spazi|Nafasi|இடங்கள்|స్థలాలు",
+"Informations|Information|信息|जानकारी|Información|معلومات|তথ্য|Informações|Информация|معلومات|Informasi|Informationen|情報|Bilgi|Thông tin|정보|Informazioni|Taarifa|தகவல்|సమాచారం",
+"Les 8 entités|The 8 entities|八位实体|आठ इकाइयाँ|Las 8 entidades|الكيانات الثمانية|আটটি সত্তা|As 8 entidades|Восемь сущностей|آٹھ ہستیاں|Delapan entitas|Die 8 Wesen|8つの存在|8 varlık|Tám thực thể|8개의 존재|Le 8 entità|Viumbe 8|8 உயிரினங்கள்|8 అస్తిత్వాలు",
+"Les huit entités|The eight entities|八位实体|आठ इकाइयाँ|Las ocho entidades|الكيانات الثمانية|আটটি সত্তা|As oito entidades|Восемь сущностей|آٹھ ہستیاں|Delapan entitas|Die acht Wesen|8つの存在|Sekiz varlık|Tám thực thể|여덟 존재|Le otto entità|Viumbe wanane|எட்டு உயிரினங்கள்|ఎనిమిది అస్తిత్వాలు",
+"Le système|The system|系统|सिस्टम|El sistema|النظام|সিস্টেম|O sistema|Система|نظام|Sistem|Das System|システム|Sistem|Hệ thống|시스템|Il sistema|Mfumo|அமைப்பு|వ్యవస్థ",
+"Entrer dans ORDER TRINITY|Enter ORDER TRINITY|进入 ORDER TRINITY|ORDER TRINITY में प्रवेश करें|Entrar en ORDER TRINITY|ادخل إلى ORDER TRINITY|ORDER TRINITY-এ প্রবেশ করুন|Entrar na ORDER TRINITY|Войти в ORDER TRINITY|ORDER TRINITY میں داخل ہوں|Masuk ke ORDER TRINITY|ORDER TRINITY betreten|ORDER TRINITYに入る|ORDER TRINITY’ye gir|Vào ORDER TRINITY|ORDER TRINITY 입장|Entra in ORDER TRINITY|Ingia ORDER TRINITY|ORDER TRINITY-க்குள் நுழை|ORDER TRINITY లోకి ప్రవేశించు",
+"Jouer à GENUIS|Play GENUIS|玩 GENUIS|GENUIS खेलें|Jugar a GENUIS|العب GENUIS|GENUIS খেলুন|Jogar GENUIS|Играть в GENUIS|GENUIS کھیلیں|Main GENUIS|GENUIS spielen|GENUISをプレイ|GENUIS oyna|Chơi GENUIS|GENUIS 플레이|Gioca a GENUIS|Cheza GENUIS|GENUIS விளையாடு|GENUIS ఆడండి",
+"Site officiel d’Absolute So More. Les applications changent régulièrement d’adresse : le Sanctuaire retrouve toujours le bon lien pour toi.|Official site of Absolute So More. The apps change address regularly: the Sanctuary always finds the right link for you.|Absolute So More 官方网站。应用地址会定期更换:圣所始终为你找到正确的链接。|Absolute So More की आधिकारिक साइट। ऐप्स का पता समय-समय पर बदलता है: सैंक्चुअरी हमेशा आपके लिए सही लिंक ढूँढ लेती है।|Sitio oficial de Absolute So More. Las apps cambian de dirección con frecuencia: el Santuario siempre encuentra el enlace correcto para ti.|الموقع الرسمي لـ Absolute So More. تتغير عناوين التطبيقات باستمرار، والملاذ يجد لك الرابط الصحيح دائمًا.|Absolute So More-এর অফিসিয়াল সাইট। অ্যাপগুলোর ঠিকানা নিয়মিত বদলায়: স্যাংচুয়ারি সবসময় আপনার জন্য সঠিক লিংক খুঁজে দেয়।|Site oficial da Absolute So More. Os apps mudam de endereço com frequência: o Santuário sempre encontra o link certo para você.|Официальный сайт Absolute So More. Адреса приложений регулярно меняются: Святилище всегда найдёт для тебя нужную ссылку.|Absolute So More کی سرکاری سائٹ۔ ایپس کا پتہ باقاعدگی سے بدلتا ہے: سینکچری ہمیشہ آپ کے لیے صحیح لنک ڈھونڈ لیتی ہے۔|Situs resmi Absolute So More. Alamat aplikasi sering berganti: Sanctuary selalu menemukan tautan yang tepat untukmu.|Offizielle Seite von Absolute So More. Die Apps wechseln regelmäßig ihre Adresse: Das Sanctuary findet immer den richtigen Link für dich.|Absolute So More の公式サイト。アプリのアドレスは定期的に変わりますが、サンクチュアリが常に正しいリンクを見つけます。|Absolute So More resmi sitesi. Uygulamaların adresi düzenli değişir: Sanctuary senin için her zaman doğru bağlantıyı bulur.|Trang chính thức của Absolute So More. Địa chỉ ứng dụng thay đổi thường xuyên: Sanctuary luôn tìm đúng liên kết cho bạn.|Absolute So More 공식 사이트. 앱 주소는 자주 바뀌지만 생츄어리가 항상 올바른 링크를 찾아 줍니다.|Sito ufficiale di Absolute So More. Le app cambiano indirizzo spesso: il Santuario trova sempre il link giusto per te.|Tovuti rasmi ya Absolute So More. Programu hubadili anwani mara kwa mara: Sanctuary hupata kiungo sahihi kwa ajili yako kila wakati.|Absolute So More அதிகாரப்பூர்வ தளம். செயலிகளின் முகவரி அடிக்கடி மாறும்: சரணாலயம் எப்போதும் உனக்கு சரியான இணைப்பைக் கண்டுபிடிக்கும்.|Absolute So More అధికారిక సైట్. యాప్‌ల చిరునామా తరచూ మారుతుంది: శాంక్చువరీ ఎల్లప్పుడూ నీకు సరైన లింక్‌ను కనుగొంటుంది.",
+"Le site redémarre, nouvelle adresse dans un instant…|The site is restarting, new address in a moment…|网站正在重启,稍后提供新地址…|साइट रीस्टार्ट हो रही है, नया पता कुछ ही देर में…|El sitio se reinicia, nueva dirección en un momento…|الموقع يعيد التشغيل، عنوان جديد بعد لحظات…|সাইট রিস্টার্ট হচ্ছে, কিছুক্ষণেই নতুন ঠিকানা…|O site está reiniciando, novo endereço em instantes…|Сайт перезапускается, новый адрес скоро появится…|سائٹ دوبارہ شروع ہو رہی ہے، نیا پتہ ابھی آتا ہے…|Situs sedang dimulai ulang, alamat baru sebentar lagi…|Die Seite startet neu, neue Adresse gleich…|サイトを再起動中。まもなく新しいアドレスが届きます…|Site yeniden başlıyor, yeni adres birazdan…|Trang đang khởi động lại, địa chỉ mới sẽ có ngay…|사이트 재시작 중, 곧 새 주소가 표시됩니다…|Il sito si riavvia, nuovo indirizzo tra un attimo…|Tovuti inaanzishwa upya, anwani mpya baada ya muda mfupi…|தளம் மறுதொடக்கம் ஆகிறது, புதிய முகவரி சிறிது நேரத்தில்…|సైట్ రీస్టార్ట్ అవుతోంది, కొత్త చిరునామా కాసేపట్లో…",
+"Huit bots, une seule identité : Absolute So More. Survole une entité pour la découvrir, clique pour ouvrir sa page de connexion.|Eight bots, one identity: Absolute So More. Hover an entity to discover it, click to open its connection page.|八个机器人,一个身份:Absolute So More。悬停查看,点击打开其连接页面。|आठ बॉट, एक पहचान: Absolute So More। जानने के लिए ऊपर ले जाएँ, कनेक्शन पेज खोलने के लिए क्लिक करें।|Ocho bots, una sola identidad: Absolute So More. Pasa el cursor para descubrir, haz clic para abrir su página de conexión.|ثمانية بوتات، هوية واحدة: Absolute So More. مرّر للاكتشاف، انقر لفتح صفحة الاتصال.|আটটি বট, একটি পরিচয়: Absolute So More। জানতে হোভার করুন, সংযোগ পেজ খুলতে ক্লিক করুন।|Oito bots, uma só identidade: Absolute So More. Passe o mouse para descobrir, clique para abrir a página de conexão.|Восемь ботов, одна идентичность: Absolute So More. Наведи, чтобы узнать, нажми, чтобы открыть страницу подключения.|آٹھ بوٹ، ایک شناخت: Absolute So More۔ جاننے کے لیے ہوور کریں، کنکشن پیج کھولنے کے لیے کلک کریں۔|Delapan bot, satu identitas: Absolute So More. Arahkan untuk melihat, klik untuk membuka halaman koneksi.|Acht Bots, eine Identität: Absolute So More. Zum Entdecken überfahren, zum Öffnen der Verbindungsseite klicken.|8つのボット、ひとつのアイデンティティ:Absolute So More。ホバーで詳細、クリックで接続ページを開きます。|Sekiz bot, tek kimlik: Absolute So More. Keşfetmek için üzerine gel, bağlantı sayfasını açmak için tıkla.|Tám bot, một danh tính: Absolute So More. Di chuột để khám phá, nhấp để mở trang kết nối.|여덟 개의 봇, 하나의 정체성: Absolute So More. 마우스를 올려 확인하고 클릭하면 연결 페이지가 열립니다.|Otto bot, una sola identità: Absolute So More. Passa sopra per scoprire, clicca per aprire la pagina di connessione.|Bot nane, utambulisho mmoja: Absolute So More. Elea ili kugundua, bofya kufungua ukurasa wa muunganisho.|எட்டு போட்கள், ஒரே அடையாளம்: Absolute So More. அறிய மேலே நகர்த்து, இணைப்புப் பக்கத்தைத் திறக்க கிளிக் செய்.|ఎనిమిది బాట్‌లు, ఒకే గుర్తింపు: Absolute So More. తెలుసుకోవడానికి పై కదిలించు, కనెక్షన్ పేజీ తెరవడానికి క్లిక్ చేయి.",
+"Voir les tarifs|See pricing|查看价格|कीमतें देखें|Ver precios|عرض الأسعار|মূল্য দেখুন|Ver preços|Смотреть цены|قیمتیں دیکھیں|Lihat harga|Preise ansehen|料金を見る|Fiyatları gör|Xem giá|요금 보기|Vedi i prezzi|Tazama bei|விலைகளைப் பார்|ధరలు చూడండి",
+"Créer mon bot|Create my bot|创建我的机器人|मेरा बॉट बनाएँ|Crear mi bot|أنشئ بوتي|আমার বট বানান|Criar meu bot|Создать бота|میرا بوٹ بنائیں|Buat bot saya|Meinen Bot erstellen|ボットを作る|Botumu oluştur|Tạo bot của tôi|내 봇 만들기|Crea il mio bot|Tengeneza bot yangu|என் போட்டை உருவாக்கு|నా బాట్‌ను సృష్టించు",
+"Sur-mesure|Custom|定制|कस्टम|A medida|حسب الطلب|কাস্টম|Sob medida|На заказ|حسب ضرورت|Kustom|Maßgeschneidert|オーダーメイド|Özel|Tùy chỉnh|맞춤 제작|Su misura|Maalum|தனிப்பயன்|కస్టమ్",
+"Crée ton propre bot|Create your own bot|创建你自己的机器人|अपना बॉट बनाएँ|Crea tu propio bot|أنشئ بوتك الخاص|নিজের বট তৈরি করুন|Crie seu próprio bot|Создай своего бота|اپنا بوٹ خود بنائیں|Buat botmu sendiri|Erstelle deinen eigenen Bot|自分のボットを作ろう|Kendi botunu oluştur|Tạo bot của riêng bạn|나만의 봇 만들기|Crea il tuo bot|Tengeneza bot yako mwenyewe|உன் சொந்த போட்டை உருவாக்கு|నీ సొంత బాట్‌ను సృష్టించు",
+"Nom du bot|Bot name|机器人名称|बॉट का नाम|Nombre del bot|اسم البوت|বটের নাম|Nome do bot|Имя бота|بوٹ کا نام|Nama bot|Bot-Name|ボット名|Bot adı|Tên bot|봇 이름|Nome del bot|Jina la bot|போட் பெயர்|బాట్ పేరు",
+"Plateforme|Platform|平台|प्लेटफ़ॉर्म|Plataforma|المنصة|প্ল্যাটফর্ম|Plataforma|Платформа|پلیٹ فارم|Platform|Plattform|プラットフォーム|Platform|Nền tảng|플랫폼|Piattaforma|Jukwaa|தளம்|ప్లాట్‌ఫారమ్",
+"Fonctionnalités voulues|Wanted features|所需功能|चाहिए फ़ीचर|Funciones deseadas|الميزات المطلوبة|প্রয়োজনীয় ফিচার|Recursos desejados|Нужные функции|مطلوبہ خصوصیات|Fitur yang diinginkan|Gewünschte Funktionen|欲しい機能|İstenen özellikler|Tính năng mong muốn|원하는 기능|Funzioni desiderate|Vipengele unavyotaka|விரும்பும் அம்சங்கள்|కావలసిన ఫీచర్లు",
+"Décris ton idée|Describe your idea|描述你的想法|अपना विचार बताएँ|Describe tu idea|صف فكرتك|আপনার আইডিয়া লিখুন|Descreva sua ideia|Опиши свою идею|اپنا خیال بیان کریں|Jelaskan idemu|Beschreibe deine Idee|アイデアを説明|Fikrini anlat|Mô tả ý tưởng|아이디어 설명|Descrivi la tua idea|Eleza wazo lako|உன் யோசனையைச் சொல்|నీ ఆలోచన వివరించు",
+"Budget approximatif|Approximate budget|大致预算|अनुमानित बजट|Presupuesto aproximado|الميزانية التقريبية|আনুমানিক বাজেট|Orçamento aproximado|Примерный бюджет|اندازاً بجٹ|Perkiraan anggaran|Ungefähres Budget|おおよその予算|Yaklaşık bütçe|Ngân sách dự kiến|예상 예산|Budget indicativo|Bajeti ya makadirio|தோராய பட்ஜெட்|సుమారు బడ్జెట్",
+"Envoyer ma demande|Send my request|发送请求|अनुरोध भेजें|Enviar solicitud|أرسل طلبي|অনুরোধ পাঠান|Enviar pedido|Отправить заявку|درخواست بھیجیں|Kirim permintaan|Anfrage senden|依頼を送信|Talebimi gönder|Gửi yêu cầu|요청 보내기|Invia richiesta|Tuma ombi|கோரிக்கை அனுப்பு|అభ్యర్థన పంపు",
+"Idée|Idea|创意|विचार|Idea|الفكرة|আইডিয়া|Ideia|Идея|خیال|Ide|Idee|アイデア|Fikir|Ý tưởng|아이디어|Idea|Wazo|யோசனை|ఆలోచన",
+"Conception|Design|设计|डिज़ाइन|Diseño|التصميم|ডিজাইন|Design|Дизайн|ڈیزائن|Desain|Design|設計|Tasarım|Thiết kế|설계|Progettazione|Muundo|வடிவமைப்பு|డిజైన్",
+"Création|Build|开发|निर्माण|Creación|التطوير|নির্মাণ|Criação|Разработка|تعمیر|Pembuatan|Entwicklung|開発|Geliştirme|Phát triển|개발|Sviluppo|Ujenzi|உருவாக்கம்|అభివృద్ధి",
+"Lancement|Launch|上线|लॉन्च|Lanzamiento|الإطلاق|লঞ্চ|Lançamento|Запуск|لانچ|Peluncuran|Start|公開|Lansman|Ra mắt|출시|Lancio|Uzinduzi|வெளியீடு|ప్రారంభం",
+"Abonnement requis|Subscription required|需要订阅|सदस्यता आवश्यक|Suscripción requerida|الاشتراك مطلوب|সাবস্ক্রিপশন প্রয়োজন|Assinatura necessária|Нужна подписка|سبسکرپشن درکار ہے|Perlu berlangganan|Abo erforderlich|サブスクリプションが必要|Abonelik gerekli|Cần đăng ký|구독 필요|Abbonamento richiesto|Usajili unahitajika|சந்தா தேவை|సబ్‌స్క్రిప్షన్ అవసరం",
+"Référence|Reference|编号|संदर्भ|Referencia|المرجع|রেফারেন্স|Referência|Номер|حوالہ|Referensi|Referenz|参照番号|Referans|Mã tham chiếu|참조 번호|Riferimento|Kumbukumbu|குறிப்பு எண்|సూచన సంఖ్య",
+"Total|Total|合计|कुल|Total|الإجمالي|মোট|Total|Итого|کل|Total|Gesamt|合計|Toplam|Tổng|합계|Totale|Jumla|மொத்தம்|మొత్తం"
+]);
+const LI=Object.fromEntries(LANGS.map(([c],i)=>[c,i]));
+let LANG="en";
+(()=>{let c=null;try{c=localStorage.getItem("abs-lang")}catch{}
+  const q=(location.search.match(/[?&]lang=([a-zA-Z-]+)/)||[])[1];
+  for(const x of [q,c,...(navigator.languages||[navigator.language])]){if(!x)continue;const b=x.toLowerCase().slice(0,2);if(LI[b]!==undefined){LANG=b;break}}
+})();
+const pick=a=>a[LI[LANG]]||a[1]||a[0];
+function t(fr,en){const a=D[norm(fr)];if(a)return pick(a);return LANG==="fr"?fr:(en||fr)}
+function tr(raw){const a=D[norm(raw)];if(!a)return null;let o=pick(a);const m=raw.match(/^(\s*)([\s\S]*?)(\s*)$/);
+  if(m[2].length>2&&m[2]===m[2].toUpperCase()&&m[2]!==m[2].toLowerCase())o=o.toUpperCase();return m[1]+o+m[3]}
+const ATTRS=["placeholder","aria-label","title","alt"];
+function apply(root){root=root||document.body;
+  const w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT),ns=[];while(w.nextNode())ns.push(w.currentNode);
+  for(const n of ns){if(!n.parentElement||n.parentElement.closest("script,style,[data-nt]"))continue;const raw=n.__fr??n.nodeValue,r=tr(raw);if(r!==null){n.__fr=raw;n.nodeValue=r}}
+  root.querySelectorAll("[placeholder],[aria-label],[title],[alt]").forEach(el=>{el.__o=el.__o||{};for(const a of ATTRS){if(!el.hasAttribute(a))continue;const raw=el.__o[a]??el.getAttribute(a),r=tr(raw);if(r!==null){el.__o[a]=raw;el.setAttribute(a,r)}}})}
+function setLang(c,boot){
+  LANG=c;try{localStorage.setItem("abs-lang",c)}catch{}
+  const h=document.documentElement;h.lang=c;h.dir=RTL.includes(c)?"rtl":"ltr";h.classList.toggle("nl",NL.includes(c));
+  $("lgc").textContent=c.toUpperCase();
+  renderLists();refreshCore();paint();route(true);apply(document.body);
+}
+function buildLang(){
+  $("lgl").innerHTML=LANGS.map(([c,n])=>`<button type="button" data-l="${c}" lang="${c}" class="${c===LANG?"cur":""}"><b>${c.toUpperCase()}</b>${n}</button>`).join("");
+  $("lgl").querySelectorAll("button").forEach(b=>b.onclick=()=>{setLang(b.dataset.l);$("lgd").close()});
+  const full=LANG==="fr"||LANG==="en";$("lgn").hidden=full;
+  $("lgt").href="https://translate.google.com/translate?sl=auto&tl="+({zh:"zh-CN"}[LANG]||LANG)+"&u="+encodeURIComponent(location.href.split("#")[0]);
+}
+
 
 /* ═════════ 1. RELAIS — logique d’origine (liens, ping, redirection) ═════════ */
 async function alive(u){u=u.replace(/\/genuis\/?$/,"");try{const r=await fetch(u+"/api/ping",{cache:"no-store",signal:AbortSignal.timeout(8000)});return r.ok}catch{return false}}
-let LIVE={c:false,g:false,cu:"#",gu:"#",cb:"",gb:""};
+let LIVE={init:false,c:false,g:false,cu:"#",gu:"#",cb:"",gb:""};
 function paint(){
+  if(!LIVE.init)return;
   document.querySelectorAll("[data-t]").forEach(a=>{
     const ok=a.dataset.t==="c"?LIVE.c:LIVE.g, href=a.dataset.t==="c"?LIVE.cu:LIVE.gu;
     a.href=ok?href:"#";
     a.classList.toggle("on",ok);a.classList.toggle("off",!ok);
     a.setAttribute("aria-disabled",ok?"false":"true");
     a.tabIndex=ok?0:-1;
-    const em=a.querySelector(".st em");if(em)em.textContent=ok?"En ligne":"Hors ligne";
+    const em=a.querySelector(".st em");if(em)em.textContent=t(ok?"En ligne":"Hors ligne");
   });
   const any=LIVE.c||LIVE.g;
-  for(const [p,t] of [["pill","pt"],["pill2","pt2"]]){
+  for(const [p,tx] of [["pill","pt"],["pill2","pt2"]]){
     $(p).className="pill "+(any?"on":"wait");
-    $(t).textContent=any?"En ligne":"Redémarrage…";
+    $(tx).textContent=t(any?"En ligne":"Redémarrage…");
   }
   if(typeof refreshCore==="function")refreshCore();if(typeof refreshBot==="function")refreshBot();
 }
 async function tick(){
   let j;try{j=await (await fetch("links.json?t="+Date.now(),{cache:"no-store"})).json()}catch{return}
   const [okC,okG]=await Promise.all([j.clan&&j.status==="online"?alive(j.clan):false,j.genuis&&j.status==="online"?alive(j.genuis):false]);
-  LIVE={c:okC,g:okG,cu:okC?j.clan+"/bienvenue":"#",gu:okG?j.genuis+"/bienvenue":"#",cb:okC?j.clan:"",gb:okG?j.genuis:""};
+  LIVE={init:true,c:okC,g:okG,cu:okC?j.clan+"/bienvenue":"#",gu:okG?j.genuis+"/bienvenue":"#",cb:okC?j.clan:"",gb:okG?j.genuis:""};
   paint();
-  $("st").innerHTML=(okC||okG)?"":'<div class="sp"></div>Le site redémarre, nouvelle adresse dans un instant…';
+  $("st").innerHTML=(okC||okG)?"":'<div class="sp"></div>Le site redémarre, nouvelle adresse dans un instant…';apply($("st"));
   const to=(location.hash||"").slice(1);if(to&&((to==="app"&&okC)||(to==="genuis"&&okG)))location.replace(to==="app"?j.clan+"/bienvenue":j.genuis+"/bienvenue");
 }
 document.addEventListener("click",e=>{const a=e.target.closest("[data-t]");if(a&&a.classList.contains("off"))e.preventDefault()});
@@ -715,7 +993,7 @@ const PAIR={horus:"",nemesis:"",hypnos:"",thanatos:"",akhenaton:"",anubis:"",luc
 const SERVERS=[["server1","Serveur 1"],["server2","Serveur 2"],["server3","Serveur 3"]];
 const SOCIAL={ /* quand un lien est prêt, mets-le ici : l’icône devient cliquable et « En cours » disparaît */
   "wa-channel":"","wa-group":"","telegram":"","discord":""};
-const SOCIAL_NAME={"wa-channel":"la chaîne WhatsApp","wa-group":"le groupe WhatsApp","telegram":"le serveur Telegram","discord":"le serveur Discord"};
+const SOCIAL_NAME={"wa-channel":"Chaîne WhatsApp","wa-group":"Groupe WhatsApp","telegram":"Serveur Telegram","discord":"Serveur Discord"};
 const DEMO=/[?&]demo\b/.test(location.search);
 const ring=$("ring"),core=$("core"),orbit=$("orbit");
 { /* liens de synchronisation (octogone + rayons qui pulsent) */
@@ -736,7 +1014,7 @@ function select(i){cur=i;BOTS.forEach((b,k)=>b.el.classList.toggle("act",k===i))
 function refreshCore(anim){
   const b=BOTS[cur<0?0:cur];if(!b)return;
   core.style.setProperty("--bcr",b.c);
-  core.innerHTML=`<div class="wm">${emblem()}</div><div class="ci" ${anim?"":'style="animation:none"'}><span class="v">So More · V${b.v}</span><h3 style="color:rgb(${b.c})">${b.n}</h3><p>${b.w.join(" · ")}</p><a class="mini bc" href="#bot-${b.k}">Connecter</a></div>`;
+  core.innerHTML=`<div class="wm">${emblem()}</div><div class="ci" ${anim?"":'style="animation:none"'}><span class="v">So More · V${b.v}</span><h3 style="color:rgb(${b.c})">${b.n}</h3><p>${b.w.join(" · ")}</p><a class="mini bc" href="#bot-${b.k}">${t("Connecter")}</a></div>`;
 }
 select(0);
 /* rotation automatique de la mise en avant tant que l’utilisateur n’a rien choisi */
@@ -750,8 +1028,13 @@ orbit.addEventListener("focusout",()=>{pin=false;orbit.classList.remove("pause")
 core.addEventListener("pointerenter",()=>{pin=true});
 
 /* cartes de la liste */
-$("roster").innerHTML=BOTS.map((b,i)=>`<a class="card rv" href="#bot-${b.k}" style="--bcr:${b.c};--dl:${(i%4)*.08}s"><img src="assets/bots/${b.k}.webp" alt="" width="96" height="96" loading="lazy"><div class="v">So More V${b.v}</div><h3>${b.n}</h3><p>${b.w.join(" · ")}</p><span class="gl">Connecter <span aria-hidden="true">→</span></span></a>`).join("");
+function renderLists(){
+$("roster").innerHTML=BOTS.map((b,i)=>`<a class="card rv" href="#bot-${b.k}" style="--bcr:${b.c};--dl:${(i%4)*.08}s"><img src="assets/bots/${b.k}.webp" alt="" width="96" height="96" loading="lazy"><div class="v">So More V${b.v}</div><h3>${b.n}</h3><p>${b.w.join(" · ")}</p><span class="gl">${t("Connecter")} <span aria-hidden="true">→</span></span></a>`).join("");
 $("fmini").innerHTML=BOTS.map(b=>`<a href="#bot-${b.k}" style="--bcr:${b.c}" title="${b.n}" aria-label="${b.n} — page de connexion"><img src="assets/bots/${b.k}.webp" alt="" width="30" height="30" loading="lazy"></a>`).join("");
+
+  apply($("roster"));
+}
+renderLists();
 
 /* bandeau */
 {const items=BOTS.flatMap(b=>b.w).concat(["Absolute So More","Eternal Connection","Always Online"]);
@@ -790,10 +1073,185 @@ function pairBase(b){const v=PAIR[b.k];if(!v)return {st:"soon"};
   if(v==="@c")return LIVE.c?{st:"on",url:LIVE.cb}:{st:"off"};
   if(v==="@g")return LIVE.g?{st:"on",url:LIVE.gb}:{st:"off"};
   return {st:"on",url:v}}
+S([
+"L’identité qui gouverne le clan. Lucifer tente, séduit et manipule : gestion du clan, grades, ordres et cérémonies, jusque dans les moindres détails.|The identity that governs the clan. Lucifer tempts, seduces and manipulates: clan management, ranks, orders and ceremonies, down to the smallest detail.",
+"Le jeu RPG du réseau So More : monte en niveau, ouvre des coffres, gagne des pièces et défie les autres joueurs dans un univers vif et rapide.|The So More network RPG: level up, open chests, earn coins and challenge other players in a fast, vivid universe.",
+"Le jeu du réseau|The network game",
+"Progression & récompenses|Progression & rewards",
+"Réseau social intégré|Built-in social network",
+"Jouable sur mobile|Playable on mobile",
+"Le Sanctuaire est le site officiel d’Absolute So More, créateur de So More : un relais vers les applications du réseau et une vitrine du multibot de 8 entités.|The Sanctuary is the official site of Absolute So More, creator of So More: a relay to the network’s apps and a showcase of the 8-entity multibot.",
+"Nemesis est gratuit|Nemesis is free",
+"Les autres bots s’utilisent par abonnement mensuel. Le code open source s’achète en une fois ou en 3 à 4 fois.|The other bots are used by monthly subscription. The open-source code is bought once or in 3–4 installments.",
+"Explique ton idée : on conçoit, on crée et on lance ton bot.|Explain your idea: we design, build and launch your bot.",
+"Les textes longs (offres, mentions légales) sont disponibles en français et en anglais. Pour les autres langues, utilise la traduction automatique :|Long texts (plans, legal notices) are available in French and English. For other languages, use machine translation:",
+"Traduire toute la page (Google Traduction)|Translate the whole page (Google Translate)"
+]);
+/* ═════════ 8. OFFRES, PAIEMENT, CRÉATION, PAGES ═════════
+   ⚠ Montants PROVISOIRES : modifie PRICE ci-dessous. nemesis:0 = usage gratuit. */
+const CURRENCY="EUR";
+const PRICE={usage:{nemesis:0},source:{},defUsage:5,defSource:49};
+const usageP=k=>k in PRICE.usage?PRICE.usage[k]:PRICE.defUsage;
+const sourceP=k=>k in PRICE.source?PRICE.source[k]:PRICE.defSource;
+const money=n=>{try{return new Intl.NumberFormat(LANG,{style:"currency",currency:CURRENCY,minimumFractionDigits:n%1?2:0,maximumFractionDigits:2}).format(n)}catch{return n+" €"}};
+const split=(n,k)=>Math.round(n/k*100)/100;
+/* Envoi des commandes / demandes : "" = pas d’envoi automatique (récapitulatif à copier).
+   Sinon POST JSON {ref,type,bot,plan,amount,currency,name,contact,method,lang,...} */
+const ORDER_API="";
+/* Liens de paiement (Stripe, PayPal…) : clé "bot:plan", plan = usage | source1 | source3 | source4 */
+const PAY_LINKS={};
+const PAY_METHODS=["Carte bancaire","PayPal","Mobile Money","Crypto"];
+const CONTACT={email:"",whatsapp:""};
+S(["Carte bancaire|Bank card","Mobile Money|Mobile Money","Crypto|Crypto"]);
+const bot=k=>BOTS.find(b=>b.k===k);
+const rv=(h,dl)=>`<div class="rv" ${dl?`style="--dl:${dl}s"`:""}>${h}</div>`;
+const hd=(eb,h1,p)=>`<div class="pgh"><div class="eyebrow rv">${eb}</div><h1 class="gt rv">${h1}</h1><div class="orn rv">◆</div>${p?`<p class="rv">${p}</p>`:""}</div>`;
+const backBtn=()=>`<a class="back" href="#top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>${t("Le Sanctuaire")}</a>`;
+S(["Le Sanctuaire|The Sanctuary|圣所|सैंक्चुअरी|El Santuario|الملاذ|স্যাংচুয়ারি|O Santuário|Святилище|سینکچری|Sanctuary|Das Sanctuary|サンクチュアリ|Sanctuary|Sanctuary|생츄어리|Il Santuario|Sanctuary|சரணாலயம்|శాంక్చువరీ"]);
+
+let ptab="usage";
+function prCards(){
+  return BOTS.map((b,i)=>{
+    const src=ptab==="source",p=src?sourceP(b.k):usageP(b.k),free=!src&&p===0;
+    const amt=free?`<b>${t("Gratuit")}</b>`:`${money(p)}${src?"":`<small>${t("/mois")}</small>`}`;
+    const nt=src?t("Code open source"):t("Usage du bot");
+    const ins=src?`${t("ou en 3 à 4 fois")} :<br>3 × ${money(split(p,3))} · 4 × ${money(split(p,4))}`:(free?t("Aucun abonnement","No subscription"):t("Abonnement mensuel","Monthly subscription"));
+    const btn=free?`<a class="cta bc on" href="#bot-${b.k}">${t("Utiliser gratuitement")}</a>`:`<button class="cta bc on" type="button" data-order="${b.k}:${ptab}">${t("Commander")}</button>`;
+    return `<article class="pr rv" style="--bcr:${b.c};--dl:${(i%4)*.07}s">${free?`<span class="badge">${t("Gratuit")}</span>`:""}<img src="assets/bots/${b.k}.webp" alt="" width="86" height="86" loading="lazy"><h3>${b.n}</h3><div class="amt">${amt}</div><div class="nt">${nt}</div><div class="ins">${ins}</div>${btn}</article>`}).join("")}
+function pricingHTML(){
+  const li=a=>`<ul class="ul" style="--c:var(--gold)">${a.map(x=>`<li>${t(x[0],x[1])}</li>`).join("")}</ul>`;
+  const faq=[["Pourquoi Nemesis est-il gratuit ?","Why is Nemesis free?","Son usage est offert à tous. Seul son code open source est payant, comme pour les autres bots.","Its use is free for everyone. Only its open-source code is paid, like the other bots."],
+   ["Comment payer en plusieurs fois ?","How do I pay in installments?","Pour le code open source, choisis 3 ou 4 échéances égales au moment de la commande.","For the open-source code, choose 3 or 4 equal installments when ordering."],
+   ["Comment se passe le paiement ?","How does payment work?","Choisis ton moyen de paiement dans la commande. Le règlement est finalisé avec toi après réception de ta demande. Ne saisis jamais ta carte sur ce site.","Pick your payment method in the order form. Payment is finalized with you after your request is received. Never enter card details on this site."],
+   ["Puis-je arrêter mon abonnement ?","Can I stop my subscription?","Oui, tu peux demander l’arrêt à tout moment ; il prend effet à la fin de la période payée. Voir les conditions de vente.","Yes, you can ask to stop at any time; it takes effect at the end of the paid period. See the terms of sale."]];
+  return `<section class="pgw"><div class="wrap">${backBtn()}
+  ${hd("Premium",t("Tarifs"),t("Nemesis est gratuit. Les 7 autres bots s’utilisent par abonnement mensuel. Le code open source s’achète en une fois, ou en 3 à 4 fois.","Nemesis is free. The other 7 bots are used by monthly subscription. The open-source code is bought once, or in 3–4 installments."))}
+  <div class="tc rv"><div class="tabs" role="tablist"><button type="button" role="tab" data-tab="usage" class="${ptab==="usage"?"on":""}">${t("Usage du bot")}</button><button type="button" role="tab" data-tab="source" class="${ptab==="source"?"on":""}">${t("Code open source")}</button></div></div>
+  <div class="pgrid" id="pgrid">${prCards()}</div>
+  <div class="two">
+    <div class="box rv"><h3>${t("Usage du bot")} · ${t("/mois").replace("/","")}</h3>${li([["Accès au bot sur ton numéro WhatsApp","Access to the bot on your WhatsApp number"],["Mises à jour du bot incluses","Bot updates included"],["Sans engagement : tu arrêtes quand tu veux","No commitment: stop whenever you want"]])}</div>
+    <div class="box rv" style="--dl:.1s"><h3>${t("Code open source")}</h3>${li([["Le code source complet du bot","The bot’s full source code"],["Licence open source fournie avec le code","Open-source license provided with the code"],["Paiement unique, ou en 3 à 4 fois","One payment, or in 3–4 installments"]])}</div>
+  </div>
+  <div class="faq rv"><h2>FAQ</h2>${faq.map(f=>`<details class="q"><summary>${t(f[0],f[1])}</summary><p>${t(f[2],f[3])}</p></details>`).join("")}</div>
+  <p class="note rv" data-nt>${t("Montants provisoires affichés à titre indicatif, modifiables par l’éditeur.","Amounts shown are provisional and may be changed by the publisher.")}</p>
+  </div></section>`}
+
+function createHTML(){
+  const steps=[["Idée","Tu décris ce que ton bot doit faire, sur quelle plateforme et pour qui.","You describe what your bot must do, on which platform and for whom."],
+   ["Conception","On valide les commandes, la personnalité et le visuel, puis on te propose un devis.","We validate the commands, personality and visuals, then send you a quote."],
+   ["Création","On développe et on teste le bot ; tu suis l’avancement et tu demandes des ajustements.","We build and test the bot; you follow progress and request tweaks."],
+   ["Lancement","Mise en ligne, appairage ou déploiement, prise en main. Ensuite : usage mensuel ou code source.","Go-live, pairing or deployment, hand-over. Then: monthly usage or source code."]];
+  const feats=[["Gestion de groupe","Group management"],["IA & discussion","AI & chat"],["Jeux & RPG","Games & RPG"],["Téléchargements","Downloads"],["Modération & sécurité","Moderation & security"],["Boutique & paiements","Shop & payments"],["Commandes personnalisées","Custom commands"],["Autre","Other"]];
+  return `<section class="pgw"><div class="wrap">${backBtn()}
+  ${hd(t("Sur-mesure"),t("Crée ton propre bot"),t("Une idée de bot ? Explique-la, on s’occupe du reste : conception, création et lancement.","Got a bot idea? Explain it and we handle the rest: design, build and launch."))}
+  <div class="tl">${steps.map((s,i)=>`<div class="st4 rv" style="--dl:${i*.08}s"><h3>${t(s[0])}</h3><p>${t(s[1],s[2])}</p></div>`).join("")}</div>
+  <div class="sec-t rv" style="margin-top:clamp(34px,6vh,54px)">${t("Ce que ton bot peut faire","What your bot can do")}</div>
+  <div class="chips rv">${feats.map(f=>`<span>${t(f[0],f[1])}</span>`).join("")}</div>
+  <div class="two">
+    <div class="box rv"><h3>${t("Usage du bot")}</h3><p style="color:var(--muted);font-size:14px">${t("Ton bot hébergé et maintenu, facturé par mois.","Your bot hosted and maintained, billed monthly.")}</p></div>
+    <div class="box rv" style="--dl:.1s"><h3>${t("Code open source")}</h3><p style="color:var(--muted);font-size:14px">${t("Tu récupères le code, en une fois ou en 3 à 4 fois. Le devis fixe le prix.","You get the code, in one go or in 3–4 installments. The quote sets the price.")}</p></div>
+  </div>
+  <form class="fm rv" id="cf" novalidate autocomplete="off"><h3 class="sec-t" style="margin-bottom:6px">${t("Décris ton idée")}</h3>
+    <div class="row2"><div><label class="fl" for="cn">${t("Nom du bot")}</label><input class="fi" id="cn" maxlength="40"></div>
+    <div><label class="fl" for="cp2">${t("Plateforme")}</label><select class="fi" id="cp2"><option>WhatsApp</option><option>Telegram</option><option>Discord</option><option>${t("Multi-plateforme","Multi-platform")}</option></select></div></div>
+    <span class="fl">${t("Fonctionnalités voulues")}</span><div class="cks">${feats.map((f,i)=>`<label><input type="checkbox" name="ft" value="${f[1]}"><span>${t(f[0],f[1])}</span></label>`).join("")}</div>
+    <label class="fl" for="cd">${t("Décris ton idée")}</label><textarea class="fi" id="cd" maxlength="1200"></textarea>
+    <div class="row2"><div><label class="fl" for="cb">${t("Budget approximatif")}</label><input class="fi" id="cb" maxlength="30" placeholder="ex. 100 €"></div>
+    <div><label class="fl" for="cc">${t("WhatsApp ou e-mail")}</label><input class="fi" id="cc" maxlength="80"></div></div>
+    <div class="row2" style="margin-top:0"><div><label class="fl" for="cu2">${t("Ton nom")}</label><input class="fi" id="cu2" maxlength="60"></div><div></div></div>
+    <label class="agree"><input type="checkbox" id="ca"><span>${t("J’ai lu la","I have read the")} <a href="#confidentialite">${t("Confidentialité")}</a>.</span></label>
+    <button class="cta gd on" id="cs" type="submit" style="width:100%;justify-content:center;margin-top:20px">${t("Envoyer ma demande")}</button>
+    <div id="cr"></div></form>
+  </div></section>`}
+
+function aboutHTML(){
+  const cards=[["Le Sanctuaire","Le site officiel : il retrouve toujours la bonne adresse des applications, qui changent régulièrement, et sert de vitrine aux 8 entités.","The official site: it always finds the right address of the apps, which change regularly, and showcases the 8 entities."],
+   ["Les 8 entités","Huit bots synchronisés, chacun avec sa mission et sa couleur, réunis sous une seule identité : Absolute So More.","Eight synchronized bots, each with its own mission and color, united under one identity: Absolute So More."],
+   ["Premium & sur-mesure","Nemesis est gratuit, les autres s’utilisent par abonnement, le code open source s’achète, et tu peux faire créer ton propre bot.","Nemesis is free, the others are used by subscription, the open-source code can be purchased, and you can have your own bot built."]];
+  return `<section class="pgw"><div class="wrap">${backBtn()}
+  ${hd("Absolute So More",t("À propos"),t("Absolute So More est le créateur de So More : un multibot de 8 entités synchronisées, unies sous une seule identité.","Absolute So More is the creator of So More: a multibot of 8 synchronized entities united under a single identity."))}
+  <div class="abt">${cards.map((c,i)=>`<div class="box rv" style="--dl:${i*.08}s"><h3>${t(c[0])}</h3><p>${t(c[1],c[2])}</p></div>`).join("")}</div>
+  <div class="sec-t rv" style="margin-top:clamp(34px,6vh,54px)">${t("Les huit entités")}</div>
+  <div class="ab8 rv">${BOTS.map(b=>`<a href="#bot-${b.k}" style="--bcr:${b.c}" title="${b.n}" aria-label="${b.n}"><img src="assets/bots/${b.k}.webp" alt="" width="64" height="64" loading="lazy"></a>`).join("")}</div>
+  <div class="two"><div class="box rv"><h3>${t("Tarifs")}</h3><p style="color:var(--muted);font-size:14px;margin-bottom:14px">${t("Nemesis est gratuit ; les autres bots par abonnement mensuel.","Nemesis is free; the other bots by monthly subscription.")}</p><a class="cta bc on" style="--bcr:232,196,104" href="#tarifs">${t("Voir les tarifs")}</a></div>
+  <div class="box rv" style="--dl:.1s"><h3>${t("Créer mon bot")}</h3><p style="color:var(--muted);font-size:14px;margin-bottom:14px">${t("Une idée de bot ? On le conçoit, on le crée, on le lance.","Got a bot idea? We design it, build it, launch it.")}</p><a class="cta bc on" style="--bcr:232,196,104" href="#creer">${t("Créer mon bot")}</a></div></div>
+  </div></section>`}
+
+/* ── Textes légaux (modèles à relire et adapter : pas un avis juridique) ── */
+const UPD=["6 décembre 2026","December 6, 2026"];
+const DOCS={
+ privacy:{h:["Politique de confidentialité","Privacy policy"],lead:["Voici, en clair, ce que le Sanctuaire fait (et ne fait pas) avec tes données.","Here is, plainly, what the Sanctuary does (and doesn’t do) with your data."],secs:[
+  [["Qui est responsable ?","Who is responsible?"],[["Le Sanctuaire est édité par Absolute So More. Pour toute question sur tes données, utilise les moyens de contact indiqués plus bas.","The Sanctuary is published by Absolute So More. For any question about your data, use the contact details below."]]],
+  [["Ce que fait le site","What the site does"],[["ul",[["Aucun cookie, aucun outil d’analyse, aucune publicité ni traceur tiers.","No cookies, no analytics, no ads or third-party trackers."],["Ta langue choisie et le fait d’avoir vu l’intro sont gardés dans ton navigateur (stockage local). Ils ne sont jamais envoyés.","Your chosen language and whether you saw the intro are kept in your browser (local storage). They are never sent."],["Pour afficher « En ligne », ton navigateur contacte les serveurs des bots. Ils voient donc ton adresse IP, comme pour toute visite d’un site.","To show “Online”, your browser contacts the bots’ servers. They therefore see your IP address, as with any website visit."]]]]],
+  [["Appairage WhatsApp","WhatsApp pairing"],[["Quand tu génères un code, ton numéro WhatsApp et le serveur choisi sont envoyés au serveur du bot pour créer ce code. Nous ne demandons jamais ton mot de passe.","When you generate a code, your WhatsApp number and chosen server are sent to the bot’s server to create that code. We never ask for your password."],["Le code lie le bot à ton compte comme « appareil connecté ». Tu peux le déconnecter à tout moment dans WhatsApp > Appareils connectés.","The code links the bot to your account as a “linked device”. You can disconnect it at any time in WhatsApp > Linked devices."]]],
+  [["Commandes et demandes","Orders and requests"],[["Quand tu commandes ou demandes un bot sur mesure, les informations saisies (nom, contact, offre, moyen de paiement, description) servent à traiter ta demande. Ne saisis jamais de numéro de carte sur ce site : le paiement passe par un prestataire de paiement.","When you order or request a custom bot, the information you enter (name, contact, plan, payment method, description) is used to process your request. Never enter a card number on this site: payment goes through a payment provider."]]],
+  [["Bases légales et durée","Legal bases and retention"],[["ul",[["Exécution de ta demande ou de ta commande (mesures précontractuelles et contrat).","Performing your request or order (pre-contractual steps and contract)."],["Intérêt légitime : faire fonctionner et sécuriser le service.","Legitimate interest: operating and securing the service."],["Conservation limitée au nécessaire ; pièces comptables selon la loi applicable (en France, jusqu’à 10 ans).","Retention limited to what is necessary; accounting records as required by law (in France, up to 10 years)."]]]]],
+  [["Partage","Sharing"],[["Tes données ne sont ni vendues ni louées. Elles peuvent être traitées par l’hébergeur du site et par les prestataires de paiement, uniquement pour fournir le service.","Your data is neither sold nor rented. It may be processed by the site host and payment providers, only to deliver the service."],["Si tu utilises la traduction automatique de page (Google Traduction), Google applique sa propre politique.","If you use full-page machine translation (Google Translate), Google applies its own policy."]]],
+  [["Tes droits","Your rights"],[["Tu peux demander l’accès, la rectification, l’effacement, la limitation, l’opposition et la portabilité de tes données. En cas de désaccord, tu peux saisir la CNIL (cnil.fr) ou l’autorité de ton pays.","You may request access, rectification, erasure, restriction, objection and portability of your data. If you disagree, you may contact the CNIL (cnil.fr) or your country’s authority."]]]]},
+ terms:{h:["Conditions de vente","Terms of sale"],lead:["Les règles simples qui encadrent les offres premium et le code open source.","The simple rules covering premium plans and open-source code."],secs:[
+  [["Offres","Plans"],[["ul",[["Usage : chaque bot s’utilise par abonnement mensuel, sauf Nemesis dont l’usage est gratuit.","Usage: each bot is used by monthly subscription, except Nemesis whose use is free."],["Code open source : paiement unique, ou en 3 à 4 échéances égales (choisies à la commande), pour tous les bots, Nemesis compris.","Open-source code: one payment, or 3–4 equal installments (chosen when ordering), for all bots, Nemesis included."],["Bot sur mesure : prix fixé par devis.","Custom bot: price set by quote."]]]]],
+  [["Prix et paiement","Prices and payment"],[["Les prix sont indiqués en euros. Le moyen de paiement est choisi à la commande ; le règlement est finalisé avec toi après réception de ta demande.","Prices are in euros. The payment method is chosen when ordering; payment is finalized with you after your request is received."]]],
+  [["Abonnement","Subscription"],[["L’abonnement est mensuel et se renouvelle jusqu’à son arrêt. Tu peux demander l’arrêt à tout moment ; il prend effet à la fin de la période déjà payée.","The subscription is monthly and renews until stopped. You can ask to stop at any time; it takes effect at the end of the period already paid."]]],
+  [["Code open source","Open-source code"],[["Le code est livré une fois le prix réglé en totalité (y compris en cas de paiement en plusieurs fois). Il est soumis à la licence open source fournie avec lui.","The code is delivered once the price is paid in full (including when paid in installments). It is subject to the open-source license supplied with it."]]],
+  [["Contenu numérique et rétractation","Digital content and withdrawal"],[["Pour un contenu numérique fourni immédiatement, tu acceptes que son exécution commence tout de suite et, selon la loi applicable (en France, art. L221-28 du Code de la consommation), tu peux perdre ton droit de rétractation.","For digital content supplied immediately, you agree that performance starts right away and, under applicable law (in France, art. L221-28 of the Consumer Code), you may lose your right of withdrawal."]]],
+  [["Limites","Limits"],[["Les bots WhatsApp dépendent de WhatsApp, un service tiers : son fonctionnement et ses règles peuvent limiter ou suspendre un compte ou un bot. Nous ne pouvons pas garantir un service ininterrompu.","WhatsApp bots depend on WhatsApp, a third-party service: its operation and rules may limit or suspend an account or a bot. We cannot guarantee uninterrupted service."]]],
+  [["Litiges","Disputes"],[["En cas de difficulté, contacte-nous d’abord. À défaut d’accord, tu peux recourir à un médiateur de la consommation.","If there is a problem, contact us first. Failing agreement, you may use a consumer mediator."]]]]}
+};
+function docHTML(key){
+  const d=DOCS[key],c=[CONTACT.email&&"E-mail : "+esc(CONTACT.email),CONTACT.whatsapp&&"WhatsApp : "+esc(CONTACT.whatsapp)].filter(Boolean);
+  const body=d.secs.map(s=>`<h2 class="rv">${t(s[0][0],s[0][1])}</h2>`+s[1].map(p=>p[0]==="ul"?`<ul class="rv">${p[1].map(x=>`<li>${t(x[0],x[1])}</li>`).join("")}</ul>`:`<p class="rv">${t(p[0],p[1])}</p>`).join("")).join("");
+  return `<section class="pgw"><div class="wrap">${backBtn()}${hd(t("Informations"),t(d.h[0],d.h[1]))}
+  <div class="doc"><p class="upd rv" style="margin:0 0 6px">${t(UPD[0],UPD[1])}</p><p class="rv" style="text-align:center">${t(d.lead[0],d.lead[1])}</p>${body}
+  <h2 class="rv">Contact</h2><p class="rv">${c.length?c.join(" · "):t("Les coordonnées de contact seront publiées avec l’ouverture des canaux communautaires (en cours).","Contact details will be published when the community channels open (in progress).")}</p>
+  <p class="note rv" data-nt>${t("Texte type à relire et adapter par l’éditeur : il ne constitue pas un avis juridique.","Template text to be reviewed and adapted by the publisher: it is not legal advice.")}</p></div></div></section>`}
+
+/* ── Commande (dialogue) ── */
+const co=$("co");
+function ref(){return "ABS-"+Date.now().toString(36).toUpperCase().slice(-5)+Math.random().toString(36).toUpperCase().slice(2,5)}
+function openCheckout(k,kind){
+  const b=bot(k),src=kind==="source",p=src?sourceP(k):usageP(k);
+  const opts=src?[["source1",t("Paiement unique"),money(p)],["source3","3 ×",money(split(p,3))],["source4","4 ×",money(split(p,4))]]:[["usage",t("Usage du bot")+" · "+t("/mois").replace("/",""),money(p)+t("/mois")]];
+  co.style.setProperty("--bcr",b.c);
+  co.querySelector(".dlg").innerHTML=`<div class="dlg-w"><button class="x" type="button" aria-label="${t("Fermer")}" data-x>✕</button>
+  <div class="eyebrow" style="color:rgb(${b.c})">${b.n} · ${src?t("Code open source"):t("Usage du bot")}</div><h3 style="margin-top:10px">${t("Choisis ton offre")}</h3>
+  <form id="of" novalidate autocomplete="off" style="--bcr:${b.c}">
+   <span class="fl">1</span><div class="opts">${opts.map((o,i)=>`<label><input type="radio" name="pl" value="${o[0]}" ${i?"":"checked"}><span>${o[1]}<b>${o[2]}</b></span></label>`).join("")}</div>
+   <label class="fl" for="on">${t("Ton nom")}</label><input class="fi" id="on" maxlength="60" autocomplete="name">
+   <label class="fl" for="oc">${t("WhatsApp ou e-mail")}</label><input class="fi" id="oc" maxlength="80">
+   <label class="fl" for="om">${t("Moyen de paiement")}</label><select class="fi" id="om">${PAY_METHODS.map(m=>`<option>${t(m)}</option>`).join("")}</select>
+   <label class="agree"><input type="checkbox" id="oa"><span>${t("J’accepte les","I accept the")} <a href="#conditions" data-x>${t("Conditions de vente")}</a> ${t("et la","and the")} <a href="#confidentialite" data-x>${t("Confidentialité")}</a>.</span></label>
+   <button class="cta bc on" type="submit" style="width:100%;justify-content:center;margin-top:20px">${t("Confirmer la commande")}</button>
+  </form><div id="or"></div></div>`;
+  co.querySelectorAll("[data-x]").forEach(x=>x.onclick=()=>co.close());
+  $("of").addEventListener("submit",async e=>{e.preventDefault();
+    const f=e.target,n=$("on"),c=$("oc");[n,c].forEach(i=>i.classList.remove("bad"));
+    if(n.value.trim().length<2){n.classList.add("bad");n.focus();return}
+    if(c.value.trim().length<5){c.classList.add("bad");c.focus();return}
+    if(!$("oa").checked){$("oa").focus();toast(t("Accepte les conditions pour continuer","Accept the terms to continue"));return}
+    const plan=f.pl.value,n3=plan==="source3"?3:plan==="source4"?4:1,total=p;
+    const o={ref:ref(),type:"order",bot:k,plan,amount:total,installments:n3,installmentAmount:split(total,n3),currency:CURRENCY,name:n.value.trim(),contact:c.value.trim(),method:$("om").value,lang:LANG};
+    await sendOrder(o,$("or"),b.c,()=>{f.hidden=true})})
+  if(!co.open)co.showModal();apply(co)}
+function recap(o,rows){return `<span class="ref" data-nt>${o.ref}</span><dl>${rows.slice(1).map(r=>`<dt>${r[0]}</dt><dd>${esc(r[1])}</dd>`).join("")}</dl>`}
+async function sendOrder(o,box,col,after){
+  const isO=o.type==="order",lab={usage:t("Usage du bot"),source1:t("Paiement unique"),source3:"3 ×",source4:"4 ×"};
+  const rows=isO?[[t("Référence"),o.ref],["Bot",bot(o.bot).n],[t("Choisis ton offre"),lab[o.plan]+(o.installments>1?" "+money(o.installmentAmount):"")],[t("Total"),money(o.amount)],[t("Moyen de paiement"),o.method],[t("WhatsApp ou e-mail"),o.contact]]:[[t("Référence"),o.ref],[t("Nom du bot"),o.botName||"—"],[t("Plateforme"),o.platform],[t("WhatsApp ou e-mail"),o.contact]];
+  const text=rows.map(r=>r.join(" : ")).join("\n");
+  let status="",cls="";const link=isO&&PAY_LINKS[o.bot+":"+o.plan];
+  if(ORDER_API){try{const r=await fetch(ORDER_API,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(o),signal:AbortSignal.timeout(20000)});if(!r.ok)throw 0;status=t("Demande transmise. Garde ta référence.","Request sent. Keep your reference.");cls="ok"}catch{status=t("Envoi impossible pour le moment : copie le récapitulatif et garde-le.","Could not send right now: copy the summary and keep it.")}}
+  else status=t("Récapitulatif prêt. L’envoi automatique est en cours de mise en place : copie-le pour finaliser ta commande.","Summary ready. Automatic sending is being set up: copy it to finalize your order.");
+  box.innerHTML=`<div class="rc" style="--bcr:${col}">${recap(o,rows)}<div class="row"><button class="sm" type="button" data-cp>${t("Copier")}</button>${link?`<a class="sm" href="${esc(link)}" target="_blank" rel="noopener">${t("Payer maintenant","Pay now")}</a>`:""}</div><p class="st ${cls}">${status}</p></div>`;
+  box.querySelector("[data-cp]").onclick=async()=>{try{await navigator.clipboard.writeText(text)}catch{const x=document.createElement("textarea");x.value=text;document.body.append(x);x.select();try{document.execCommand("copy")}catch{}x.remove()}toast(t("Copié","Copied"))};
+  if(after)after();box.scrollIntoView({block:"nearest",behavior:"smooth"})}
+
 function botHTML(b){
-  const ent=b.app?`<a class="cta ghost enter go2 off" data-t="${b.app}" href="#">Entrer dans ${b.app==="c"?"ORDER TRINITY":"GENUIS"} <small>→</small></a>`:"";
+  const ent=b.app?`<a class="cta ghost enter go2 off" data-t="${b.app}" href="#">${t("Entrer dans "+(b.app==="c"?"ORDER TRINITY":"GENUIS"),"Enter "+(b.app==="c"?"ORDER TRINITY":"GENUIS"))} <small>→</small></a>`:"";
+  const up=usageP(b.k),free=up===0;
+  const offer=`<div class="offer rv"><h4>Premium</h4>
+   <div class="ln"><span>${t("Usage du bot")}<small>${free?t("Aucun abonnement","No subscription"):t("Abonnement mensuel","Monthly subscription")}</small></span><span style="display:flex;gap:10px;align-items:center"><b>${free?t("Gratuit"):money(up)+t("/mois")}</b>${free?"":`<button class="sm" type="button" data-order="${b.k}:usage">${t("Commander")}</button>`}</span></div>
+   <div class="ln"><span>${t("Code open source")}<small>${t("ou en 3 à 4 fois")}</small></span><span style="display:flex;gap:10px;align-items:center"><b>${money(sourceP(b.k))}</b><button class="sm" type="button" data-order="${b.k}:source">${t("Commander")}</button></span></div></div>`;
   return `<section class="bv" style="--bcr:${b.c}"><div class="wrap">
-  <a class="back" href="#les-8"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Le Sanctuaire</a>
+  <a class="back" href="#les-8"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>${t("Le Sanctuaire")}</a>
   <div class="bv-grid">
     <div class="bv-id">
       <div class="bv-med rv"><img src="assets/bots/${b.k}.webp" alt="${b.n}" width="256" height="256"></div>
@@ -801,40 +1259,40 @@ function botHTML(b){
       <h1 class="rv">${b.n}</h1>
       <div class="tri rv">${b.w.map(esc).join("<span>◆</span>").toUpperCase()}</div>
       <p class="d rv">${esc(b.d)}</p>
-      <ul class="ul rv" style="margin-bottom:18px"><li>Connexion par code d’appairage</li><li>Aucun mot de passe demandé</li><li>Appareil lié à ton WhatsApp</li></ul>
+      <ul class="ul rv" style="margin-bottom:18px"><li>${t("Connexion par code d’appairage","Pairing-code login")}</li><li>${t("Aucun mot de passe demandé","No password asked")}</li><li>${t("Appareil lié à ton WhatsApp","Device linked to your WhatsApp")}</li></ul>
       <div class="rv">${ent}</div>
-      <div class="steps-h rv">Comment ça marche</div>
+      ${offer}
+      <div class="steps-h rv">${t("Comment ça marche")}</div>
       <ol class="steps rv">
-        <li><span><b>Choisis un serveur</b>Prends celui que tu veux, ils sont équivalents.</span></li>
-        <li><span><b>Entre ton numéro</b>Avec l’indicatif du pays, sans le zéro de tête.</span></li>
-        <li><span><b>Génère ton code</b>Un code à 8 caractères s’affiche ici.</span></li>
-        <li><span><b>Saisis-le dans WhatsApp</b>Réglages → Appareils connectés → Connecter un appareil → « Lier avec le numéro de téléphone ».</span></li>
+        <li><span><b>${t("Serveur")}</b>${t("Prends celui que tu veux, ils sont équivalents.","Take any one, they are equivalent.")}</span></li>
+        <li><span><b>${t("Numéro WhatsApp")}</b>${t("Avec l’indicatif du pays, sans le zéro de tête.","With the country code, without the leading zero.")}</span></li>
+        <li><span><b>${t("Générer mon code")}</b>${t("Un code à 8 caractères s’affiche ici.","An 8-character code appears here.")}</span></li>
+        <li><span><b>WhatsApp</b>${t("Réglages → Appareils connectés → Connecter un appareil → « Lier avec le numéro de téléphone ».","Settings → Linked devices → Link a device → “Link with phone number instead”.")}</span></li>
       </ol>
     </div>
     <div class="pc rv" style="--dl:.1s">
-      <div class="pc-top"><span class="chip">⚡ Appairage · V${b.v}</span><span class="pill wait" id="bpill"><i></i><span id="bpt">…</span></span></div>
-      <h2>Générer ton code</h2>
-      <p class="sub">Connecte ton compte WhatsApp à <b style="color:rgb(${b.c})">${b.n}</b> en quelques secondes.</p>
+      <div class="pc-top"><span class="chip">⚡ ${t("Appairage","Pairing")} · V${b.v}</span><span class="pill wait" id="bpill"><i></i><span id="bpt">…</span></span></div>
+      <h2>${t("Générer ton code")}</h2>
+      <p class="sub">${t("Connecte ton compte WhatsApp à","Connect your WhatsApp account to")} <b style="color:rgb(${b.c})">${b.n}</b>.</p>
       <form id="pf" novalidate autocomplete="off">
-        <span class="fl">1 · Serveur</span>
-        <fieldset class="srv" aria-label="Serveur">${SERVERS.map(([v,l],i)=>`<label><input type="radio" name="srv" value="${v}" ${i?"":"checked"}><span>${l}</span></label>`).join("")}</fieldset>
-        <label class="fl" for="pn">2 · Numéro WhatsApp</label>
-        <div class="ph" id="ph"><select id="pp" aria-label="Indicatif">${PREFIX.map(([c,p],i)=>`<option value="${p}" ${i?"":"selected"}>${c} +${p}</option>`).join("")}</select><input id="pn" type="tel" inputmode="tel" placeholder="6 12 34 56 78" aria-describedby="hint"></div>
-        <p class="hint" id="hint">Numéro WhatsApp actif, sans « 0 » au début. Tu peux aussi le coller en entier avec le + (ex. +33 6 12 34 56 78).</p>
-        <button class="cta bc on" id="pg" type="submit"><span class="sp2"></span><span id="pgl">Générer mon code</span></button>
+        <span class="fl">1 · ${t("Serveur")}</span>
+        <fieldset class="srv" aria-label="${t("Serveur")}">${SERVERS.map(([v,l],i)=>`<label><input type="radio" name="srv" value="${v}" ${i?"":"checked"}><span>${t(l,l.replace("Serveur","Server"))}</span></label>`).join("")}</fieldset>
+        <label class="fl" for="pn">2 · ${t("Numéro WhatsApp")}</label>
+        <div class="ph" id="ph"><select id="pp" aria-label="+">${PREFIX.map(([c,p],i)=>`<option value="${p}" ${i?"":"selected"}>${c} +${p}</option>`).join("")}</select><input id="pn" type="tel" inputmode="tel" dir="ltr" placeholder="6 12 34 56 78" aria-describedby="hint"></div>
+        <p class="hint" id="hint">${t("Numéro WhatsApp actif, sans « 0 » au début. Tu peux aussi le coller en entier avec le + (ex. +33 6 12 34 56 78).","Active WhatsApp number, without a leading “0”. You can also paste it in full with the + (e.g. +33 6 12 34 56 78).")}</p>
+        <button class="cta bc on" id="pg" type="submit"><span class="sp2"></span><span id="pgl">${t("Générer mon code")}</span></button>
       </form>
-      <div class="out" id="out" aria-live="polite">Ton code d’appairage apparaîtra ici</div>
-      ${DEMO?'<div class="demo">Mode démo · les codes affichés sont fictifs</div>':""}
+      <div class="out" id="out" aria-live="polite">${t("Ton code d’appairage apparaîtra ici")}</div>
+      ${DEMO?'<div class="demo">Mode démo · demo mode</div>':""}
     </div>
   </div>
-  <div class="others rv"><div class="eyebrow">Les autres entités</div><div class="row">${BOTS.map(o=>`<a href="#bot-${o.k}" class="${o.k===b.k?"cur":""}" style="--bcr:${o.c}" title="${o.n}" aria-label="${o.n}"><img src="assets/bots/${o.k}.webp" alt="" width="54" height="54" loading="lazy"></a>`).join("")}</div></div>
+  <div class="others rv"><div class="eyebrow">${t("Les huit entités")}</div><div class="row">${BOTS.map(o=>`<a href="#bot-${o.k}" class="${o.k===b.k?"cur":""}" style="--bcr:${o.c}" title="${o.n}" aria-label="${o.n}"><img src="assets/bots/${o.k}.webp" alt="" width="54" height="54" loading="lazy"></a>`).join("")}</div></div>
   </div></section>`}
 function refreshBot(){
   if(!CB)return;const p=pairBase(CB),pl=$("bpill");if(!pl)return;
   const m={on:["on","En ligne"],soon:["wait","En cours"],off:["wait","Hors ligne"]}[p.st];
-  pl.className="pill "+m[0];$("bpt").textContent=DEMO&&p.st!=="on"?"Démo":m[1];
+  pl.className="pill "+m[0];$("bpt").textContent=DEMO&&p.st!=="on"?"Demo":t(m[1]);
   if(DEMO&&p.st!=="on")pl.className="pill on";
-  /* rattache les boutons « Entrer » de la page */
   paintEnter();
 }
 function paintEnter(){bv.querySelectorAll("[data-t]").forEach(a=>{const ok=a.dataset.t==="c"?LIVE.c:LIVE.g,h=a.dataset.t==="c"?LIVE.cu:LIVE.gu;a.href=ok?h:"#";a.classList.toggle("on",ok);a.classList.toggle("off",!ok)})}
@@ -846,54 +1304,83 @@ async function getCode(b,server,num){
   if(DEMO){await new Promise(r=>setTimeout(r,1300));const A="ABCDEFGHJKLMNPQRSTUVWXYZ23456789";let c="";for(let i=0;i<8;i++)c+=A[Math.random()*A.length|0];return c}
   const p=pairBase(b);if(p.st!=="on")throw Object.assign(new Error("off"),{soon:p.st==="soon"});
   const r=await fetch(`${p.url.replace(/\/$/,"")}/code?server=${encodeURIComponent(server)}&number=${num}`,{cache:"no-store",signal:AbortSignal.timeout(30000)});
-  if(!r.ok)throw new Error("http "+r.status);
+  if(!r.ok)throw Object.assign(new Error("http "+r.status),{status:r.status});
   const j=await r.json();const c=j.code||j.pairingCode||j.pair_code||(j.data&&j.data.code);
   if(!c)throw new Error(j.message||j.error||"no code");return String(c)}
 function showCode(raw){
   const c=raw.replace(/[^A-Za-z0-9]/g,"").toUpperCase(),h=Math.ceil(c.length/2),parts=[c.slice(0,h),c.slice(h)];let n=0;
   const out=$("out");out.className="out ok";
-  out.innerHTML=`<div><div class="code" aria-label="Code d’appairage ${c.split("").join(" ")}">${parts.map(p=>p.split("").map(ch=>`<i style="--n:${n++}">${ch}</i>`).join("")).join("<b>–</b>")}</div>
-  <div class="row"><button class="sm" type="button" id="cp">Copier le code</button></div>
-  <p class="hint" style="margin-top:12px">Saisis-le vite dans WhatsApp : il expire rapidement.</p></div>`;
-  $("cp").onclick=async()=>{const t=parts.join("-");try{await navigator.clipboard.writeText(t)}catch{const x=document.createElement("textarea");x.value=t;document.body.append(x);x.select();try{document.execCommand("copy")}catch{}x.remove()}toast("Code <b>"+t+"</b> copié")}}
+  out.innerHTML=`<div><div class="code" dir="ltr" aria-label="${c.split("").join(" ")}">${parts.map(p=>p.split("").map(ch=>`<i style="--n:${n++}">${ch}</i>`).join("")).join("<b>–</b>")}</div>
+  <div class="row"><button class="sm" type="button" id="cp">${t("Copier")}</button></div>
+  <p class="hint" style="margin-top:12px">${t("Saisis-le vite dans WhatsApp : il expire rapidement.","Enter it quickly in WhatsApp: it expires fast.")}</p></div>`;
+  $("cp").onclick=async()=>{const x=parts.join("-");try{await navigator.clipboard.writeText(x)}catch{const a=document.createElement("textarea");a.value=x;document.body.append(a);a.select();try{document.execCommand("copy")}catch{}a.remove()}toast(t("Copié","Copied")+" · <b>"+x+"</b>")}}
 function wireBot(b){
   const f=$("pf"),btn=$("pg"),lab=$("pgl"),out=$("out"),ph=$("ph");
   $("pn").addEventListener("input",()=>ph.classList.remove("bad"));
   f.addEventListener("submit",async e=>{e.preventDefault();
     const num=fullNumber();
-    if(num.length<8||num.length>15){ph.classList.add("bad");out.className="out err";out.textContent="Numéro invalide : vérifie l’indicatif et les chiffres.";$("pn").focus();return}
-    btn.classList.add("busy");lab.textContent="Génération…";out.className="out";out.textContent="Connexion au serveur…";
+    if(num.length<8||num.length>15){ph.classList.add("bad");out.className="out err";out.textContent=t("Numéro invalide : vérifie l’indicatif et les chiffres.","Invalid number: check the country code and digits.");$("pn").focus();return}
+    btn.classList.add("busy");lab.textContent="…";out.className="out";out.textContent="…";
     try{showCode(await getCode(b,f.srv.value,num))}
     catch(err){
-      if(err.soon){out.className="out soon";out.innerHTML=`<div><b style="color:#ffc58a;letter-spacing:.16em;text-transform:uppercase;font-size:11px">En cours</b><br>L’appairage de ${b.n} est en cours de mise en place. Reviens très bientôt.</div>`}
-      else if(err.message==="off"){out.className="out err";out.textContent="Le serveur est hors ligne pour le moment. Il redémarre : réessaie dans un instant."}
-      else{out.className="out err";out.textContent="Le serveur n’a pas pu générer de code. Vérifie ton numéro puis réessaie."}
-    }finally{btn.classList.remove("busy");lab.textContent="Générer mon code"}
+      if(err.soon){out.className="out soon";out.innerHTML=`<div><b style="color:#ffc58a;letter-spacing:.16em;text-transform:uppercase;font-size:11px">${t("En cours")}</b><br>${t("L’appairage de "+b.n+" est en cours de mise en place. Reviens très bientôt.","Pairing for "+b.n+" is being set up. Come back very soon.")}</div>`}
+      else if(err.status===402||err.status===403){out.className="out soon";out.innerHTML=`<div><b style="color:#ffc58a;letter-spacing:.16em;text-transform:uppercase;font-size:11px">${t("Abonnement requis")}</b><div class="row"><button class="sm" type="button" data-order="${b.k}:usage">${t("Commander")}</button></div></div>`}
+      else if(err.message==="off"){out.className="out err";out.textContent=t("Le serveur est hors ligne pour le moment. Il redémarre : réessaie dans un instant.","The server is offline right now. It is restarting: try again in a moment.")}
+      else{out.className="out err";out.textContent=t("Le serveur n’a pas pu générer de code. Vérifie ton numéro puis réessaie.","The server could not generate a code. Check your number and try again.")}
+    }finally{btn.classList.remove("busy");lab.textContent=t("Générer mon code")}
   });
 }
-/* ═════════ 9. ROUTEUR (#bot-nom = page du bot, le reste = accueil) ═════════ */
-const TITLE=document.title;
-function route(){
-  const h=decodeURIComponent(location.hash.slice(1)),m=h.match(/^bot-([a-z]+)$/),b=m&&BOTS.find(x=>x.k===m[1]);
+
+/* ═════════ 9. ROUTEUR (#bot-nom = page d’un bot, #tarifs / #creer / #a-propos / #confidentialite / #conditions = pages, le reste = accueil) ═════════ */
+const TITLE=document.title,pg=$("pgview");
+const PAGES={tarifs:pricingHTML,creer:createHTML,"a-propos":aboutHTML,confidentialite:()=>docHTML("privacy"),conditions:()=>docHTML("terms")};
+const PTITLE={tarifs:["Tarifs","Pricing"],creer:["Créer mon bot","Create my bot"],"a-propos":["À propos","About"],confidentialite:["Confidentialité","Privacy"],conditions:["Conditions de vente","Terms of sale"]};
+function wireCreate(){
+  const f=$("cf");if(!f)return;
+  f.addEventListener("submit",async e=>{e.preventDefault();
+    const nm=$("cu2"),ct=$("cc"),ds=$("cd");[nm,ct,ds].forEach(i=>i.classList.remove("bad"));
+    if(nm.value.trim().length<2){nm.classList.add("bad");nm.focus();return}
+    if(ct.value.trim().length<5){ct.classList.add("bad");ct.focus();return}
+    if(ds.value.trim().length<10){ds.classList.add("bad");ds.focus();return}
+    if(!$("ca").checked){$("ca").focus();toast(t("Accepte les conditions pour continuer","Accept the terms to continue"));return}
+    const o={ref:ref(),type:"custom",name:nm.value.trim(),contact:ct.value.trim(),botName:$("cn").value.trim(),platform:$("cp2").value,features:[...f.querySelectorAll("[name=ft]:checked")].map(x=>x.value),description:ds.value.trim(),budget:$("cb").value.trim(),lang:LANG};
+    $("cs").disabled=true;await sendOrder(o,$("cr"),"232,196,104");$("cs").disabled=false})}
+function route(keep){
+  const h=decodeURIComponent(location.hash.slice(1)),m=h.match(/^bot-([a-z]+)$/),b=m&&BOTS.find(x=>x.k===m[1]),B=document.body;
+  const was=B.classList.contains("bp")||B.classList.contains("pg");
+  $("nav").classList.remove("open");
   if(b){
-    CB=b;bv.innerHTML=botHTML(b);document.body.classList.add("bp");
-    document.body.style.setProperty("--bcr",b.c);document.title=b.n+" — Connexion · Le Sanctuaire";
-    scrollTo({top:0,behavior:"auto"});wireBot(b);refreshBot();watch();
+    CB=b;pg.innerHTML="";B.classList.remove("pg");B.classList.add("bp");bv.innerHTML=botHTML(b);
+    B.style.setProperty("--bcr",b.c);document.title=b.n+" — "+t("Connecter")+" · "+TITLE;
+    if(!keep)scrollTo({top:0,behavior:"auto"});wireBot(b);refreshBot();watch();
+  }else if(PAGES[h]){
+    CB=null;bv.innerHTML="";B.classList.remove("bp");B.classList.add("pg");B.style.removeProperty("--bcr");
+    pg.innerHTML=PAGES[h]();document.title=t(PTITLE[h][0],PTITLE[h][1])+" · "+TITLE;
+    if(!keep)scrollTo({top:0,behavior:"auto"});wireCreate();watch();
   }else{
-    const was=document.body.classList.contains("bp");
-    document.body.classList.remove("bp");document.body.style.removeProperty("--bcr");document.title=TITLE;CB=null;bv.innerHTML="";
-    if(was){const t=h&&document.getElementById(h);requestAnimationFrame(()=>t?t.scrollIntoView():scrollTo(0,0))}
+    CB=null;B.classList.remove("bp","pg");B.style.removeProperty("--bcr");document.title=TITLE;bv.innerHTML="";pg.innerHTML="";
+    if(was&&!keep){const t0=h&&document.getElementById(h);requestAnimationFrame(()=>t0?t0.scrollIntoView():scrollTo(0,0))}
   }
+  if(keep)apply(document.body);else apply(document.body)
 }
-addEventListener("hashchange",route);route();
+addEventListener("hashchange",()=>route());
+document.addEventListener("click",e=>{
+  const o=e.target.closest("[data-order]");if(o){const[k,kind]=o.dataset.order.split(":");openCheckout(k,kind);return}
+  const tb=e.target.closest("[data-tab]");if(tb){ptab=tb.dataset.tab;document.querySelectorAll("[data-tab]").forEach(x=>x.classList.toggle("on",x===tb));$("pgrid").innerHTML=prCards();watch();return}
+  if(e.target.closest("[data-lx]"))$("lgd").close();
+  if(e.target===$("lgd")||e.target===co)e.target.close();
+});
+$("lgb").onclick=()=>{buildLang();$("lgd").showModal();apply($("lgd"))};
+$("bg").onclick=()=>$("nav").classList.toggle("open");
 
 /* ═════════ 10. COMMUNAUTÉ : WhatsApp (chaîne + groupe), Telegram, Discord ═════════ */
-let tt;function toast(html){const t=$("toast");t.innerHTML=html;t.classList.add("show");clearTimeout(tt);tt=setTimeout(()=>t.classList.remove("show"),2800)}
+let tt;function toast(html){const x=$("toast");x.innerHTML=html;x.classList.add("show");clearTimeout(tt);tt=setTimeout(()=>x.classList.remove("show"),2800)}
 document.querySelectorAll("[data-soc]").forEach(el=>{
   const k=el.dataset.soc,url=SOCIAL[k];
   if(url){const a=document.createElement("a");a.className=el.className;a.href=url;a.target="_blank";a.rel="noopener";a.innerHTML=el.innerHTML;a.querySelector(".soon")?.remove();el.replaceWith(a);return}
-  el.addEventListener("click",()=>toast("<b>En cours</b> · "+SOCIAL_NAME[k]+" arrive bientôt"));
+  el.addEventListener("click",()=>toast("<b>"+t("En cours")+"</b> · "+t(SOCIAL_NAME[k])+" "+t("arrive bientôt")));
 });
+setLang(LANG,true);
 
 /* ═════════ 7. POUSSIÈRE D’OR (canvas) ═════════ */
 if(!REDUCE){
