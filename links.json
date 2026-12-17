@@ -1,8 +1,13 @@
 {
-  "status": "standby",
-  "clan": "",
-  "genuis": "",
-  "anubis": "",
-  "apps": {},
-  "updatedAt": 1797508019575
+  "status": "online",
+  "clan": "https://quickly-general-leeds-isle.trycloudflare.com",
+  "genuis": "https://quickly-general-leeds-isle.trycloudflare.com/genuis",
+  "anubis": "https://quickly-general-leeds-isle.trycloudflare.com/anubis/",
+  "apps": {
+    "lucifer": "https://quickly-general-leeds-isle.trycloudflare.com/",
+    "genuis": "https://quickly-general-leeds-isle.trycloudflare.com/genuis/",
+    "anubis": "https://quickly-general-leeds-isle.trycloudflare.com/anubis/",
+    "jesus": "https://quickly-general-leeds-isle.trycloudflare.com/jesus/"
+  },
+  "updatedAt": 1797508027559
 }
