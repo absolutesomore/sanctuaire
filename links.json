@@ -1,8 +1,20 @@
 {
-  "status": "standby",
-  "clan": "",
-  "genuis": "",
-  "anubis": "",
-  "apps": {},
-  "updatedAt": 1797539910835
+  "status": "online",
+  "clan": "https://standard-modern-rehab-campaign.trycloudflare.com",
+  "genuis": "https://standard-modern-rehab-campaign.trycloudflare.com/genuis",
+  "anubis": "https://standard-modern-rehab-campaign.trycloudflare.com/anubis/",
+  "apps": {
+    "lucifer": "https://standard-modern-rehab-campaign.trycloudflare.com/",
+    "genuis": "https://standard-modern-rehab-campaign.trycloudflare.com/genuis/",
+    "anubis": "https://standard-modern-rehab-campaign.trycloudflare.com/anubis/",
+    "jesus": "https://standard-modern-rehab-campaign.trycloudflare.com/jesus/",
+    "nemesis": "https://standard-modern-rehab-campaign.trycloudflare.com/nemesis/",
+    "horus": "https://standard-modern-rehab-campaign.trycloudflare.com/horus/",
+    "hypnos": "https://standard-modern-rehab-campaign.trycloudflare.com/hypnos/",
+    "thanatos": "https://standard-modern-rehab-campaign.trycloudflare.com/thanatos/",
+    "akhenaton": "https://standard-modern-rehab-campaign.trycloudflare.com/akhenaton/",
+    "midas": "https://standard-modern-rehab-campaign.trycloudflare.com/midas/",
+    "atlas": "https://standard-modern-rehab-campaign.trycloudflare.com/atlas/"
+  },
+  "updatedAt": 1797539920853
 }
