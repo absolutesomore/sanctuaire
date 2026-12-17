@@ -1,20 +1,8 @@
 {
-  "status": "online",
-  "clan": "https://nvidia-bride-explore-rainbow.trycloudflare.com",
-  "genuis": "https://nvidia-bride-explore-rainbow.trycloudflare.com/genuis",
-  "anubis": "https://nvidia-bride-explore-rainbow.trycloudflare.com/anubis/",
-  "apps": {
-    "lucifer": "https://nvidia-bride-explore-rainbow.trycloudflare.com/",
-    "genuis": "https://nvidia-bride-explore-rainbow.trycloudflare.com/genuis/",
-    "anubis": "https://nvidia-bride-explore-rainbow.trycloudflare.com/anubis/",
-    "jesus": "https://nvidia-bride-explore-rainbow.trycloudflare.com/jesus/",
-    "nemesis": "https://nvidia-bride-explore-rainbow.trycloudflare.com/nemesis/",
-    "horus": "https://nvidia-bride-explore-rainbow.trycloudflare.com/horus/",
-    "hypnos": "https://nvidia-bride-explore-rainbow.trycloudflare.com/hypnos/",
-    "thanatos": "https://nvidia-bride-explore-rainbow.trycloudflare.com/thanatos/",
-    "akhenaton": "https://nvidia-bride-explore-rainbow.trycloudflare.com/akhenaton/",
-    "midas": "https://nvidia-bride-explore-rainbow.trycloudflare.com/midas/",
-    "atlas": "https://nvidia-bride-explore-rainbow.trycloudflare.com/atlas/"
-  },
-  "updatedAt": 1797539435512
+  "status": "standby",
+  "clan": "",
+  "genuis": "",
+  "anubis": "",
+  "apps": {},
+  "updatedAt": 1797539670803
 }
