@@ -1,20 +1,8 @@
 {
-  "status": "online",
-  "clan": "https://travels-jean-jesus-more.trycloudflare.com",
-  "genuis": "https://travels-jean-jesus-more.trycloudflare.com/genuis",
-  "anubis": "https://travels-jean-jesus-more.trycloudflare.com/anubis/",
-  "apps": {
-    "lucifer": "https://travels-jean-jesus-more.trycloudflare.com/",
-    "genuis": "https://travels-jean-jesus-more.trycloudflare.com/genuis/",
-    "anubis": "https://travels-jean-jesus-more.trycloudflare.com/anubis/",
-    "jesus": "https://travels-jean-jesus-more.trycloudflare.com/jesus/",
-    "nemesis": "https://travels-jean-jesus-more.trycloudflare.com/nemesis/",
-    "horus": "https://travels-jean-jesus-more.trycloudflare.com/horus/",
-    "hypnos": "https://travels-jean-jesus-more.trycloudflare.com/hypnos/",
-    "thanatos": "https://travels-jean-jesus-more.trycloudflare.com/thanatos/",
-    "akhenaton": "https://travels-jean-jesus-more.trycloudflare.com/akhenaton/",
-    "midas": "https://travels-jean-jesus-more.trycloudflare.com/midas/",
-    "atlas": "https://travels-jean-jesus-more.trycloudflare.com/atlas/"
-  },
-  "updatedAt": 1797526506774
+  "status": "standby",
+  "clan": "",
+  "genuis": "",
+  "anubis": "",
+  "apps": {},
+  "updatedAt": 1797526740953
 }
