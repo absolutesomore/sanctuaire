@@ -1,20 +1,8 @@
 {
-  "status": "online",
-  "clan": "https://kate-paul-clothes-mary.trycloudflare.com",
-  "genuis": "https://kate-paul-clothes-mary.trycloudflare.com/genuis",
-  "anubis": "https://kate-paul-clothes-mary.trycloudflare.com/anubis/",
-  "apps": {
-    "lucifer": "https://kate-paul-clothes-mary.trycloudflare.com/",
-    "genuis": "https://kate-paul-clothes-mary.trycloudflare.com/genuis/",
-    "anubis": "https://kate-paul-clothes-mary.trycloudflare.com/anubis/",
-    "jesus": "https://kate-paul-clothes-mary.trycloudflare.com/jesus/",
-    "nemesis": "https://kate-paul-clothes-mary.trycloudflare.com/nemesis/",
-    "horus": "https://kate-paul-clothes-mary.trycloudflare.com/horus/",
-    "hypnos": "https://kate-paul-clothes-mary.trycloudflare.com/hypnos/",
-    "thanatos": "https://kate-paul-clothes-mary.trycloudflare.com/thanatos/",
-    "akhenaton": "https://kate-paul-clothes-mary.trycloudflare.com/akhenaton/",
-    "midas": "https://kate-paul-clothes-mary.trycloudflare.com/midas/",
-    "atlas": "https://kate-paul-clothes-mary.trycloudflare.com/atlas/"
-  },
-  "updatedAt": 1797527929903
+  "status": "standby",
+  "clan": "",
+  "genuis": "",
+  "anubis": "",
+  "apps": {},
+  "updatedAt": 1797528152980
 }
