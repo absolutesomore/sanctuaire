@@ -20,15 +20,15 @@ window.ABS_BOTS = [
   { k: "hypnos", n: "HYPNOS", v: 4, c: "94,224,230", w: ["Think", "Dream", "Predict"],
     d: ["Entre veille et rêve : il pense, rêve et prédit. L’intelligence du réseau.", "Between waking and dreaming: he thinks, dreams and predicts. The network’s intelligence."],
     f: [["Questions et réponses intelligentes", "Smart questions and answers"], ["Rêves, présages et prédictions ludiques", "Playful dreams, omens and predictions"], ["Résumés de conversations", "Conversation summaries"]],
-    app: { key: "hypnos", name: "HYPNOS", tag: ["L’oracle", "The oracle"], cat: "ai" } },
+    app: { key: "hypnos", name: "HYPNOS", tag: ["Le songe", "The dream"], cat: "ai" } },
   { k: "thanatos", n: "THANATOS", v: 5, c: "62,214,138", w: ["End", "Decide", "Silence"],
     d: ["Le sablier : il met fin, tranche et fait taire. Le gardien des décisions finales.", "The hourglass: he ends, decides and silences. Keeper of final decisions."],
     f: [["Votes et décisions de groupe", "Group votes and decisions"], ["Silences et fins de débat", "Silences and debate closures"], ["Comptes à rebours", "Countdowns"]],
-    app: { key: "thanatos", name: "THANATOS", tag: ["Le sablier", "The hourglass"], cat: "net" } },
+    app: { key: "thanatos", name: "THANATOS", tag: ["L’arène", "The arena"], cat: "net" } },
   { k: "akhenaton", n: "AKHENATON", v: 6, c: "255,154,46", w: ["Create", "Illuminate", "Transcend"],
     d: ["Le soleil unique : il crée, illumine et transcende. L’atelier du réseau.", "The one sun: he creates, illuminates and transcends. The network’s workshop."],
     f: [["Création d’images, de cartes et de stickers", "Images, cards and stickers"], ["Mise en lumière des membres", "Spotlight on members"], ["Galerie partagée", "Shared gallery"]],
-    app: { key: "akhenaton", name: "AKHENATON", tag: ["L’atelier", "The workshop"], cat: "create" } },
+    app: { key: "akhenaton", name: "AKHENATON", tag: ["Le temple du soleil", "The sun temple"], cat: "create" } },
   { k: "anubis", n: "ANUBIS", v: 7, c: "255,95,162", w: ["Live", "Drive", "Rule"],
     d: ["Le monde ouvert de Kemet : vie perso, métiers, véhicules, braquages en équipe, gangs et casino — en multijoueur.", "The open world of Kemet: personal life, jobs, vehicles, team heists, gangs and casino — multiplayer."],
     f: [["Six régions vivantes, jour et nuit, météo", "Six living regions, day and night, weather"], ["Braquages en équipe et gangs", "Team heists and gangs"], ["Métiers, bourse, casino (monnaie virtuelle)", "Jobs, stock market, casino (virtual money)"]],
@@ -98,38 +98,38 @@ window.ABS_PREVIEWS = {
     [["top", ["Défi du jour", "Daily challenge"]], ["stats", [["7", ["jours de suite", "day streak"]], ["#12", ["au classement", "ranked"]], ["940", ["points", "points"]]]], ["list", [["✞", "Salon Genèse", ["24 joueurs", "24 players"], "▶"], ["✞", "Salon Exode", ["11 joueurs", "11 players"], "▶"]]]]
   ],
   nemesis: [
-    [["top", ["Le tribunal", "The tribunal"]], ["fx", "scales"], ["hero", ["Affaire n°208", "Case #208"], ["Spam répété dans le groupe", "Repeated spam in the group"]], ["btn", ["Rendre le jugement", "Pass judgement"]]],
-    [["top", ["Règles du groupe", "Group rules"]], ["list", [["§1", ["Respect", "Respect"], ["Aucune insulte", "No insults"], "✓"], ["§2", ["Liens", "Links"], ["Sur autorisation", "With permission"], "✓"], ["§3", ["Calme", "Calm"], ["Pas de flood", "No flooding"], "✓"]]], ["chips", [["Avertissements", "Warnings"], ["Sanctions", "Sanctions"], ["Appels", "Appeals"]]]],
-    [["top", ["Registre", "Ledger"]], ["stats", [["312", ["jugements", "judgements"]], ["96 %", ["résolus", "resolved"]], ["4", ["groupes", "groups"]]]], ["bar", ["Calme du réseau", "Network calm"], 91]]
+    [["top", ["Mes groupes", "My groups"]], ["fx", "scales"], ["stats", [["22", ["protections", "protections"]], ["3", ["groupes", "groups"]], ["1", ["appel", "appeal"]]]], ["list", [["🔗", ["Anti-lien", "Anti-link"], ["Activé", "On"], "✓"], ["🌊", ["Anti-flood", "Anti-flood"], ["Activé", "On"], "✓"], ["🌙", ["Mode nuit", "Night mode"], ["23 h → 7 h", "11 pm → 7 am"], "✓"]]]],
+    [["top", ["Mon casier", "My record"]], ["hero", ["Avertissement n°2", "Warning #2"], ["Spoil sans balise", "Untagged spoiler"]], ["btn", ["Faire appel", "Appeal"]]],
+    [["top", ["Appels", "Appeals"]], ["list", [["⚖️", "Kael", ["Avertissement contesté", "Disputed warning"], ["Accepté", "Accepted"]], ["⚖️", "Ayo", ["Exclusion contestée", "Disputed kick"], ["Refusé", "Denied"]]]], ["bar", ["Calme du réseau", "Network calm"], 91]]
   ],
   horus: [
-    [["top", ["Tour de guet", "Watchtower"]], ["fx", "radar"], ["stats", [["14", ["groupes", "groups"]], ["0", ["alerte", "alerts"]], ["99,9 %", ["veille", "uptime"]]]]],
-    [["top", ["Menaces bloquées", "Blocked threats"]], ["list", [["🔗", ["Lien piégé", "Trapped link"], ["Groupe Alpha · 10:42", "Alpha group · 10:42"], "⛔"], ["📣", ["Spam", "Spam"], ["Groupe Delta · 09:15", "Delta group · 09:15"], "⛔"], ["🤖", ["Faux compte", "Fake account"], ["Groupe Nova · hier", "Nova group · yesterday"], "⛔"]]]],
-    [["top", ["Rapport", "Report"]], ["bar", ["Santé des groupes", "Group health"], 94], ["bar", ["Activité", "Activity"], 67], ["btn", ["Recevoir le rapport", "Get the report"]]]
+    [["top", ["Radar", "Radar"]], ["fx", "radar"], ["stats", [["86", ["calme", "calm"]], ["2", ["alertes 24 h", "alerts 24 h"]], ["1", ["menace", "threat"]]]]],
+    [["top", ["Diagnostic", "Health check"]], ["list", [["✅", ["Bot admin", "Bot is admin"], ["Les protections agissent", "Protections can act"], "✓"], ["⚠️", ["2 protections", "2 protections"], ["Ajoute liens, spam, flood", "Add links, spam, flood"], "!"], ["✅", ["3 admins", "3 admins"], ["Équipe suffisante", "Enough staff"], "✓"]]]],
+    [["top", ["Recensement", "Census"]], ["hero", ["412 personnes uniques", "412 unique people"], ["dans 6 groupes", "across 6 groups"]], ["bar", ["Santé des groupes", "Group health"], 88], ["btn", ["Recenser maintenant", "Run census"]]]
   ],
   hypnos: [
-    [["top", ["L’oracle", "The oracle"]], ["fx", "orb"], ["hero", ["Pose ta question", "Ask your question"], ["Hypnos rêve la réponse…", "Hypnos dreams the answer…"]]],
-    [["top", ["Présage du jour", "Omen of the day"]], ["feed", [[["🌙 Ce soir", "🌙 Tonight"], ["Une rencontre inattendue t’attend dans un groupe calme.", "An unexpected meeting awaits you in a quiet group."]], [["✨ Chance", "✨ Luck"], ["Élevée sur les défis de JÉSUS.", "High on JÉSUS challenges."]]]], ["bar", ["Lucidité", "Lucidity"], 77]],
-    [["top", ["Résumé", "Summary"]], ["list", [["💬", ["Groupe Alpha", "Alpha group"], ["412 messages → 5 lignes", "412 messages → 5 lines"], "↗"], ["💬", ["Groupe Nova", "Nova group"], ["98 messages → 2 lignes", "98 messages → 2 lines"], "↗"]]], ["chips", [["Rêves", "Dreams"], ["Prédictions", "Predictions"], ["Questions", "Questions"]]]]
+    [["top", ["La Bourse des songes", "The dream exchange"]], ["fx", "chart"], ["hero", "10 742 Hypno$", ["+7,4 % depuis le départ", "+7.4% since start"]], ["chips", ["BTC", "ETH", "NVDA", "EUR/USD"]]],
+    [["top", ["Carnet des songes", "Dream journal"]], ["feed", [[["🌙 « Une maison sans portes »", "🌙 “A house without doors”"], ["Hypnos : tu cherches une issue que tu n’as pas encore nommée.", "Hypnos: you seek an exit you haven’t named yet."]], [["🌊 « L’eau montait »", "🌊 “The water was rising”"], ["Hypnos : une émotion longtemps contenue demande à passer.", "Hypnos: a long-held emotion wants through."]]]]],
+    [["top", ["L’oracle", "The oracle"]], ["fx", "orb"], ["chips", [["Présence", "Presence"], ["Miroir", "Mirror"], ["Trajectoire", "Trajectory"], ["Conseil", "Advice"]]], ["btn", ["Parler à Hypnos", "Talk to Hypnos"]]]
   ],
   thanatos: [
-    [["top", ["Le sablier", "The hourglass"]], ["fx", "hourglass"], ["hero", "02:59", ["Fin du débat dans…", "Debate ends in…"]], ["chips", [["Débat : règles du groupe", "Debate: group rules"], ["12 votants", "12 voters"]]]],
-    [["top", ["Vote final", "Final vote"]], ["bar", ["Pour", "For"], 64], ["bar", ["Contre", "Against"], 36], ["btn", ["Trancher", "Decide"]]],
-    [["top", ["Silences", "Silences"]], ["list", [["🔇", "Kael", ["10 min · flood", "10 min · flooding"], "⌛"], ["🔇", "Ayo", ["30 min · hors-sujet", "30 min · off-topic"], "⌛"]]], ["stats", [["58", ["décisions", "decisions"]], ["3", ["en cours", "running"]]]]]
+    [["top", ["En direct", "Live"]], ["fx", "hourglass"], ["hero", "2 – 1", ["Aigles d’Onyx – Marée Haute · 67’", "Onyx Eagles – High Tide · 67’"]], ["chips", [["1 · 2,10", "1 · 2.10"], ["N · 3,40", "D · 3.40"], ["2 · 3,22", "2 · 3.22"]]]],
+    [["top", ["Mon ticket", "My ticket"]], ["list", [["⚽", ["Soleil Noir", "Black Sun"], ["n°114 · 19:00", "#114 · 7 pm"], "2,79"], ["⚽", ["Match nul", "Draw"], ["n°111 · 21:00", "#111 · 9 pm"], "3,59"]]], ["stats", [["100", ["mise", "stake"]], ["10,02", ["cote", "odds"]], ["1 002", ["gain possible", "possible win"]]]], ["btn", ["Sceller le pari", "Seal the bet"]]],
+    [["top", ["Mes paris", "My bets"]], ["list", [["✓", "T12", ["Gagné · 4-1", "Won · 4-1"], "+358"], ["✗", "T11", ["Perdu · 0-2", "Lost · 0-2"], "−150"]]], ["bar", ["Misé aujourd’hui", "Staked today"], 35], ["chips", [["Points virtuels", "Virtual points"]]]]
   ],
   akhenaton: [
-    [["top", ["L’atelier", "The workshop"]], ["fx", "canvas"], ["chips", ["Stickers", ["Cartes", "Cards"], ["Affiches", "Posters"]]]],
-    [["top", ["Galerie", "Gallery"]], ["stats", [["1 204", ["créations", "creations"]], ["86", ["cette semaine", "this week"]]]], ["list", [["🖼️", ["Carte de Nyx", "Nyx’s card"], ["il y a 2 min", "2 min ago"], "♥ 24"], ["🌞", ["Soleil de Kemet", "Sun of Kemet"], ["il y a 1 h", "1 h ago"], "♥ 61"]]]],
-    [["top", ["Mise en lumière", "Spotlight"]], ["hero", ["Membre du jour", "Member of the day"], "Ayo · ✦"], ["btn", ["Créer une carte", "Create a card"]]]
+    [["top", ["Booster du jour", "Daily booster"]], ["fx", "chest"], ["chips", [["5 cartes", "5 cards"], ["NOUVELLE ×2", "NEW ×2"], ["+50 Soleils", "+50 Suns"]]], ["btn", ["Ouvrir", "Open"]]],
+    [["top", ["Collection", "Collection"]], ["stats", [["31 / 48", ["cartes", "cards"]], ["20", ["deck", "deck"]], ["805", ["Soleils", "Suns"]]]], ["bar", ["Collection", "Collection"], 64], ["chips", [["Commune", "Common"], "Rare", ["Ultra Rare", "Ultra Rare"], ["Légendaire", "Legendary"]]]],
+    [["top", ["L’atelier", "The workshop"]], ["fx", "canvas"], ["list", [["💡", ["Idée d’edit", "Edit idea"], ["Accroche, structure, twist", "Hook, structure, twist"], "→"], ["⚖️", ["Noter un edit", "Rate an edit"], ["Rang A · 81 / 100", "Rank A · 81 / 100"], "→"]]]]
   ],
   midas: [
-    [["top", ["Mon trésor", "My treasury"]], ["hero", "Ↄ 248 900", ["Fortune virtuelle", "Virtual fortune"]], ["fx", "chart"], ["chips", ["+4,2 %", ["7 jours", "7 days"]]]],
-    [["top", ["Marchés", "Markets"]], ["list", [["🪙", "OR.KMT", "Kemet Gold", "+3,1 %"], ["🏛️", "NIL", ["Banque du Nil", "Nile Bank"], "−0,8 %"], ["⚡", "GNS", "Genuis Corp", "+6,4 %"]]], ["bar", ["Confiance du marché", "Market confidence"], 71]],
-    [["top", ["Paris", "Bets"]], ["hero", ["Finale du tournoi", "Tournament final"], "Nyx vs Kael"], ["bar", "Nyx", 58], ["bar", "Kael", 42], ["chips", [["Monnaie virtuelle uniquement", "Virtual money only"]]]]
+    [["top", ["Mon coffre", "My vault"]], ["hero", "2 450 ABS Gold", ["Monnaie virtuelle du réseau", "Network virtual currency"]], ["bar", ["Envoyé aujourd’hui", "Sent today"], 30], ["btn", ["Envoyer de l’or", "Send gold"]]],
+    [["top", ["Envoyer", "Send"]], ["list", [["K", "Kael", ["Groupe Hall", "Hall group"], "→"], ["L", "Lina", ["Groupe Hall", "Hall group"], "→"]]], ["hero", "100 ABS Gold", ["« bravo pour le tournoi »", "“well done in the tournament”"]]],
+    [["top", ["Relevé", "Statement"]], ["list", [["↓", ["Mission Atlas", "Atlas mission"], ["à l’instant", "just now"], "+100"], ["↑", ["Envoi · Lina", "Sent · Lina"], ["il y a 2 h", "2 h ago"], "−200"], ["↓", ["Envoi · Kael", "From · Kael"], ["hier", "yesterday"], "+150"]]]]
   ],
   atlas: [
-    [["top", ["Le globe", "The globe"]], ["fx", "globe"], ["chips", [["196 pays", "196 countries"], ["Capitales", "Capitals"], ["Drapeaux", "Flags"]]]],
-    [["top", ["Défi", "Challenge"]], ["quiz", ["Quelle est la capitale du Canada ?", "What is the capital of Canada?"], ["Toronto", "Ottawa", "Montréal", "Vancouver"], 1]],
-    [["top", ["Explorateurs", "Explorers"]], ["list", [["🌍", "Nyx", ["142 pays", "142 countries"], "🥇"], ["🌎", "Kael", ["118 pays", "118 countries"], "🥈"], ["🌏", ["Toi", "You"], ["64 pays", "64 countries"], "⭐"]]], ["bar", ["Monde découvert", "World discovered"], 33]]
+    [["top", ["Missions du jour", "Daily missions"]], ["fx", "globe"], ["list", [["☀️", ["Le soleil se lève", "The sun rises"], ["Booster du jour", "Daily booster"], "+80"], ["🌙", ["Le marché des songes", "Dream market"], ["2 ordres", "2 orders"], "+100"], ["🪙", ["La main ouverte", "Open hand"], ["Envoyer 50", "Send 50"], "+120"]]]],
+    [["top", ["Défi du globe", "Globe challenge"]], ["quiz", ["Antananarivo est la capitale de quel pays ?", "Antananarivo is the capital of which country?"], ["Gabon", "Madagascar", "Côte d’Ivoire", "Égypte"], 1]],
+    [["top", ["Les 12", "The 12"]], ["chips", ["NEMESIS", "HORUS", "HYPNOS", "THANATOS", "MIDAS", "ATLAS"]], ["bar", ["Missions du jour", "Daily missions"], 67], ["btn", ["Encaisser +340", "Collect +340"]]]
   ]
 };

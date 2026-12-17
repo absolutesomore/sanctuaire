@@ -491,7 +491,9 @@ function veilHTML(b) {
     <div class="veil rv"><div class="ep-med" style="--c:${b.c}">${med(b, 230, 'loading="eager"')}</div><div class="v" style="font:700 10.5px/1 var(--sans);letter-spacing:.3em;color:var(--dim)">SO MORE · XIII</div><h1>XIII</h1>
     <div class="tri" style="--c:${b.c}">VEIL<span>◆</span>SILENCE<span>◆</span>UNSEEN</div>
     <p>${t("La treizième entité ne se montre pas. Elle n’a ni page, ni offre, ni nom ici.", "The thirteenth entity does not show itself. It has no page, no offer and no name here.")}</p>
-    <p style="opacity:.6">${t("Si elle t’attend, tu le sais déjà.", "If it is waiting for you, you already know.")}</p></div></div></section>`;
+    <p style="opacity:.6">${t("Si elle t’attend, tu le sais déjà.", "If it is waiting for you, you already know.")}</p>
+    <a class="btn gh" href="#sceau" style="--bc:${b.c};margin-top:10px">${I("lock")}${t("Entrer", "Enter")}</a>
+    <p style="opacity:.45;font-size:12px">${t("Un code personnel est demandé.", "A personal code is required.")}</p></div></div></section>`;
 }
 
 /* ═════════ LE SCEAU (page cachée : aucun lien n'y mène) ═════════ */
