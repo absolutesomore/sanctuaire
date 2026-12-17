@@ -1,6 +1,13 @@
 {
   "status": "online",
-  "clan": "https://cube-border-nato-knowledge.trycloudflare.com",
-  "genuis": "https://cube-border-nato-knowledge.trycloudflare.com/genuis",
-  "updatedAt": 1797499150851
+  "clan": "https://blonde-partnerships-reserves-assess.trycloudflare.com",
+  "genuis": "https://blonde-partnerships-reserves-assess.trycloudflare.com/genuis",
+  "anubis": "https://blonde-partnerships-reserves-assess.trycloudflare.com/anubis/",
+  "apps": {
+    "lucifer": "https://blonde-partnerships-reserves-assess.trycloudflare.com/",
+    "genuis": "https://blonde-partnerships-reserves-assess.trycloudflare.com/genuis/",
+    "anubis": "https://blonde-partnerships-reserves-assess.trycloudflare.com/anubis/",
+    "jesus": "https://blonde-partnerships-reserves-assess.trycloudflare.com/jesus/"
+  },
+  "updatedAt": 1797504245933
 }
