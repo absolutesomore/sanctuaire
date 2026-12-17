@@ -1,13 +1,8 @@
 {
-  "status": "online",
-  "clan": "https://blonde-partnerships-reserves-assess.trycloudflare.com",
-  "genuis": "https://blonde-partnerships-reserves-assess.trycloudflare.com/genuis",
-  "anubis": "https://blonde-partnerships-reserves-assess.trycloudflare.com/anubis/",
-  "apps": {
-    "lucifer": "https://blonde-partnerships-reserves-assess.trycloudflare.com/",
-    "genuis": "https://blonde-partnerships-reserves-assess.trycloudflare.com/genuis/",
-    "anubis": "https://blonde-partnerships-reserves-assess.trycloudflare.com/anubis/",
-    "jesus": "https://blonde-partnerships-reserves-assess.trycloudflare.com/jesus/"
-  },
-  "updatedAt": 1797504245933
+  "status": "standby",
+  "clan": "",
+  "genuis": "",
+  "anubis": "",
+  "apps": {},
+  "updatedAt": 1797508019575
 }
