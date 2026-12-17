@@ -1,8 +1,13 @@
 {
-  "status": "standby",
-  "clan": "",
-  "genuis": "",
-  "anubis": "",
-  "apps": {},
-  "updatedAt": 1797518765937
+  "status": "online",
+  "clan": "https://sofa-energy-creatures-combines.trycloudflare.com",
+  "genuis": "https://sofa-energy-creatures-combines.trycloudflare.com/genuis",
+  "anubis": "https://sofa-energy-creatures-combines.trycloudflare.com/anubis/",
+  "apps": {
+    "lucifer": "https://sofa-energy-creatures-combines.trycloudflare.com/",
+    "genuis": "https://sofa-energy-creatures-combines.trycloudflare.com/genuis/",
+    "anubis": "https://sofa-energy-creatures-combines.trycloudflare.com/anubis/",
+    "jesus": "https://sofa-energy-creatures-combines.trycloudflare.com/jesus/"
+  },
+  "updatedAt": 1797518774080
 }
