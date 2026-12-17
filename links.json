@@ -1,20 +1,8 @@
 {
-  "status": "online",
-  "clan": "https://been-tire-neighborhood-dish.trycloudflare.com",
-  "genuis": "https://been-tire-neighborhood-dish.trycloudflare.com/genuis",
-  "anubis": "https://been-tire-neighborhood-dish.trycloudflare.com/anubis/",
-  "apps": {
-    "lucifer": "https://been-tire-neighborhood-dish.trycloudflare.com/",
-    "genuis": "https://been-tire-neighborhood-dish.trycloudflare.com/genuis/",
-    "anubis": "https://been-tire-neighborhood-dish.trycloudflare.com/anubis/",
-    "jesus": "https://been-tire-neighborhood-dish.trycloudflare.com/jesus/",
-    "nemesis": "https://been-tire-neighborhood-dish.trycloudflare.com/nemesis/",
-    "horus": "https://been-tire-neighborhood-dish.trycloudflare.com/horus/",
-    "hypnos": "https://been-tire-neighborhood-dish.trycloudflare.com/hypnos/",
-    "thanatos": "https://been-tire-neighborhood-dish.trycloudflare.com/thanatos/",
-    "akhenaton": "https://been-tire-neighborhood-dish.trycloudflare.com/akhenaton/",
-    "midas": "https://been-tire-neighborhood-dish.trycloudflare.com/midas/",
-    "atlas": "https://been-tire-neighborhood-dish.trycloudflare.com/atlas/"
-  },
-  "updatedAt": 1797525243291
+  "status": "standby",
+  "clan": "",
+  "genuis": "",
+  "anubis": "",
+  "apps": {},
+  "updatedAt": 1797525478175
 }
