@@ -1,8 +1,20 @@
 {
-  "status": "standby",
-  "clan": "",
-  "genuis": "",
-  "anubis": "",
-  "apps": {},
-  "updatedAt": 1797526740953
+  "status": "online",
+  "clan": "https://mount-routines-indoor-prospective.trycloudflare.com",
+  "genuis": "https://mount-routines-indoor-prospective.trycloudflare.com/genuis",
+  "anubis": "https://mount-routines-indoor-prospective.trycloudflare.com/anubis/",
+  "apps": {
+    "lucifer": "https://mount-routines-indoor-prospective.trycloudflare.com/",
+    "genuis": "https://mount-routines-indoor-prospective.trycloudflare.com/genuis/",
+    "anubis": "https://mount-routines-indoor-prospective.trycloudflare.com/anubis/",
+    "jesus": "https://mount-routines-indoor-prospective.trycloudflare.com/jesus/",
+    "nemesis": "https://mount-routines-indoor-prospective.trycloudflare.com/nemesis/",
+    "horus": "https://mount-routines-indoor-prospective.trycloudflare.com/horus/",
+    "hypnos": "https://mount-routines-indoor-prospective.trycloudflare.com/hypnos/",
+    "thanatos": "https://mount-routines-indoor-prospective.trycloudflare.com/thanatos/",
+    "akhenaton": "https://mount-routines-indoor-prospective.trycloudflare.com/akhenaton/",
+    "midas": "https://mount-routines-indoor-prospective.trycloudflare.com/midas/",
+    "atlas": "https://mount-routines-indoor-prospective.trycloudflare.com/atlas/"
+  },
+  "updatedAt": 1797526748484
 }
