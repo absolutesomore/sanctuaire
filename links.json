@@ -1,8 +1,20 @@
 {
-  "status": "standby",
-  "clan": "",
-  "genuis": "",
-  "anubis": "",
-  "apps": {},
-  "updatedAt": 1797539670803
+  "status": "online",
+  "clan": "https://bye-relates-excellence-billion.trycloudflare.com",
+  "genuis": "https://bye-relates-excellence-billion.trycloudflare.com/genuis",
+  "anubis": "https://bye-relates-excellence-billion.trycloudflare.com/anubis/",
+  "apps": {
+    "lucifer": "https://bye-relates-excellence-billion.trycloudflare.com/",
+    "genuis": "https://bye-relates-excellence-billion.trycloudflare.com/genuis/",
+    "anubis": "https://bye-relates-excellence-billion.trycloudflare.com/anubis/",
+    "jesus": "https://bye-relates-excellence-billion.trycloudflare.com/jesus/",
+    "nemesis": "https://bye-relates-excellence-billion.trycloudflare.com/nemesis/",
+    "horus": "https://bye-relates-excellence-billion.trycloudflare.com/horus/",
+    "hypnos": "https://bye-relates-excellence-billion.trycloudflare.com/hypnos/",
+    "thanatos": "https://bye-relates-excellence-billion.trycloudflare.com/thanatos/",
+    "akhenaton": "https://bye-relates-excellence-billion.trycloudflare.com/akhenaton/",
+    "midas": "https://bye-relates-excellence-billion.trycloudflare.com/midas/",
+    "atlas": "https://bye-relates-excellence-billion.trycloudflare.com/atlas/"
+  },
+  "updatedAt": 1797539678241
 }
