@@ -1,8 +1,20 @@
 {
-  "status": "standby",
-  "clan": "",
-  "genuis": "",
-  "anubis": "",
-  "apps": {},
-  "updatedAt": 1797528392956
+  "status": "online",
+  "clan": "https://purchasing-workplace-alliance-institutes.trycloudflare.com",
+  "genuis": "https://purchasing-workplace-alliance-institutes.trycloudflare.com/genuis",
+  "anubis": "https://purchasing-workplace-alliance-institutes.trycloudflare.com/anubis/",
+  "apps": {
+    "lucifer": "https://purchasing-workplace-alliance-institutes.trycloudflare.com/",
+    "genuis": "https://purchasing-workplace-alliance-institutes.trycloudflare.com/genuis/",
+    "anubis": "https://purchasing-workplace-alliance-institutes.trycloudflare.com/anubis/",
+    "jesus": "https://purchasing-workplace-alliance-institutes.trycloudflare.com/jesus/",
+    "nemesis": "https://purchasing-workplace-alliance-institutes.trycloudflare.com/nemesis/",
+    "horus": "https://purchasing-workplace-alliance-institutes.trycloudflare.com/horus/",
+    "hypnos": "https://purchasing-workplace-alliance-institutes.trycloudflare.com/hypnos/",
+    "thanatos": "https://purchasing-workplace-alliance-institutes.trycloudflare.com/thanatos/",
+    "akhenaton": "https://purchasing-workplace-alliance-institutes.trycloudflare.com/akhenaton/",
+    "midas": "https://purchasing-workplace-alliance-institutes.trycloudflare.com/midas/",
+    "atlas": "https://purchasing-workplace-alliance-institutes.trycloudflare.com/atlas/"
+  },
+  "updatedAt": 1797528445852
 }
