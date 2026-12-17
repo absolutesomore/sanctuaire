@@ -1,8 +1,20 @@
 {
-  "status": "standby",
-  "clan": "",
-  "genuis": "",
-  "anubis": "",
-  "apps": {},
-  "updatedAt": 1797527672823
+  "status": "online",
+  "clan": "https://answered-yeast-gradually-original.trycloudflare.com",
+  "genuis": "https://answered-yeast-gradually-original.trycloudflare.com/genuis",
+  "anubis": "https://answered-yeast-gradually-original.trycloudflare.com/anubis/",
+  "apps": {
+    "lucifer": "https://answered-yeast-gradually-original.trycloudflare.com/",
+    "genuis": "https://answered-yeast-gradually-original.trycloudflare.com/genuis/",
+    "anubis": "https://answered-yeast-gradually-original.trycloudflare.com/anubis/",
+    "jesus": "https://answered-yeast-gradually-original.trycloudflare.com/jesus/",
+    "nemesis": "https://answered-yeast-gradually-original.trycloudflare.com/nemesis/",
+    "horus": "https://answered-yeast-gradually-original.trycloudflare.com/horus/",
+    "hypnos": "https://answered-yeast-gradually-original.trycloudflare.com/hypnos/",
+    "thanatos": "https://answered-yeast-gradually-original.trycloudflare.com/thanatos/",
+    "akhenaton": "https://answered-yeast-gradually-original.trycloudflare.com/akhenaton/",
+    "midas": "https://answered-yeast-gradually-original.trycloudflare.com/midas/",
+    "atlas": "https://answered-yeast-gradually-original.trycloudflare.com/atlas/"
+  },
+  "updatedAt": 1797527682876
 }
