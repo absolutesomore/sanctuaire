@@ -1,13 +1,8 @@
 {
-  "status": "online",
-  "clan": "https://leads-administration-summary-desktops.trycloudflare.com",
-  "genuis": "https://leads-administration-summary-desktops.trycloudflare.com/genuis",
-  "anubis": "https://leads-administration-summary-desktops.trycloudflare.com/anubis/",
-  "apps": {
-    "lucifer": "https://leads-administration-summary-desktops.trycloudflare.com/",
-    "genuis": "https://leads-administration-summary-desktops.trycloudflare.com/genuis/",
-    "anubis": "https://leads-administration-summary-desktops.trycloudflare.com/anubis/",
-    "jesus": "https://leads-administration-summary-desktops.trycloudflare.com/jesus/"
-  },
-  "updatedAt": 1797515368308
+  "status": "standby",
+  "clan": "",
+  "genuis": "",
+  "anubis": "",
+  "apps": {},
+  "updatedAt": 1797518074818
 }
