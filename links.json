@@ -1,20 +1,8 @@
 {
-  "status": "online",
-  "clan": "https://mass-venice-hose-catering.trycloudflare.com",
-  "genuis": "https://mass-venice-hose-catering.trycloudflare.com/genuis",
-  "anubis": "https://mass-venice-hose-catering.trycloudflare.com/anubis/",
-  "apps": {
-    "lucifer": "https://mass-venice-hose-catering.trycloudflare.com/",
-    "genuis": "https://mass-venice-hose-catering.trycloudflare.com/genuis/",
-    "anubis": "https://mass-venice-hose-catering.trycloudflare.com/anubis/",
-    "jesus": "https://mass-venice-hose-catering.trycloudflare.com/jesus/",
-    "nemesis": "https://mass-venice-hose-catering.trycloudflare.com/nemesis/",
-    "horus": "https://mass-venice-hose-catering.trycloudflare.com/horus/",
-    "hypnos": "https://mass-venice-hose-catering.trycloudflare.com/hypnos/",
-    "thanatos": "https://mass-venice-hose-catering.trycloudflare.com/thanatos/",
-    "akhenaton": "https://mass-venice-hose-catering.trycloudflare.com/akhenaton/",
-    "midas": "https://mass-venice-hose-catering.trycloudflare.com/midas/",
-    "atlas": "https://mass-venice-hose-catering.trycloudflare.com/atlas/"
-  },
-  "updatedAt": 1797526990924
+  "status": "standby",
+  "clan": "",
+  "genuis": "",
+  "anubis": "",
+  "apps": {},
+  "updatedAt": 1797527167595
 }
