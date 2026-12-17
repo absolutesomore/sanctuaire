@@ -1,8 +1,20 @@
 {
-  "status": "standby",
-  "clan": "",
-  "genuis": "",
-  "anubis": "",
-  "apps": {},
-  "updatedAt": 1797525718210
+  "status": "online",
+  "clan": "https://plane-pressure-sapphire-founded.trycloudflare.com",
+  "genuis": "https://plane-pressure-sapphire-founded.trycloudflare.com/genuis",
+  "anubis": "https://plane-pressure-sapphire-founded.trycloudflare.com/anubis/",
+  "apps": {
+    "lucifer": "https://plane-pressure-sapphire-founded.trycloudflare.com/",
+    "genuis": "https://plane-pressure-sapphire-founded.trycloudflare.com/genuis/",
+    "anubis": "https://plane-pressure-sapphire-founded.trycloudflare.com/anubis/",
+    "jesus": "https://plane-pressure-sapphire-founded.trycloudflare.com/jesus/",
+    "nemesis": "https://plane-pressure-sapphire-founded.trycloudflare.com/nemesis/",
+    "horus": "https://plane-pressure-sapphire-founded.trycloudflare.com/horus/",
+    "hypnos": "https://plane-pressure-sapphire-founded.trycloudflare.com/hypnos/",
+    "thanatos": "https://plane-pressure-sapphire-founded.trycloudflare.com/thanatos/",
+    "akhenaton": "https://plane-pressure-sapphire-founded.trycloudflare.com/akhenaton/",
+    "midas": "https://plane-pressure-sapphire-founded.trycloudflare.com/midas/",
+    "atlas": "https://plane-pressure-sapphire-founded.trycloudflare.com/atlas/"
+  },
+  "updatedAt": 1797525729539
 }
