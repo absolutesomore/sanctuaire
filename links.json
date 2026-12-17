@@ -1,20 +1,8 @@
 {
-  "status": "online",
-  "clan": "https://sealed-hon-guarantees-recommendations.trycloudflare.com",
-  "genuis": "https://sealed-hon-guarantees-recommendations.trycloudflare.com/genuis",
-  "anubis": "https://sealed-hon-guarantees-recommendations.trycloudflare.com/anubis/",
-  "apps": {
-    "lucifer": "https://sealed-hon-guarantees-recommendations.trycloudflare.com/",
-    "genuis": "https://sealed-hon-guarantees-recommendations.trycloudflare.com/genuis/",
-    "anubis": "https://sealed-hon-guarantees-recommendations.trycloudflare.com/anubis/",
-    "jesus": "https://sealed-hon-guarantees-recommendations.trycloudflare.com/jesus/",
-    "nemesis": "https://sealed-hon-guarantees-recommendations.trycloudflare.com/nemesis/",
-    "horus": "https://sealed-hon-guarantees-recommendations.trycloudflare.com/horus/",
-    "hypnos": "https://sealed-hon-guarantees-recommendations.trycloudflare.com/hypnos/",
-    "thanatos": "https://sealed-hon-guarantees-recommendations.trycloudflare.com/thanatos/",
-    "akhenaton": "https://sealed-hon-guarantees-recommendations.trycloudflare.com/akhenaton/",
-    "midas": "https://sealed-hon-guarantees-recommendations.trycloudflare.com/midas/",
-    "atlas": "https://sealed-hon-guarantees-recommendations.trycloudflare.com/atlas/"
-  },
-  "updatedAt": 1797527197862
+  "status": "standby",
+  "clan": "",
+  "genuis": "",
+  "anubis": "",
+  "apps": {},
+  "updatedAt": 1797527432794
 }
