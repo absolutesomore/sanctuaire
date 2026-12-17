@@ -1,8 +1,20 @@
 {
-  "status": "standby",
-  "clan": "",
-  "genuis": "",
-  "anubis": "",
-  "apps": {},
-  "updatedAt": 1797525478175
+  "status": "online",
+  "clan": "https://mayor-sessions-louis-just.trycloudflare.com",
+  "genuis": "https://mayor-sessions-louis-just.trycloudflare.com/genuis",
+  "anubis": "https://mayor-sessions-louis-just.trycloudflare.com/anubis/",
+  "apps": {
+    "lucifer": "https://mayor-sessions-louis-just.trycloudflare.com/",
+    "genuis": "https://mayor-sessions-louis-just.trycloudflare.com/genuis/",
+    "anubis": "https://mayor-sessions-louis-just.trycloudflare.com/anubis/",
+    "jesus": "https://mayor-sessions-louis-just.trycloudflare.com/jesus/",
+    "nemesis": "https://mayor-sessions-louis-just.trycloudflare.com/nemesis/",
+    "horus": "https://mayor-sessions-louis-just.trycloudflare.com/horus/",
+    "hypnos": "https://mayor-sessions-louis-just.trycloudflare.com/hypnos/",
+    "thanatos": "https://mayor-sessions-louis-just.trycloudflare.com/thanatos/",
+    "akhenaton": "https://mayor-sessions-louis-just.trycloudflare.com/akhenaton/",
+    "midas": "https://mayor-sessions-louis-just.trycloudflare.com/midas/",
+    "atlas": "https://mayor-sessions-louis-just.trycloudflare.com/atlas/"
+  },
+  "updatedAt": 1797525486141
 }
