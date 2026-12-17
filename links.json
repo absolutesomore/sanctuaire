@@ -1,20 +1,8 @@
 {
-  "status": "online",
-  "clan": "https://batman-computer-pottery-oak.trycloudflare.com",
-  "genuis": "https://batman-computer-pottery-oak.trycloudflare.com/genuis",
-  "anubis": "https://batman-computer-pottery-oak.trycloudflare.com/anubis/",
-  "apps": {
-    "lucifer": "https://batman-computer-pottery-oak.trycloudflare.com/",
-    "genuis": "https://batman-computer-pottery-oak.trycloudflare.com/genuis/",
-    "anubis": "https://batman-computer-pottery-oak.trycloudflare.com/anubis/",
-    "jesus": "https://batman-computer-pottery-oak.trycloudflare.com/jesus/",
-    "nemesis": "https://batman-computer-pottery-oak.trycloudflare.com/nemesis/",
-    "horus": "https://batman-computer-pottery-oak.trycloudflare.com/horus/",
-    "hypnos": "https://batman-computer-pottery-oak.trycloudflare.com/hypnos/",
-    "thanatos": "https://batman-computer-pottery-oak.trycloudflare.com/thanatos/",
-    "akhenaton": "https://batman-computer-pottery-oak.trycloudflare.com/akhenaton/",
-    "midas": "https://batman-computer-pottery-oak.trycloudflare.com/midas/",
-    "atlas": "https://batman-computer-pottery-oak.trycloudflare.com/atlas/"
-  },
-  "updatedAt": 1797527440359
+  "status": "standby",
+  "clan": "",
+  "genuis": "",
+  "anubis": "",
+  "apps": {},
+  "updatedAt": 1797527672823
 }
