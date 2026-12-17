@@ -1,20 +1,8 @@
 {
-  "status": "online",
-  "clan": "https://sen-sunny-modify-suitable.trycloudflare.com",
-  "genuis": "https://sen-sunny-modify-suitable.trycloudflare.com/genuis",
-  "anubis": "https://sen-sunny-modify-suitable.trycloudflare.com/anubis/",
-  "apps": {
-    "lucifer": "https://sen-sunny-modify-suitable.trycloudflare.com/",
-    "genuis": "https://sen-sunny-modify-suitable.trycloudflare.com/genuis/",
-    "anubis": "https://sen-sunny-modify-suitable.trycloudflare.com/anubis/",
-    "jesus": "https://sen-sunny-modify-suitable.trycloudflare.com/jesus/",
-    "nemesis": "https://sen-sunny-modify-suitable.trycloudflare.com/nemesis/",
-    "horus": "https://sen-sunny-modify-suitable.trycloudflare.com/horus/",
-    "hypnos": "https://sen-sunny-modify-suitable.trycloudflare.com/hypnos/",
-    "thanatos": "https://sen-sunny-modify-suitable.trycloudflare.com/thanatos/",
-    "akhenaton": "https://sen-sunny-modify-suitable.trycloudflare.com/akhenaton/",
-    "midas": "https://sen-sunny-modify-suitable.trycloudflare.com/midas/",
-    "atlas": "https://sen-sunny-modify-suitable.trycloudflare.com/atlas/"
-  },
-  "updatedAt": 1797528181779
+  "status": "standby",
+  "clan": "",
+  "genuis": "",
+  "anubis": "",
+  "apps": {},
+  "updatedAt": 1797528392956
 }
