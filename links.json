@@ -1,13 +1,8 @@
 {
-  "status": "online",
-  "clan": "https://mounts-projects-chan-hero.trycloudflare.com",
-  "genuis": "https://mounts-projects-chan-hero.trycloudflare.com/genuis",
-  "anubis": "https://mounts-projects-chan-hero.trycloudflare.com/anubis/",
-  "apps": {
-    "lucifer": "https://mounts-projects-chan-hero.trycloudflare.com/",
-    "genuis": "https://mounts-projects-chan-hero.trycloudflare.com/genuis/",
-    "anubis": "https://mounts-projects-chan-hero.trycloudflare.com/anubis/",
-    "jesus": "https://mounts-projects-chan-hero.trycloudflare.com/jesus/"
-  },
-  "updatedAt": 1797518081592
+  "status": "standby",
+  "clan": "",
+  "genuis": "",
+  "anubis": "",
+  "apps": {},
+  "updatedAt": 1797518765937
 }
