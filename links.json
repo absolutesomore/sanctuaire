@@ -1,8 +1,20 @@
 {
-  "status": "standby",
-  "clan": "",
-  "genuis": "",
-  "anubis": "",
-  "apps": {},
-  "updatedAt": 1797593030263
+  "status": "online",
+  "clan": "https://disclose-hunting-amount-pure.trycloudflare.com",
+  "genuis": "https://disclose-hunting-amount-pure.trycloudflare.com/genuis",
+  "anubis": "https://disclose-hunting-amount-pure.trycloudflare.com/anubis/",
+  "apps": {
+    "lucifer": "https://disclose-hunting-amount-pure.trycloudflare.com/",
+    "genuis": "https://disclose-hunting-amount-pure.trycloudflare.com/genuis/",
+    "anubis": "https://disclose-hunting-amount-pure.trycloudflare.com/anubis/",
+    "jesus": "https://disclose-hunting-amount-pure.trycloudflare.com/jesus/",
+    "nemesis": "https://disclose-hunting-amount-pure.trycloudflare.com/nemesis/",
+    "horus": "https://disclose-hunting-amount-pure.trycloudflare.com/horus/",
+    "hypnos": "https://disclose-hunting-amount-pure.trycloudflare.com/hypnos/",
+    "thanatos": "https://disclose-hunting-amount-pure.trycloudflare.com/thanatos/",
+    "akhenaton": "https://disclose-hunting-amount-pure.trycloudflare.com/akhenaton/",
+    "midas": "https://disclose-hunting-amount-pure.trycloudflare.com/midas/",
+    "atlas": "https://disclose-hunting-amount-pure.trycloudflare.com/atlas/"
+  },
+  "updatedAt": 1797593039040
 }
