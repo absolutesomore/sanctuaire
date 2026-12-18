@@ -709,3 +709,24 @@ body.lock { overflow: hidden }
 .phone .screen > .mk-sp { flex: 1 1 auto }
 html[dir="rtl"] p, html[dir="rtl"] li, html[dir="rtl"] summary, html[dir="rtl"] .ac-t small, html[dir="rtl"] .mk-list span, html[dir="rtl"] td { unicode-bidi: plaintext }
 @media (max-width: 360px) { .dock a, .dock button { font-size: 8.5px; letter-spacing: 0 } }
+
+/* ── Le Saint des Saints ── */
+.saint { border-color: rgba(232, 196, 104, .3) !important } .saint .emb { color: var(--gold) } .saint h1 { color: #f6e7bf; letter-spacing: .14em }
+.saint input { letter-spacing: .12em; font-size: 18px }
+.saint .btn { --bc: 232, 196, 104 }
+.saint-list { max-width: 980px; margin: clamp(10px, 5vh, 60px) auto 0; display: grid; gap: 14px }
+.saint-head { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 16px; padding: 20px; border-radius: 26px; border: 1px solid rgba(232, 196, 104, .28); background: radial-gradient(80% 120% at 0% 0%, rgba(232, 196, 104, .14), transparent 60%), rgba(255, 255, 255, .02) }
+.saint-head .emb { width: 64px; color: var(--gold) } .saint-head h1 { margin: 0; font-size: clamp(1.2rem, 4vw, 1.8rem) } .saint-head p { margin: 4px 0 0; color: var(--muted); font-size: 14px }
+.saint-head small { grid-column: 1 / -1; color: var(--muted); font-size: 12px } .saint-act { display: flex; gap: 8px; flex-wrap: wrap }
+.saint-g { margin: 18px 0 0; font: 700 13px/1 var(--serif); letter-spacing: .24em; text-transform: uppercase; color: var(--gold) }
+.saint-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 12px }
+.saint-card { display: grid; grid-template-columns: auto 1fr; gap: 12px; align-items: start; padding: 16px; border-radius: 20px; border: 1px solid rgba(232, 196, 104, .18); background: linear-gradient(165deg, rgba(232, 196, 104, .06), rgba(255, 255, 255, .01)); transition: transform .3s, border-color .3s, box-shadow .3s; transition-delay: var(--d, 0ms) }
+.saint-card:hover { transform: translateY(-3px); border-color: rgba(232, 196, 104, .5); box-shadow: 0 18px 40px -22px rgba(232, 196, 104, .55) }
+.saint-ic { display: grid; place-items: center; width: 48px; height: 48px; border-radius: 16px; color: var(--gold); background: rgba(232, 196, 104, .1) } .saint-ic svg { width: 24px; height: 24px } .saint-ic img { width: 44px; height: 44px; border-radius: 50% }
+.saint-tx { min-width: 0; display: grid; gap: 4px } .saint-tx b { font-size: 15px } .saint-tx span { color: var(--muted); font-size: 13px; line-height: 1.45 }
+.saint-tx code { font: 12px/1.4 ui-monospace, Consolas, monospace; color: #e8d6a6; opacity: .85; word-break: break-all }
+.saint-bt { grid-column: 1 / -1; display: flex; gap: 8px } .saint-bt .btn { flex: 1 } .saint-bt .btn.gh { flex: 0 0 auto }
+@media (max-width: 560px) { .saint-head { grid-template-columns: auto 1fr } .saint-act { grid-column: 1 / -1 } .saint-grid { grid-template-columns: 1fr } }
+.saint[hidden], .saint form[hidden], .saint-list[hidden] { display: none !important }
+.saint-card, .saint-head, .saint-g { animation: saintIn .55s cubic-bezier(.2, .8, .2, 1) both; animation-delay: var(--d, 0ms) } @keyframes saintIn { from { opacity: 0; transform: translateY(14px) } }
+@media (prefers-reduced-motion: reduce) { .saint-card, .saint-head, .saint-g { animation: none } }

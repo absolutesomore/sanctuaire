@@ -522,6 +522,60 @@ function wireSceau() {
   setTimeout(() => inp.focus(), 200);
 }
 
+
+/* ═════════ LE SAINT DES SAINTS (page cachée : aucun lien n'y mène) ═════════
+   Numéro → code privé WhatsApp → les adresses du moment, envoyées par le bot.
+   Rien de privé n'est écrit ici : la liste vient du bot, après le code. */
+const SAINT_K = "abs-saint";
+const SAINT_I = { grid: "apps", mirror: "eye", throne: "crown", eye: "pulse", mask: "lock", pc: "home", app: "orbit" };
+function saintHTML() {
+  return `<section class="page"><div class="wrap"><div class="sceau saint rv" id="stb">${emblem()}<h1>${t("Le Saint des Saints", "The Holy of Holies")}</h1>
+    <p id="stp">${t("Ton numéro WhatsApp : un code t’y sera envoyé en privé.", "Your WhatsApp number: a code will be sent to you privately.")}</p>
+    <form id="stf1" autocomplete="off" novalidate><input id="stn" type="tel" inputmode="tel" placeholder="33612345678" aria-label="${t("Numéro WhatsApp", "WhatsApp number")}" enterkeyhint="go"><button class="btn acc full" type="submit">${I("wa")}${t("Recevoir le code", "Get the code")}</button></form>
+    <form id="stf2" autocomplete="off" novalidate hidden><input id="stc" inputmode="numeric" maxlength="6" placeholder="••••••" aria-label="Code" autocomplete="one-time-code" enterkeyhint="go"><button class="btn acc full" type="submit">${I("lock")}${t("Entrer", "Enter")}</button><button class="btn gh full" type="button" id="stb2">${I("back")}${t("Changer de numéro", "Change number")}</button></form>
+    <p class="msg" id="stm" aria-live="polite"></p></div><div id="stl" class="saint-list" hidden></div></div></section>`;
+}
+async function saintBase() { for (let i = 0; i < 30 && !LIVE.base; i++) await new Promise(r => setTimeout(r, 200)); return LIVE.base }
+async function saintPost(p, b) {
+  const base = await saintBase(); if (!base) throw new Error(t("Les apps redémarrent : réessaie dans un instant.", "The apps are restarting: try again in a moment."));
+  const r = await fetch(base + "/sanctum/" + p, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(b), cache: "no-store", signal: AbortSignal.timeout(20000) });
+  const d = await r.json().catch(() => ({})); if (!r.ok) throw Object.assign(new Error(d.error || t("Connexion impossible pour le moment.", "Cannot connect right now.")), { status: r.status }); return d;
+}
+function saintList(d) {
+  const L = $("#stl"), box = $("#stb"); if (!L) return;
+  box.hidden = true; L.hidden = false; scrollTo({ top: 0, behavior: "smooth" });
+  const groups = []; for (const x of d.links || []) { let g = groups.find(y => y[0] === x.group); if (!g) groups.push(g = [x.group, []]); g[1].push(x) }
+  const url = x => x.url || (LIVE.base ? LIVE.base + x.path : "");
+  const h = Math.max(0, Math.round((d.exp - Date.now()) / 3600000));
+  L.innerHTML = `<div class="saint-head">${emblem()}<div><h1>${t("Bienvenue", "Welcome")}, ${esc(d.title || "")}</h1><p>${t("Toutes les adresses du moment. Elles suivent le tunnel : reviens ici quand elles changent.", "Every current address. They follow the tunnel: come back here when they change.")}</p></div>
+      <div class="saint-act"><button class="btn gh" type="button" id="strf">${I("pulse")}${t("Actualiser", "Refresh")}</button><button class="btn gh" type="button" id="stout">${I("lock")}${t("Fermer", "Close")}</button></div><small>${t("Session", "Session")} · ${h} h</small></div>` +
+    groups.map(([g, items]) => `<h2 class="saint-g">${esc(g)}</h2><div class="saint-grid">${items.map((x, i) => { const u = url(x); return `<div class="saint-card" style="--d:${i * 50}ms">
+      <span class="saint-ic">${x.medal ? `<img src="assets/bots/${esc(x.medal)}.webp" alt="" width="44" height="44" loading="lazy">` : I(SAINT_I[x.icon] || "orbit")}</span>
+      <div class="saint-tx"><b>${esc(x.name)}</b>${x.sub ? `<span>${esc(x.sub)}</span>` : ""}<code>${esc(u || t("bot en redémarrage", "bot restarting"))}</code></div>
+      <div class="saint-bt">${u ? `<a class="btn acc" href="${esc(u)}" target="_blank" rel="noopener noreferrer">${I("ext")}${t("Ouvrir", "Open")}</a><button class="btn gh" type="button" data-cp="${esc(u)}" aria-label="${t("Copier l’adresse", "Copy the address")}">${I("copy")}</button>` : ""}</div></div>` }).join("")}</div>`).join("");
+  reveal();
+  $("#strf").onclick = () => saintRefresh(true);
+  $("#stout").onclick = async () => { const tk = sessionStorage.getItem(SAINT_K); sessionStorage.removeItem(SAINT_K); try { await saintPost("logout", { token: tk }) } catch { } render(true) };
+  L.onclick = async e => { const b = e.target.closest("[data-cp]"); if (!b) return; try { await navigator.clipboard.writeText(b.dataset.cp); b.innerHTML = I("check"); setTimeout(() => { b.innerHTML = I("copy") }, 1400) } catch { } };
+}
+async function saintRefresh(manual) {
+  const tk = sessionStorage.getItem(SAINT_K); if (!tk) return false;
+  try { const d = await saintPost("links", { token: tk }); saintList(d); return true }
+  catch (e) { if (e.status === 401) { sessionStorage.removeItem(SAINT_K); if (manual) render(true) } else if (manual) alert(e.message); return false }
+}
+function wireSaint() {
+  const f1 = $("#stf1"); if (!f1) return;
+  const f2 = $("#stf2"), m = $("#stm"), box = $("#stb"); let phone = "";
+  const fail = msg => { m.textContent = msg; box.classList.remove("shake"); void box.offsetWidth; box.classList.add("shake") };
+  saintRefresh(false);
+  f1.onsubmit = async e => { e.preventDefault(); phone = $("#stn").value.replace(/\D/g, "").replace(/^00/, ""); if (phone.length < 8) return fail(t("Numéro avec l’indicatif, ex. 33612345678.", "Number with country code, e.g. 33612345678.")); m.textContent = "…";
+    try { await saintPost("login", { phone }); m.textContent = t("Si ce numéro est autorisé, le code arrive sur WhatsApp.", "If this number is allowed, the code arrives on WhatsApp."); f1.hidden = true; f2.hidden = false; $("#stp").textContent = t("Le code reçu sur WhatsApp :", "The code received on WhatsApp:"); $("#stc").focus() } catch (er) { fail(er.message) } };
+  $("#stc").addEventListener("input", e => { e.target.value = e.target.value.replace(/\D/g, "").slice(0, 6); if (e.target.value.length === 6) f2.requestSubmit() });
+  $("#stb2").onclick = () => { f2.hidden = true; f1.hidden = false; m.textContent = "" };
+  f2.onsubmit = async e => { e.preventDefault(); m.textContent = "…"; try { const d = await saintPost("verify", { phone, code: $("#stc").value }); sessionStorage.setItem(SAINT_K, d.token); saintList(d) } catch (er) { fail(er.message); $("#stc").select() } };
+  setTimeout(() => $("#stn")?.focus(), 200);
+}
+
 /* ═════════ TARIFS · CRÉER · À PROPOS · STATUT ═════════ */
 const hd = (eb, h1, p) => `<div class="ph rv"><div class="eb">${eb}</div><h1>${h1}</h1><div class="orn">◆</div>${p ? `<p>${p}</p>` : ""}</div>`;
 const backHome = () => `<a class="back" href="#accueil">${I("back")}${t("Le Sanctuaire")}</a>`;
@@ -689,6 +743,7 @@ function render(keepScroll = false) {
   if (m && m[1] === "apercu" && b && b.app) { key = VKEY || "home"; if (VKEY) html = null }
   else if (m && m[1] === "bot" && b) { key = "bot-" + b.k; html = botHTML(b); title = (b.veil ? "XIII" : b.n) + " · " + TITLE; c = b.c }
   else if (h === "sceau") { key = "sceau"; html = sceauHTML(); c = "196, 168, 214" }
+  else if (h === "saint") { key = "saint"; html = saintHTML() }
   else if (PAGES[h]) { key = h; html = PAGES[h][0](); title = t(PAGES[h][1], PAGES[h][2]) + " · " + TITLE }
   else if (window.ABS_DOCS[h]) { key = "doc-" + h; html = docHTML(h); title = L(window.ABS_DOCS[h].h) + " · " + TITLE }
   else if (HOME_ANCHORS[h] || ["app", "clan", "genuis", "anubis", "jesus"].includes(h) || APPS.some(x => x.k === h)) key = "home";
@@ -704,6 +759,7 @@ function render(keepScroll = false) {
     if (VIEW === "home") wireHome();
     if (CB) wireBot(CB);
     if (key === "sceau") wireSceau();
+    if (key === "saint") wireSaint();
     if (h === "creer") wireCreate();
     if (h === "statut") renderStatusList();
     reveal(); paint();
