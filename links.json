@@ -1,20 +1,8 @@
 {
-  "status": "online",
-  "clan": "https://menu-decorating-dietary-decisions.trycloudflare.com",
-  "genuis": "https://menu-decorating-dietary-decisions.trycloudflare.com/genuis",
-  "anubis": "https://menu-decorating-dietary-decisions.trycloudflare.com/anubis/",
-  "apps": {
-    "lucifer": "https://menu-decorating-dietary-decisions.trycloudflare.com/",
-    "genuis": "https://menu-decorating-dietary-decisions.trycloudflare.com/genuis/",
-    "anubis": "https://menu-decorating-dietary-decisions.trycloudflare.com/anubis/",
-    "jesus": "https://menu-decorating-dietary-decisions.trycloudflare.com/jesus/",
-    "nemesis": "https://menu-decorating-dietary-decisions.trycloudflare.com/nemesis/",
-    "horus": "https://menu-decorating-dietary-decisions.trycloudflare.com/horus/",
-    "hypnos": "https://menu-decorating-dietary-decisions.trycloudflare.com/hypnos/",
-    "thanatos": "https://menu-decorating-dietary-decisions.trycloudflare.com/thanatos/",
-    "akhenaton": "https://menu-decorating-dietary-decisions.trycloudflare.com/akhenaton/",
-    "midas": "https://menu-decorating-dietary-decisions.trycloudflare.com/midas/",
-    "atlas": "https://menu-decorating-dietary-decisions.trycloudflare.com/atlas/"
-  },
-  "updatedAt": 1797547814348
+  "status": "standby",
+  "clan": "",
+  "genuis": "",
+  "anubis": "",
+  "apps": {},
+  "updatedAt": 1797593030263
 }
