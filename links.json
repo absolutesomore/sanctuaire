@@ -1,8 +1,20 @@
 {
-  "status": "standby",
-  "clan": "",
-  "genuis": "",
-  "anubis": "",
-  "apps": {},
-  "updatedAt": 1797650689175
+  "status": "online",
+  "clan": "https://entrance-impact-marathon-pens.trycloudflare.com",
+  "genuis": "https://entrance-impact-marathon-pens.trycloudflare.com/genuis",
+  "anubis": "https://entrance-impact-marathon-pens.trycloudflare.com/anubis/",
+  "apps": {
+    "lucifer": "https://entrance-impact-marathon-pens.trycloudflare.com/",
+    "genuis": "https://entrance-impact-marathon-pens.trycloudflare.com/genuis/",
+    "anubis": "https://entrance-impact-marathon-pens.trycloudflare.com/anubis/",
+    "jesus": "https://entrance-impact-marathon-pens.trycloudflare.com/jesus/",
+    "nemesis": "https://entrance-impact-marathon-pens.trycloudflare.com/nemesis/",
+    "horus": "https://entrance-impact-marathon-pens.trycloudflare.com/horus/",
+    "hypnos": "https://entrance-impact-marathon-pens.trycloudflare.com/hypnos/",
+    "thanatos": "https://entrance-impact-marathon-pens.trycloudflare.com/thanatos/",
+    "akhenaton": "https://entrance-impact-marathon-pens.trycloudflare.com/akhenaton/",
+    "midas": "https://entrance-impact-marathon-pens.trycloudflare.com/midas/",
+    "atlas": "https://entrance-impact-marathon-pens.trycloudflare.com/atlas/"
+  },
+  "updatedAt": 1797650696744
 }
