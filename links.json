@@ -1,20 +1,8 @@
 {
-  "status": "online",
-  "clan": "https://clause-pot-stewart-herb.trycloudflare.com",
-  "genuis": "https://clause-pot-stewart-herb.trycloudflare.com/genuis",
-  "anubis": "https://clause-pot-stewart-herb.trycloudflare.com/anubis/",
-  "apps": {
-    "lucifer": "https://clause-pot-stewart-herb.trycloudflare.com/",
-    "genuis": "https://clause-pot-stewart-herb.trycloudflare.com/genuis/",
-    "anubis": "https://clause-pot-stewart-herb.trycloudflare.com/anubis/",
-    "jesus": "https://clause-pot-stewart-herb.trycloudflare.com/jesus/",
-    "nemesis": "https://clause-pot-stewart-herb.trycloudflare.com/nemesis/",
-    "horus": "https://clause-pot-stewart-herb.trycloudflare.com/horus/",
-    "hypnos": "https://clause-pot-stewart-herb.trycloudflare.com/hypnos/",
-    "thanatos": "https://clause-pot-stewart-herb.trycloudflare.com/thanatos/",
-    "akhenaton": "https://clause-pot-stewart-herb.trycloudflare.com/akhenaton/",
-    "midas": "https://clause-pot-stewart-herb.trycloudflare.com/midas/",
-    "atlas": "https://clause-pot-stewart-herb.trycloudflare.com/atlas/"
-  },
-  "updatedAt": 1797647917488
+  "status": "standby",
+  "clan": "",
+  "genuis": "",
+  "anubis": "",
+  "apps": {},
+  "updatedAt": 1797650689175
 }
